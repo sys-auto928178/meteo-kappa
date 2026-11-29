@@ -1,6 +1,6 @@
 ================================================================================
 📡 RAPPORT EXHAUSTIF DES PRÉVISIONS VISUELLES (MODE VISIO EN PLATEAU)
-DATE CIBLE : VENDREDI 27 NOVEMBRE 2026
+DATE CIBLE : LUNDI 30 NOVEMBRE 2026
 FICHIER SOURCE : /home/runner/work/meteo-kappa/meteo-kappa/cnews/BULLETINS_AUTOMATIQUES_DEMAIN.json
 ================================================================================
 
@@ -30,26 +30,11 @@ Plus au sud, le temps sera plus mitigé. Des averses seront à prévoir sur la B
 
 Côté vent, il soufflera modérément de secteur Sud-Ouest, avec des valeurs comprises entre 5 et 15 km/h sur l'ensemble du pays. Seul le Finistère connaîtra des rafales plus soutenues, jusqu'à 40 km/h à Brest.
 
-🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (vendredi 27 novembre 2026)
-📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
-
-⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
-
-🌐 Situation générale : Dépression 1011 hPa sur le centre de la France, puis s'évacuant vers la Méditerranée. Faible gradient de pression 1015 à 1018 hPa aujourd'hui. Vaste dépression 950 hPa au sud de l'Islande, pilotant un thalweg abordant la Bretagne ce soir, puis évoluant peu entre les île Britanniques et les Açores.
-
-📅 Tendance pour la journée du vendredi 27 novembre :
-🌬️ VENT : Sud-Est fraîchissant 4 à 5.
-🌊 MER : peu agitée.
-🌊 HOULE : Nord-Est 0.5 à 1 m, s'amortissant en matinée.
-⛅ TEMPS : peu nuageux à nuageux.
-👁️ VISIBILITE : bonne.
-
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Passages pluvieux ou averses intermittentes ce vendredi notamment vers Brest (cumuls de 13.7 mm).
-🌬️ Vent & Rafales : Vent sensible mais régulier (5 à 20 km/h, pointes à 40 km/h) ce vendredi.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
-❄️ Gelées & Visibilité : Gelées matinales au lever du jour (jusqu'à -3°C) et visibilité localement réduite par des brouillards givrants.
+🌧️ Pluies & Humidité : Passages pluvieux ou averses intermittentes ce lundi notamment vers Brest (cumuls de 3.9 mm).
+🌬️ Vent & Rafales : Vent modéré à assez fort ce lundi, pointes de 55 km/h possibles sous les averses.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce lundi.
+❄️ Gelées & Visibilité : Gelées matinales au lever du jour (jusqu'à 0°C) et visibilité localement réduite par des brouillards givrants.
 🏔️ Météo montagne
 
     Alpes : Conditions froides et sèches ce vendredi. Gelées matinales généralisées en altitude, températures maximales fraîches en vallée. Isotherme 0°C oscillant vers 2200m.
@@ -112,26 +97,30 @@ Côté températures, les maximales resteront fraîches, mais légèrement posit
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (vendredi 27 novembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
 ⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
 
-🌐 Situation générale : Dépression 1011 hPa sur le centre de la France, puis s'évacuant vers la Méditerranée. Faible gradient de pression 1015 à 1018 hPa aujourd'hui. Vaste dépression 950 hPa au sud de l'Islande, pilotant un thalweg abordant la Bretagne ce soir, puis évoluant peu entre les île Britanniques et les Açores.
+🌐 Situation générale : Dépression 970 hPa sur l'Islande avec une perturbation associée balayant le domaine en début de période, puis dorsale mobile sur le golfe de Gascogne se renforçant cet après-midi. 
+Nouvelle dépression prévue 975 hPa au sud-est de l’Islande ce soir avec une perturbation associée abordant la Bretagne demain après-midi.
 
-📅 Tendance pour la journée du vendredi 27 novembre :
-🌬️ VENT : Sud-Est fraîchissant 4 à 5.
-🌊 MER : peu agitée.
-🌊 HOULE : Nord-Est 0.5 à 1 m, s'amortissant en matinée.
-⛅ TEMPS : peu nuageux à nuageux.
+📅 Prévisions pour la journée du lundi 30 novembre :
+🌬️ VENT : Sud à Sud-Ouest 5 à 6. Rafales.
+🌊 MER : peu agitée à agitée.
+🌊 HOULE : Sud-Ouest 0.5 à 1 m, jusqu'à 1.5 m en Manche.
+⛅ TEMPS : ciel nuageux.
 👁️ VISIBILITE : bonne.
 
+📉 Tendance pour la nuit du 30  au 1, et la journée du mardi 1 décembre :
+• VENT : Sud 5 à 6. Rafales.
+• MER : peu agitée à agitée, parfois forte en Manche l'après-midi.
+
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-⚠️ Grand Froid : Épisode de gel marqué et froid vif sur la région ce vendredi.
-🌧️ Pluies & Humidité : Temps sec sur l'ensemble du secteur ce vendredi, aucune précipitation mesurable à prévoir.
-🌬️ Vent & Rafales : Vent faible à modéré (10 à 15 km/h) ce vendredi. Aucun coup de vent à craindre.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
-❄️ Gelées & Visibilité : Gelées matinales au lever du jour (jusqu'à -6°C) et visibilité localement réduite par des brouillards givrants.
+🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce lundi (moins de 1.1 mm).
+🌬️ Vent & Rafales : Vent sensible mais régulier (15 à 20 km/h, pointes à 35 km/h) ce lundi.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce lundi.
+❄️ Gelées & Visibilité : Gelées matinales au lever du jour (jusqu'à 0°C) et visibilité localement réduite par des brouillards givrants.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (dimanche 29 novembre au mardi 1 décembre)
@@ -180,26 +169,31 @@ Quant au vent, il soufflera modérément du secteur Sud-Ouest. Comptez 15 à 20 
 🌊 Température de l’eau : 21°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "AIGUILLON - FRONTIÈRE ESPAGNOLE" MATIN (vendredi 27 novembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "AIGUILLON - FRONTIÈRE ESPAGNOLE" MIDI
 📍 Origine Météo-France. 
-Bulletin côtier pour la bande des 20 milles, de l'anse de l'Aiguillon à la frontière espagnole, du jeudi 26 novembre 2026 à 06H15 légales.
+Bulletin côtier pour la bande des 20 milles, de l'anse de l'Aiguillon à la frontière espagnole, du dimanche 29 novembre 2026 à 12H30 légales.
 
 ⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
 
-🌐 Situation générale : Dépression 1011 hPa sur le centre de la France, puis s'évacuant vers la Méditerranée. Faible gradient de pression 1015 à 1018 hPa aujourd'hui. Vaste dépression 950 hPa au sud de l'Islande, pilotant un thalweg abordant la Bretagne ce soir, puis évoluant peu entre les île Britanniques et les Açores.
+🌐 Situation générale : Dépression 970 hPa sur l'Islande avec une perturbation associée balayant le domaine en début de période, puis dorsale mobile sur le golfe de Gascogne se renforçant cet après-midi. 
+Nouvelle dépression prévue 975 hPa au sud-est de l’Islande ce soir avec une perturbation associée abordant la Bretagne demain après-midi.
 
-📅 Tendance pour la journée du vendredi 27 novembre :
-🌬️ VENT : secteur Sud 2 à 4.
-🌊 MER : peu agitée à agitée, devenant agitée l'après-midi.
-🌊 HOULE : Ouest à Nord-Ouest 1 à 1.5 m, s'amplifiant 1.5 à 2 m en fin de journée.
-⛅ TEMPS : nuageux à très nuageux.
+📅 Prévisions pour la journée du lundi 30 novembre :
+🌬️ VENT : secteur Sud-Est 2 à 4.
+🌊 MER : agitée, dominée par la houle.
+🌊 HOULE : Nord-Ouest autour de 2 m.
+⛅ TEMPS : très nuageux par nuages  bas le matin, éclaircies l'après-midi au sud de Mimizan.
 👁️ VISIBILITE : bonne.
 
+📉 Tendance pour la nuit du 30  au 1, et la journée du mardi 1 décembre :
+• VENT : secteur Sud-Est 2 à 4.
+• MER : agitée, dominée par la houle, devenant forte en journée.
+
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce vendredi (moins de 2.2 mm).
-🌬️ Vent & Rafales : Vent faible à modéré (10 à 20 km/h) ce vendredi. Aucun coup de vent à craindre.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce vendredi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Temps sec sur l'ensemble du secteur ce lundi, aucune précipitation mesurable à prévoir.
+🌬️ Vent & Rafales : Vent faible à modéré (5 à 15 km/h) ce lundi. Aucun coup de vent à craindre.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce lundi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce lundi, rares grisailles matinales très vite dissipées.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (dimanche 29 novembre au mardi 1 décembre)
@@ -247,26 +241,30 @@ Le vent soufflera du secteur Sud-Ouest, modéré, entre 15 et 20 km/h.
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (vendredi 27 novembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
 ⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
 
-🌐 Situation générale : Dépression 1011 hPa sur le centre de la France, puis s'évacuant vers la Méditerranée. Faible gradient de pression 1015 à 1018 hPa aujourd'hui. Vaste dépression 950 hPa au sud de l'Islande, pilotant un thalweg abordant la Bretagne ce soir, puis évoluant peu entre les île Britanniques et les Açores.
+🌐 Situation générale : Dépression 970 hPa sur l'Islande avec une perturbation associée balayant le domaine en début de période, puis dorsale mobile sur le golfe de Gascogne se renforçant cet après-midi. 
+Nouvelle dépression prévue 975 hPa au sud-est de l’Islande ce soir avec une perturbation associée abordant la Bretagne demain après-midi.
 
-📅 Tendance pour la journée du vendredi 27 novembre :
-🌬️ VENT : Sud-Est fraîchissant 4 à 5.
-🌊 MER : peu agitée.
-🌊 HOULE : Nord-Est 0.5 à 1 m, s'amortissant en matinée.
-⛅ TEMPS : peu nuageux à nuageux.
+📅 Prévisions pour la journée du lundi 30 novembre :
+🌬️ VENT : Sud à Sud-Ouest 5 à 6. Rafales.
+🌊 MER : peu agitée à agitée.
+🌊 HOULE : Sud-Ouest 0.5 à 1 m, jusqu'à 1.5 m en Manche.
+⛅ TEMPS : ciel nuageux.
 👁️ VISIBILITE : bonne.
 
+📉 Tendance pour la nuit du 30  au 1, et la journée du mardi 1 décembre :
+• VENT : Sud 5 à 6. Rafales.
+• MER : peu agitée à agitée, parfois forte en Manche l'après-midi.
+
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-⚠️ Grand Froid : Épisode de gel marqué et froid vif sur la région ce vendredi.
-🌧️ Pluies & Humidité : Temps sec sur l'ensemble du secteur ce vendredi, aucune précipitation mesurable à prévoir.
-🌬️ Vent & Rafales : Vent faible à modéré (15 à 20 km/h) ce vendredi. Aucun coup de vent à craindre.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
-❄️ Gelées & Visibilité : Gelées matinales au lever du jour (jusqu'à -5°C) et visibilité localement réduite par des brouillards givrants.
+🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce lundi (moins de 1.1 mm).
+🌬️ Vent & Rafales : Vent sensible mais régulier (20 à 25 km/h, pointes à 40 km/h) ce lundi.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce lundi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce lundi, rares grisailles matinales très vite dissipées.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (dimanche 29 novembre au mardi 1 décembre)
@@ -312,26 +310,30 @@ Le vent soufflera faiblement, principalement du secteur Sud-Ouest. Il atteindra 
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (vendredi 27 novembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
 ⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
 
-🌐 Situation générale : Dépression 1011 hPa sur le centre de la France, puis s'évacuant vers la Méditerranée. Faible gradient de pression 1015 à 1018 hPa aujourd'hui. Vaste dépression 950 hPa au sud de l'Islande, pilotant un thalweg abordant la Bretagne ce soir, puis évoluant peu entre les île Britanniques et les Açores.
+🌐 Situation générale : Dépression 970 hPa sur l'Islande avec une perturbation associée balayant le domaine en début de période, puis dorsale mobile sur le golfe de Gascogne se renforçant cet après-midi. 
+Nouvelle dépression prévue 975 hPa au sud-est de l’Islande ce soir avec une perturbation associée abordant la Bretagne demain après-midi.
 
-📅 Tendance pour la journée du vendredi 27 novembre :
-🌬️ VENT : Sud-Est fraîchissant 4 à 5.
-🌊 MER : peu agitée.
-🌊 HOULE : Nord-Est 0.5 à 1 m, s'amortissant en matinée.
-⛅ TEMPS : peu nuageux à nuageux.
+📅 Prévisions pour la journée du lundi 30 novembre :
+🌬️ VENT : Sud à Sud-Ouest 5 à 6. Rafales.
+🌊 MER : peu agitée à agitée.
+🌊 HOULE : Sud-Ouest 0.5 à 1 m, jusqu'à 1.5 m en Manche.
+⛅ TEMPS : ciel nuageux.
 👁️ VISIBILITE : bonne.
 
+📉 Tendance pour la nuit du 30  au 1, et la journée du mardi 1 décembre :
+• VENT : Sud 5 à 6. Rafales.
+• MER : peu agitée à agitée, parfois forte en Manche l'après-midi.
+
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-⚠️ Grand Froid : Épisode de gel marqué et froid vif sur la région ce vendredi.
-🌧️ Pluies & Humidité : Temps sec sur l'ensemble du secteur ce vendredi, aucune précipitation mesurable à prévoir.
-🌬️ Vent & Rafales : Vent faible à modéré (10 à 15 km/h) ce vendredi. Aucun coup de vent à craindre.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
-❄️ Gelées & Visibilité : Gelées matinales au lever du jour (jusqu'à -5°C) et visibilité localement réduite par des brouillards givrants.
+🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce lundi (moins de 1.1 mm).
+🌬️ Vent & Rafales : Vent sensible mais régulier (15 à 20 km/h, pointes à 35 km/h) ce lundi.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce lundi.
+❄️ Gelées & Visibilité : Gelées matinales au lever du jour (jusqu'à 0°C) et visibilité localement réduite par des brouillards givrants.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (dimanche 29 novembre au mardi 1 décembre)
@@ -381,28 +383,31 @@ En résumé, un après-midi relativement calme et partagé entre soleil et nuage
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "BAIE DE SOMME - LA HAGUE" MATIN (vendredi 27 novembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "BAIE DE SOMME - LA HAGUE" MIDI
 📍 Origine Météo-France. 
-Bulletin côtier pour la bande des 20 milles, de la baie de Somme au cap de la Hague, du jeudi 26 novembre 2026 à 06H30 légales.
+Bulletin côtier pour la bande des 20 milles, de la baie de Somme au cap de la Hague, du dimanche 29 novembre 2026 à 12H30 légales.
 
 ⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
 
-🌐 Situation générale : Dépression 1011 hPa sur le centre de la France, puis s'évacuant vers la Méditerranée. Faible gradient de pression 1015 à 1018 hPa aujourd'hui. Vaste dépression 950 hPa au sud de l'Islande, pilotant un thalweg abordant la Bretagne ce soir, puis évoluant peu entre les île Britanniques et les Açores.
+🌐 Situation générale : Dépression 970 hPa sur l'Islande avec une perturbation associée balayant le domaine en début de période, puis dorsale mobile sur le golfe de Gascogne se renforçant cet après-midi. 
+Nouvelle dépression prévue 975 hPa au sud-est de l’Islande ce soir avec une perturbation associée abordant la Bretagne demain après-midi.
 
-📅 Tendance pour la journée du vendredi 27 novembre :
-🌬️ VENT : Sud à Sud-Est fraîchissant 4 à 5, parfois 6 vers La Hague.
-🌊 MER : peu agitée, localement agitée sur nord Cotentin l'après-midi.
-🌊 HOULE : 
-- sur nord Cotentin : Ouest 0.5 à 1 m. 
-- ailleurs : non significative.
-⛅ TEMPS : très nuageux à couvert.
-👁️ VISIBILITE : bonne.
+📅 Prévisions pour la journée du lundi 30 novembre :
+🌬️ VENT : Sud à Sud-Ouest fraîchissant 5 à 6 par l'ouest le matin, puis localement 7 vers La Hague l'après-midi. Rafales.
+🌊 MER : agitée, devenant localement forte vers La Hague à la mi-journée, mais peu agitée en baie de Seine.
+🌊 HOULE : Ouest 0.5 à 1 m, s'amplifiant 1.5 à 2 m l'après-midi, mais non significative en baie de Seine.
+⛅ TEMPS : ciel devenant très nuageux à couvert. Pluie en fin d'après-midi au nord du Cotentin.
+👁️ VISIBILITE : bonne, mais moyenne sous pluie.
+
+📉 Tendance pour la nuit du 30  au 1, et la journée du mardi 1 décembre :
+• VENT : Sud à Sud-Ouest 5 à 6, localement 7 au nord du Cotentin.
+• MER : agitée à forte, mais peu agitée à agitée en baie de Seine.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce vendredi (moins de 1.4 mm).
-🌬️ Vent & Rafales : Vent sensible mais régulier (10 à 20 km/h, pointes à 40 km/h) ce vendredi.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
-❄️ Gelées & Visibilité : Gelées matinales au lever du jour (jusqu'à -2°C) et visibilité localement réduite par des brouillards givrants.
+🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce lundi (moins de 0.7 mm).
+🌬️ Vent & Rafales : Vent sensible mais régulier (10 à 25 km/h, pointes à 50 km/h) ce lundi.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce lundi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce lundi, rares grisailles matinales très vite dissipées.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (dimanche 29 novembre au mardi 1 décembre)
