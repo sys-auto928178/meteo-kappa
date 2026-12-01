@@ -1,6 +1,6 @@
 ================================================================================
 📡 RAPPORT EXHAUSTIF DES PRÉVISIONS VISUELLES (MODE VISIO EN PLATEAU)
-DATE CIBLE : MARDI 1 DÉCEMBRE 2026
+DATE CIBLE : MERCREDI 2 DÉCEMBRE 2026
 FICHIER SOURCE : /home/runner/work/meteo-kappa/meteo-kappa/cnews/BULLETINS_AUTOMATIQUES_DEMAIN.json
 ================================================================================
 
@@ -30,33 +30,11 @@ Les températures maximales afficheront une grande douceur pour la saison, notam
 
 Le vent soufflera principalement du secteur Sud-Ouest. Il sera modéré, avec des vitesses de 10 à 20 km/h en général, mais pourra atteindre 30 km/h à Brest, avec des rafales jusqu'à 55 km/h. Sur Lille, les rafales pourront atteindre 45 km/h.
 
-🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (mardi 1 décembre 2026)
-📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
-
-⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
-• Avis de Grand Frais.
-• VENT : Sud à Sud-Ouest 7. Rafales.
-
-🌐 Situation générale : Hautes pressions vers 1025/1030 hPa s'étendant des Açores à l'Allemagne, évoluant peu. 
-Dépression complexe 975 hPa sur l'Islande, dépression associé 985 hPa au sud de l'Islande, se décalant vers le nord-est et prévu 975 hPa entre Islande et Irlande la nuit prochaine. Dépression secondaire se creusant autour de 1001 hPa au nord des Açores la nuit prochaine. Flux de secteur Sud-Ouest associé se renforçant sur la Manche et la mer du Nord.
-
-📅 Prévisions pour la journée du mardi 1 décembre :
-🌬️ VENT : Sud à Sud-Ouest 5 à 6, localement 7 dans le détroit. Rafales.
-🌊 MER : peu agitée à agitée, devenant agitée à forte en Manche l'après-midi.
-🌊 HOULE : Ouest 0.5 à 1 m en mer du Nord, mais 1 à 1.5 m en Manche.
-⛅ TEMPS : très nuageux avec passages pluvieux.
-👁️ VISIBILITE : moyenne à mauvaise sous pluie.
-
-📉 Tendance pour la nuit du 1  au 2, et la journée du mercredi 2 décembre :
-• VENT : Sud à Sud-Ouest 5 à 6, avec menace de 7 dans le détroit jusqu'en milieu de nuit, mollissant 4 à 5 en fin de journée. Rafales.
-• MER : peu agitée à agitée, parfois forte en Manche jusqu'en fin de nuit.
-
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Pluies soutenues et régulières ce mardi avec des cumuls notables (jusqu'à 19.0 mm localement).
-🌬️ Vent & Rafales : Vent modéré à assez fort ce mardi, pointes de 55 km/h possibles sous les averses.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mardi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mardi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Passages pluvieux ou averses intermittentes ce mercredi notamment vers Laon, Rouen, Brest (cumuls de 3.2 mm).
+🌬️ Vent & Rafales : Vent sensible mais régulier (5 à 25 km/h, pointes à 45 km/h) ce mercredi.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mercredi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mercredi, rares grisailles matinales très vite dissipées.
 🏔️ Météo montagne
 
     Alpes : Conditions froides et sèches ce mardi. Gelées matinales généralisées en altitude, températures maximales fraîches en vallée. Isotherme 0°C oscillant vers 2200m.
@@ -119,32 +97,31 @@ Le vent soufflera du secteur Sud-Ouest, avec des vitesses comprises entre 20 et 
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (mardi 1 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
 ⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
 • Avis de Grand Frais.
-• VENT : Sud à Sud-Ouest 7. Rafales.
+• VENT : Sud à Sud-Ouest 7 dans le détroit du Pas-De-Calais, s'étendant temporairement en Manche en journée. Rafales.
 
-🌐 Situation générale : Hautes pressions vers 1025/1030 hPa s'étendant des Açores à l'Allemagne, évoluant peu. 
-Dépression complexe 975 hPa sur l'Islande, dépression associé 985 hPa au sud de l'Islande, se décalant vers le nord-est et prévu 975 hPa entre Islande et Irlande la nuit prochaine. Dépression secondaire se creusant autour de 1001 hPa au nord des Açores la nuit prochaine. Flux de secteur Sud-Ouest associé se renforçant sur la Manche et la mer du Nord.
+🌐 Situation générale : Hautes pressions vers 1025/1030 hPa s'étendant des Açores à l'Allemagne, évoluant peu. Dépression complexe 976 hPa au large des Hébrides, se décalant vers le nord-est et prévue 960 hPa entre Islande et Scandinavie cet après-midi. Flux de secteur Sud-Ouest associé se renforçant sur la Manche et la mer du Nord. Dépression relative se creusant en entrée de Manche 1020 hPa mercredi après-midi.
 
-📅 Prévisions pour la journée du mardi 1 décembre :
-🌬️ VENT : Sud à Sud-Ouest 5 à 6, localement 7 dans le détroit. Rafales.
-🌊 MER : peu agitée à agitée, devenant agitée à forte en Manche l'après-midi.
-🌊 HOULE : Ouest 0.5 à 1 m en mer du Nord, mais 1 à 1.5 m en Manche.
-⛅ TEMPS : très nuageux avec passages pluvieux.
-👁️ VISIBILITE : moyenne à mauvaise sous pluie.
+📅 Prévisions pour la journée du mercredi 2 décembre :
+🌬️ VENT : Sud à Sud-Ouest 5 à 6, mollissant 4 à 5 en fin de journée. Fortes rafales.
+🌊 MER : agitée, croisée en Manche.
+🌊 HOULE : Ouest 0.5 à 1 m en mer du Nord, mais 1 à 2 m en Manche.
+⛅ TEMPS : couvert.
+👁️ VISIBILITE : bonne.
 
-📉 Tendance pour la nuit du 1  au 2, et la journée du mercredi 2 décembre :
-• VENT : Sud à Sud-Ouest 5 à 6, avec menace de 7 dans le détroit jusqu'en milieu de nuit, mollissant 4 à 5 en fin de journée. Rafales.
-• MER : peu agitée à agitée, parfois forte en Manche jusqu'en fin de nuit.
+📉 Tendance pour la nuit du 2  au 3, et la journée du jeudi 3 décembre :
+• VENT : Sud à Sud-Ouest mollissant 3 à 4 en début de nuit, puis secteur Sud 1 à 3 dominant en journée.
+• MER : peu agitée à agitée.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Passages pluvieux ou averses intermittentes ce mardi notamment vers Lille, Dunkerque, Douai (cumuls de 5.1 mm).
-🌬️ Vent & Rafales : Vent sensible mais régulier (20 à 25 km/h, pointes à 45 km/h) ce mardi.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mardi.
-❄️ Gelées & Visibilité : Gelées matinales au lever du jour (jusqu'à 0°C) et visibilité localement réduite par des brouillards givrants.
+🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce mercredi (moins de 2.9 mm).
+🌬️ Vent & Rafales : Vent sensible mais régulier (20 à 25 km/h, pointes à 40 km/h) ce mercredi.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mercredi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mercredi, rares grisailles matinales très vite dissipées.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (jeudi 3 décembre au samedi 5 décembre)
@@ -193,31 +170,30 @@ Le vent soufflera majoritairement du Sud-Ouest. Il sera modéré, autour de 10 �
 🌊 Température de l’eau : 21°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "AIGUILLON - FRONTIÈRE ESPAGNOLE" MIDI (mardi 1 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "AIGUILLON - FRONTIÈRE ESPAGNOLE" MIDI
 📍 Origine Météo-France. 
-Bulletin côtier pour la bande des 20 milles, de l'anse de l'Aiguillon à la frontière espagnole, du lundi 30 novembre 2026 à 12H30 légales.
+Bulletin côtier pour la bande des 20 milles, de l'anse de l'Aiguillon à la frontière espagnole, du mardi 1 décembre 2026 à 12H30 légales.
 
 ⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
 
-🌐 Situation générale : Hautes pressions vers 1025/1030 hPa s'étendant des Açores à l'Allemagne, évoluant peu. 
-Dépression complexe 975 hPa sur l'Islande, dépression associé 985 hPa au sud de l'Islande, se décalant vers le nord-est et prévu 975 hPa entre Islande et Irlande la nuit prochaine. Dépression secondaire se creusant autour de 1001 hPa au nord des Açores la nuit prochaine. Flux de secteur Sud-Ouest associé se renforçant sur la Manche et la mer du Nord.
+🌐 Situation générale : Hautes pressions vers 1025/1030 hPa s'étendant des Açores à l'Allemagne, évoluant peu. Dépression complexe 976 hPa au large des Hébrides, se décalant vers le nord-est et prévue 960 hPa entre Islande et Scandinavie cet après-midi. Flux de secteur Sud-Ouest associé se renforçant sur la Manche et la mer du Nord. Dépression relative se creusant en entrée de Manche 1020 hPa mercredi après-midi.
 
-📅 Prévisions pour la journée du mardi 1 décembre :
-🌬️ VENT : secteur Sud-Est 2 à 4, revenant Est à Sud-Est l'après-midi.
-🌊 MER : agitée, dominée par la houle, devenant agitée à forte en matinée.
-🌊 HOULE : longue de Nord-Ouest 2 à 2.5 m.
-⛅ TEMPS : très nuageux, bancs de brume le matin et quelques pluies au nord de Lacanau.
-👁️ VISIBILITE : bonne, localement mauvaise par bancs de brume et moyenne sous pluie.
+📅 Prévisions pour la journée du mercredi 2 décembre :
+🌬️ VENT : Sud à Sud-Est 2 à 4.
+🌊 MER : agitée, dominée par la houle.
+🌊 HOULE : longue d'Ouest 2 à 2.5 m.
+⛅ TEMPS : nuageux à très nuageux, quelques éclaircies.
+👁️ VISIBILITE : bonne.
 
-📉 Tendance pour la nuit du 1  au 2, et la journée du mercredi 2 décembre :
-• VENT : secteur Sud-Est 2 à 4.
-• MER : agitée à forte, dominée par la houle, s'atténuant agitée en journée, parfois forte vers le large.
+📉 Tendance pour la nuit du 2  au 3, et la journée du jeudi 3 décembre :
+• VENT : secteur Sud 2 à 4 dominant, devenant Variable 1 à 3 au sud de Lacanau en milieu de nuit.
+• MER : agitée, dominée par la houle.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce mardi (moins de 0.5 mm).
-🌬️ Vent & Rafales : Vent faible à modéré (10 à 20 km/h) ce mardi. Aucun coup de vent à craindre.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mardi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mardi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Temps sec sur l'ensemble du secteur ce mercredi, aucune précipitation mesurable à prévoir.
+🌬️ Vent & Rafales : Vent faible à modéré (10 à 15 km/h) ce mercredi. Aucun coup de vent à craindre.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mercredi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mercredi, rares grisailles matinales très vite dissipées.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (jeudi 3 décembre au samedi 5 décembre)
@@ -269,32 +245,31 @@ Le vent soufflera du secteur Sud-Ouest, généralement entre 20 et 25 km/h. Atte
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (mardi 1 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
 ⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
 • Avis de Grand Frais.
-• VENT : Sud à Sud-Ouest 7. Rafales.
+• VENT : Sud à Sud-Ouest 7 dans le détroit du Pas-De-Calais, s'étendant temporairement en Manche en journée. Rafales.
 
-🌐 Situation générale : Hautes pressions vers 1025/1030 hPa s'étendant des Açores à l'Allemagne, évoluant peu. 
-Dépression complexe 975 hPa sur l'Islande, dépression associé 985 hPa au sud de l'Islande, se décalant vers le nord-est et prévu 975 hPa entre Islande et Irlande la nuit prochaine. Dépression secondaire se creusant autour de 1001 hPa au nord des Açores la nuit prochaine. Flux de secteur Sud-Ouest associé se renforçant sur la Manche et la mer du Nord.
+🌐 Situation générale : Hautes pressions vers 1025/1030 hPa s'étendant des Açores à l'Allemagne, évoluant peu. Dépression complexe 976 hPa au large des Hébrides, se décalant vers le nord-est et prévue 960 hPa entre Islande et Scandinavie cet après-midi. Flux de secteur Sud-Ouest associé se renforçant sur la Manche et la mer du Nord. Dépression relative se creusant en entrée de Manche 1020 hPa mercredi après-midi.
 
-📅 Prévisions pour la journée du mardi 1 décembre :
-🌬️ VENT : Sud à Sud-Ouest 5 à 6, localement 7 dans le détroit. Rafales.
-🌊 MER : peu agitée à agitée, devenant agitée à forte en Manche l'après-midi.
-🌊 HOULE : Ouest 0.5 à 1 m en mer du Nord, mais 1 à 1.5 m en Manche.
-⛅ TEMPS : très nuageux avec passages pluvieux.
-👁️ VISIBILITE : moyenne à mauvaise sous pluie.
+📅 Prévisions pour la journée du mercredi 2 décembre :
+🌬️ VENT : Sud à Sud-Ouest 5 à 6, mollissant 4 à 5 en fin de journée. Fortes rafales.
+🌊 MER : agitée, croisée en Manche.
+🌊 HOULE : Ouest 0.5 à 1 m en mer du Nord, mais 1 à 2 m en Manche.
+⛅ TEMPS : couvert.
+👁️ VISIBILITE : bonne.
 
-📉 Tendance pour la nuit du 1  au 2, et la journée du mercredi 2 décembre :
-• VENT : Sud à Sud-Ouest 5 à 6, avec menace de 7 dans le détroit jusqu'en milieu de nuit, mollissant 4 à 5 en fin de journée. Rafales.
-• MER : peu agitée à agitée, parfois forte en Manche jusqu'en fin de nuit.
+📉 Tendance pour la nuit du 2  au 3, et la journée du jeudi 3 décembre :
+• VENT : Sud à Sud-Ouest mollissant 3 à 4 en début de nuit, puis secteur Sud 1 à 3 dominant en journée.
+• MER : peu agitée à agitée.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Passages pluvieux ou averses intermittentes ce mardi notamment vers Leffrinckoucke, Gravelines, Offekerque (cumuls de 4.7 mm).
-🌬️ Vent & Rafales : Vent sensible mais régulier (20 à 25 km/h, pointes à 45 km/h) ce mardi.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mardi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mardi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce mercredi (moins de 1.0 mm).
+🌬️ Vent & Rafales : Vent sensible mais régulier (20 à 25 km/h, pointes à 40 km/h) ce mercredi.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mercredi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mercredi, rares grisailles matinales très vite dissipées.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (jeudi 3 décembre au samedi 5 décembre)
@@ -342,32 +317,31 @@ Le vent soufflera du secteur Sud-Ouest, avec des vitesses moyennes autour de 20 
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (mardi 1 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
 ⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
 • Avis de Grand Frais.
-• VENT : Sud à Sud-Ouest 7. Rafales.
+• VENT : Sud à Sud-Ouest 7 dans le détroit du Pas-De-Calais, s'étendant temporairement en Manche en journée. Rafales.
 
-🌐 Situation générale : Hautes pressions vers 1025/1030 hPa s'étendant des Açores à l'Allemagne, évoluant peu. 
-Dépression complexe 975 hPa sur l'Islande, dépression associé 985 hPa au sud de l'Islande, se décalant vers le nord-est et prévu 975 hPa entre Islande et Irlande la nuit prochaine. Dépression secondaire se creusant autour de 1001 hPa au nord des Açores la nuit prochaine. Flux de secteur Sud-Ouest associé se renforçant sur la Manche et la mer du Nord.
+🌐 Situation générale : Hautes pressions vers 1025/1030 hPa s'étendant des Açores à l'Allemagne, évoluant peu. Dépression complexe 976 hPa au large des Hébrides, se décalant vers le nord-est et prévue 960 hPa entre Islande et Scandinavie cet après-midi. Flux de secteur Sud-Ouest associé se renforçant sur la Manche et la mer du Nord. Dépression relative se creusant en entrée de Manche 1020 hPa mercredi après-midi.
 
-📅 Prévisions pour la journée du mardi 1 décembre :
-🌬️ VENT : Sud à Sud-Ouest 5 à 6, localement 7 dans le détroit. Rafales.
-🌊 MER : peu agitée à agitée, devenant agitée à forte en Manche l'après-midi.
-🌊 HOULE : Ouest 0.5 à 1 m en mer du Nord, mais 1 à 1.5 m en Manche.
-⛅ TEMPS : très nuageux avec passages pluvieux.
-👁️ VISIBILITE : moyenne à mauvaise sous pluie.
+📅 Prévisions pour la journée du mercredi 2 décembre :
+🌬️ VENT : Sud à Sud-Ouest 5 à 6, mollissant 4 à 5 en fin de journée. Fortes rafales.
+🌊 MER : agitée, croisée en Manche.
+🌊 HOULE : Ouest 0.5 à 1 m en mer du Nord, mais 1 à 2 m en Manche.
+⛅ TEMPS : couvert.
+👁️ VISIBILITE : bonne.
 
-📉 Tendance pour la nuit du 1  au 2, et la journée du mercredi 2 décembre :
-• VENT : Sud à Sud-Ouest 5 à 6, avec menace de 7 dans le détroit jusqu'en milieu de nuit, mollissant 4 à 5 en fin de journée. Rafales.
-• MER : peu agitée à agitée, parfois forte en Manche jusqu'en fin de nuit.
+📉 Tendance pour la nuit du 2  au 3, et la journée du jeudi 3 décembre :
+• VENT : Sud à Sud-Ouest mollissant 3 à 4 en début de nuit, puis secteur Sud 1 à 3 dominant en journée.
+• MER : peu agitée à agitée.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Passages pluvieux ou averses intermittentes ce mardi notamment vers Douai, Lille, Roubaix (cumuls de 5.3 mm).
-🌬️ Vent & Rafales : Vent sensible mais régulier (20 à 30 km/h, pointes à 45 km/h) ce mardi.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mardi.
-❄️ Gelées & Visibilité : Gelées matinales au lever du jour (jusqu'à 0°C) et visibilité localement réduite par des brouillards givrants.
+🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce mercredi (moins de 2.8 mm).
+🌬️ Vent & Rafales : Vent sensible mais régulier (15 à 25 km/h, pointes à 40 km/h) ce mercredi.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mercredi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mercredi, rares grisailles matinales très vite dissipées.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (jeudi 3 décembre au samedi 5 décembre)
@@ -421,33 +395,33 @@ Le vent soufflera du sud-ouest, modéré à assez fort. Il atteindra 25 km/h au 
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "BAIE DE SOMME - LA HAGUE" MIDI (mardi 1 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "BAIE DE SOMME - LA HAGUE" MIDI
 📍 Origine Météo-France. 
-Bulletin côtier pour la bande des 20 milles, de la baie de Somme au cap de la Hague, du lundi 30 novembre 2026 à 12H30 légales.
+Bulletin côtier pour la bande des 20 milles, de la baie de Somme au cap de la Hague, du mardi 1 décembre 2026 à 12H30 légales.
 
 ⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
 • Avis de Grand Frais.
-• VENT : Sud à Sud-Ouest 7. Rafales.
+• En cours et valable jusqu'au mardi 1 décembre à 15H00 UTC
+• VENT : Sud à Sud-Ouest 7 sur nord Cotentin, puis s'étendant vers le large de La Hague à Fécamp ce matin. Rafales.
 
-🌐 Situation générale : Hautes pressions vers 1025/1030 hPa s'étendant des Açores à l'Allemagne, évoluant peu. 
-Dépression complexe 975 hPa sur l'Islande, dépression associé 985 hPa au sud de l'Islande, se décalant vers le nord-est et prévu 975 hPa entre Islande et Irlande la nuit prochaine. Dépression secondaire se creusant autour de 1001 hPa au nord des Açores la nuit prochaine. Flux de secteur Sud-Ouest associé se renforçant sur la Manche et la mer du Nord.
+🌐 Situation générale : Hautes pressions vers 1025/1030 hPa s'étendant des Açores à l'Allemagne, évoluant peu. Dépression complexe 976 hPa au large des Hébrides, se décalant vers le nord-est et prévue 960 hPa entre Islande et Scandinavie cet après-midi. Flux de secteur Sud-Ouest associé se renforçant sur la Manche et la mer du Nord. Dépression relative se creusant en entrée de Manche 1020 hPa mercredi après-midi.
 
-📅 Prévisions pour la journée du mardi 1 décembre :
-🌬️ VENT : Sud à Sud-Ouest 5 à 6, localement 6 à 7 au nord du Cotentin jusqu'en milieu d'après-midi. Rafales.
+📅 Prévisions pour la journée du mercredi 2 décembre :
+🌬️ VENT : Sud à Sud-Ouest 5 à 6, mollissant 4 à 5 l'après-midi, sauf sur nord Cotentin. Rafales.
 🌊 MER : agitée à forte et croisée sur nord Cotentin, mais peu agitée à agitée ailleurs.
-🌊 HOULE : Ouest 1 à 2 m, jusqu'à 2.5 m au nord du Cotentin, mais non significative en baie de Seine.
-⛅ TEMPS : ciel couvert et pluvieux.
-👁️ VISIBILITE : moyenne à mauvaise sous pluie.
+🌊 HOULE : Ouest 1 à 1.5 m, localement 2 à 2.5 m sur nord Cotentin, mais non significative en baie de Seine.
+⛅ TEMPS : très nuageux à couvert, pluie par l'ouest l'après-midi.
+👁️ VISIBILITE : bonne, moyenne sous pluie.
 
-📉 Tendance pour la nuit du 1  au 2, et la journée du mercredi 2 décembre :
-• VENT : Sud à Sud-Ouest 5 à 6, mollissant 4 à 5 en fin de journée. Rafales.
-• MER : agitée à forte et croisée sur nord Cotentin, mais peu agitée à agitée ailleurs.
+📉 Tendance pour la nuit du 2  au 3, et la journée du jeudi 3 décembre :
+• VENT : Sud à Sud-Ouest 4 à 5, revenant Sud à Sud-Est 3 à 4 en milieu de nuit.
+• MER : devenant peu agitée à agitée partout en soirée, puis belle à peu agitée en journée.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Passages pluvieux ou averses intermittentes ce mardi notamment vers Caen, Le Havre, Alençon (cumuls de 7.4 mm).
-🌬️ Vent & Rafales : Vent modéré à assez fort ce mardi, pointes de 55 km/h possibles sous les averses.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mardi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mardi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce mercredi (moins de 1.9 mm).
+🌬️ Vent & Rafales : Vent sensible mais régulier (10 à 25 km/h, pointes à 50 km/h) ce mercredi.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mercredi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mercredi, rares grisailles matinales très vite dissipées.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (jeudi 3 décembre au samedi 5 décembre)
