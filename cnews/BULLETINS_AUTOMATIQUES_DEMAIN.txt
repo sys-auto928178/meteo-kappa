@@ -1,6 +1,6 @@
 ================================================================================
 📡 RAPPORT EXHAUSTIF DES PRÉVISIONS VISUELLES (MODE VISIO EN PLATEAU)
-DATE CIBLE : JEUDI 3 DÉCEMBRE 2026
+DATE CIBLE : VENDREDI 4 DÉCEMBRE 2026
 FICHIER SOURCE : /home/runner/work/meteo-kappa/meteo-kappa/cnews/BULLETINS_AUTOMATIQUES_DEMAIN.json
 ================================================================================
 
@@ -20,32 +20,11 @@ Ce jeudi matin, le réveil se fait dans une ambiance grise et humide, caractéri
 🌞 [3/6] COMMENTAIRE CARTE APRÈS-MIDI (summaryAfternoon) -> Carte J1 Après-midi :
 L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux denses accompagnés d'averses éparses. Le thermomètre affiche des maximales atteignant 12°C à Caen, 12°C à Rouen, 10°C à Lille, 11°C à Laon, 11°C à Brest. Les zones littorales profitent d'une brise marine rafraîchissante qui modère les ardeurs du mercure. En soirée, l'atmosphère conserve une grande douceur idéale pour les sorties et activités de plein air.
 
-🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (jeudi 3 décembre 2026)
-📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
-
-⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
-
-🌐 Situation générale : Thalweg s'étendant de la Norvège à l'ouest du Portugal se décalant vers l'est.
-Dans ce thalweg, dépression relative 1021 hPa à l'ouest du golfe de Gascogne et se décalant lentement vers l'est en se comblant, prévue 1028 hPa à l'ouest de la Bretagne demain soir.
-Nouvel anticyclone prévu 1028 hPa au sud-ouest de l'Irlande à la mi-journée, se renforçant 1034 hPa sur les îles britanniques la nuit prochaine, puis 1039 sur le mer du Nord demain après-midi.
-
-📅 Prévisions pour la journée du jeudi 3 décembre :
-🌬️ VENT : Sud à Sud-Est 2 à 4, revenant Sud-Est l'après-midi.
-🌊 MER : peu agitée.
-🌊 HOULE : Nord 0.5 à 1 m en mer du Nord, Ouest à Sud-Ouest 0.5 à 1 m en Manche.
-⛅ TEMPS : couvert, pluie le matin.
-👁️ VISIBILITE : bonne, localement moyenne sous précipitations.
-
-📉 Tendance pour la nuit du 3  au 4, et la journée du vendredi 4 décembre :
-• VENT : Sud-Est 2 à 4, revenant secteur Est l'après-midi.
-• MER : peu agitée, s'atténuant belle en fin de nuit.
-
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce jeudi (moins de 2.7 mm).
-🌬️ Vent & Rafales : Vent faible à modéré (5 à 15 km/h) ce jeudi. Aucun coup de vent à craindre.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce jeudi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Passages pluvieux ou averses intermittentes ce vendredi notamment vers Lille, Brest (cumuls de 4.2 mm).
+🌬️ Vent & Rafales : Vent faible à modéré (5 à 15 km/h) ce vendredi. Aucun coup de vent à craindre.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce vendredi, rares grisailles matinales très vite dissipées.
 🏔️ Météo montagne
 
     Alpes : Conditions froides et sèches ce jeudi. Gelées matinales généralisées en altitude, températures maximales fraîches en vallée. Isotherme 0°C oscillant vers 2200m.
@@ -98,31 +77,25 @@ L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (jeudi 3 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
 ⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
 
-🌐 Situation générale : Thalweg s'étendant de la Norvège à l'ouest du Portugal se décalant vers l'est.
-Dans ce thalweg, dépression relative 1021 hPa à l'ouest du golfe de Gascogne et se décalant lentement vers l'est en se comblant, prévue 1028 hPa à l'ouest de la Bretagne demain soir.
-Nouvel anticyclone prévu 1028 hPa au sud-ouest de l'Irlande à la mi-journée, se renforçant 1034 hPa sur les îles britanniques la nuit prochaine, puis 1039 sur le mer du Nord demain après-midi.
+🌐 Situation générale : Anticyclone 1033 hPa sur les îles britanniques, se décale vers l'est et prévu 1042 hPa sur l'Allemagne vendredi midi. Dorsale associée 1030 hPa s'étendant jusqu'au large Atlantique évoluant peu. Minimum relatif 1025 hPa au large du Golfe de Gascogne, se décale nord en se comblant en journée.
 
-📅 Prévisions pour la journée du jeudi 3 décembre :
-🌬️ VENT : Sud à Sud-Est 2 à 4, revenant Sud-Est l'après-midi.
-🌊 MER : peu agitée.
-🌊 HOULE : Nord 0.5 à 1 m en mer du Nord, Ouest à Sud-Ouest 0.5 à 1 m en Manche.
-⛅ TEMPS : couvert, pluie le matin.
-👁️ VISIBILITE : bonne, localement moyenne sous précipitations.
-
-📉 Tendance pour la nuit du 3  au 4, et la journée du vendredi 4 décembre :
-• VENT : Sud-Est 2 à 4, revenant secteur Est l'après-midi.
-• MER : peu agitée, s'atténuant belle en fin de nuit.
+📅 Tendance pour la journée du vendredi 4 décembre :
+🌬️ VENT : Sud-Est 2 à 3, parfois 4 en matinée.
+🌊 MER : belle.
+🌊 HOULE : non significative.
+⛅ TEMPS : nuageux à très nuageux avec petites pluies le matin.
+👁️ VISIBILITE : bonne, mais moyenne sous pluie.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce jeudi (moins de 2.2 mm).
-🌬️ Vent & Rafales : Vent faible à modéré (10 à 15 km/h) ce jeudi. Aucun coup de vent à craindre.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce jeudi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce vendredi (moins de 2.4 mm).
+🌬️ Vent & Rafales : Vent faible à modéré (5 à 10 km/h) ce vendredi. Aucun coup de vent à craindre.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce vendredi, rares grisailles matinales très vite dissipées.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (samedi 5 décembre au lundi 7 décembre)
@@ -163,32 +136,26 @@ L'après-midi, le temps est marqué par un ensoleillement agréable avec des tem
 🌊 Température de l’eau : 21°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "AIGUILLON - FRONTIÈRE ESPAGNOLE" MIDI (jeudi 3 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "AIGUILLON - FRONTIÈRE ESPAGNOLE" MATIN
 📍 Origine Météo-France. 
-Bulletin côtier pour la bande des 20 milles, de l'anse de l'Aiguillon à la frontière espagnole, du mercredi 2 décembre 2026 à 12H30 légales.
+Bulletin côtier pour la bande des 20 milles, de l'anse de l'Aiguillon à la frontière espagnole, du jeudi 3 décembre 2026 à 06H15 légales.
 
 ⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
 
-🌐 Situation générale : Thalweg s'étendant de la Norvège à l'ouest du Portugal se décalant vers l'est.
-Dans ce thalweg, dépression relative 1021 hPa à l'ouest du golfe de Gascogne et se décalant lentement vers l'est en se comblant, prévue 1028 hPa à l'ouest de la Bretagne demain soir.
-Nouvel anticyclone prévu 1028 hPa au sud-ouest de l'Irlande à la mi-journée, se renforçant 1034 hPa sur les îles britanniques la nuit prochaine, puis 1039 sur le mer du Nord demain après-midi.
+🌐 Situation générale : Anticyclone 1033 hPa sur les îles britanniques, se décale vers l'est et prévu 1042 hPa sur l'Allemagne vendredi midi. Dorsale associée 1030 hPa s'étendant jusqu'au large Atlantique évoluant peu. Minimum relatif 1025 hPa au large du Golfe de Gascogne, se décale nord en se comblant en journée.
 
-📅 Prévisions pour la journée du jeudi 3 décembre :
-🌬️ VENT : Secteur Sud-Est 2 à 3, revenant secteur Est 1 à 3 l'après-midi.
-🌊 MER : agitée.
-🌊 HOULE : longue d'Ouest à Nord-Ouest 1.5 à 2 m, s'atténuant 1 à 1.5 m en fin de journée.
-⛅ TEMPS : nuageux, quelques bancs de brume sur côte Charente le matin.
-👁️ VISIBILITE :  bonne, localement mauvaise par brume.
-
-📉 Tendance pour la nuit du 3  au 4, et la journée du vendredi 4 décembre :
-• VENT : secteur Est 2 à 3, parfois 4 au début, virant Est à Sud-Est en milieu de nuit.
-• MER : agitée, s'atténuant peu agitée à agitée en journée.
+📅 Tendance pour la journée du vendredi 4 décembre :
+🌬️ VENT :  Est 1 à 3, passagèrement 4 vers l'île de Ré l'après-midi.
+🌊 MER : peu agitée à agitée, s'atténuant peu agitée l'après-midi.
+🌊 HOULE : Nord-Ouest 1 à 1.5 m, s'atténuant 0.5 à 1 m l'après-midi.
+⛅ TEMPS : peu nuageux à nuageux. Bancs de brume côtiers le matin.
+👁️ VISIBILITE : bonne, localement mauvaise par brume.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Temps sec sur l'ensemble du secteur ce jeudi, aucune précipitation mesurable à prévoir.
-🌬️ Vent & Rafales : Vent faible à modéré (5 à 10 km/h) ce jeudi. Aucun coup de vent à craindre.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce jeudi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Temps sec sur l'ensemble du secteur ce vendredi, aucune précipitation mesurable à prévoir.
+🌬️ Vent & Rafales : Vent faible à modéré (5 à 15 km/h) ce vendredi. Aucun coup de vent à craindre.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce vendredi, rares grisailles matinales très vite dissipées.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (samedi 5 décembre au lundi 7 décembre)
@@ -228,31 +195,25 @@ L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (jeudi 3 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
 ⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
 
-🌐 Situation générale : Thalweg s'étendant de la Norvège à l'ouest du Portugal se décalant vers l'est.
-Dans ce thalweg, dépression relative 1021 hPa à l'ouest du golfe de Gascogne et se décalant lentement vers l'est en se comblant, prévue 1028 hPa à l'ouest de la Bretagne demain soir.
-Nouvel anticyclone prévu 1028 hPa au sud-ouest de l'Irlande à la mi-journée, se renforçant 1034 hPa sur les îles britanniques la nuit prochaine, puis 1039 sur le mer du Nord demain après-midi.
+🌐 Situation générale : Anticyclone 1033 hPa sur les îles britanniques, se décale vers l'est et prévu 1042 hPa sur l'Allemagne vendredi midi. Dorsale associée 1030 hPa s'étendant jusqu'au large Atlantique évoluant peu. Minimum relatif 1025 hPa au large du Golfe de Gascogne, se décale nord en se comblant en journée.
 
-📅 Prévisions pour la journée du jeudi 3 décembre :
-🌬️ VENT : Sud à Sud-Est 2 à 4, revenant Sud-Est l'après-midi.
-🌊 MER : peu agitée.
-🌊 HOULE : Nord 0.5 à 1 m en mer du Nord, Ouest à Sud-Ouest 0.5 à 1 m en Manche.
-⛅ TEMPS : couvert, pluie le matin.
-👁️ VISIBILITE : bonne, localement moyenne sous précipitations.
-
-📉 Tendance pour la nuit du 3  au 4, et la journée du vendredi 4 décembre :
-• VENT : Sud-Est 2 à 4, revenant secteur Est l'après-midi.
-• MER : peu agitée, s'atténuant belle en fin de nuit.
+📅 Tendance pour la journée du vendredi 4 décembre :
+🌬️ VENT : Sud-Est 2 à 3, parfois 4 en matinée.
+🌊 MER : belle.
+🌊 HOULE : non significative.
+⛅ TEMPS : nuageux à très nuageux avec petites pluies le matin.
+👁️ VISIBILITE : bonne, mais moyenne sous pluie.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Passages pluvieux ou averses intermittentes ce jeudi notamment vers Gravelines, Offekerque, Marck (cumuls de 4.5 mm).
-🌬️ Vent & Rafales : Vent faible à modéré (10 à 20 km/h) ce jeudi. Aucun coup de vent à craindre.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce jeudi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce vendredi (moins de 0.4 mm).
+🌬️ Vent & Rafales : Vent faible à modéré (5 à 15 km/h) ce vendredi. Aucun coup de vent à craindre.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce vendredi, rares grisailles matinales très vite dissipées.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (samedi 5 décembre au lundi 7 décembre)
@@ -292,31 +253,25 @@ L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (jeudi 3 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
 ⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
 
-🌐 Situation générale : Thalweg s'étendant de la Norvège à l'ouest du Portugal se décalant vers l'est.
-Dans ce thalweg, dépression relative 1021 hPa à l'ouest du golfe de Gascogne et se décalant lentement vers l'est en se comblant, prévue 1028 hPa à l'ouest de la Bretagne demain soir.
-Nouvel anticyclone prévu 1028 hPa au sud-ouest de l'Irlande à la mi-journée, se renforçant 1034 hPa sur les îles britanniques la nuit prochaine, puis 1039 sur le mer du Nord demain après-midi.
+🌐 Situation générale : Anticyclone 1033 hPa sur les îles britanniques, se décale vers l'est et prévu 1042 hPa sur l'Allemagne vendredi midi. Dorsale associée 1030 hPa s'étendant jusqu'au large Atlantique évoluant peu. Minimum relatif 1025 hPa au large du Golfe de Gascogne, se décale nord en se comblant en journée.
 
-📅 Prévisions pour la journée du jeudi 3 décembre :
-🌬️ VENT : Sud à Sud-Est 2 à 4, revenant Sud-Est l'après-midi.
-🌊 MER : peu agitée.
-🌊 HOULE : Nord 0.5 à 1 m en mer du Nord, Ouest à Sud-Ouest 0.5 à 1 m en Manche.
-⛅ TEMPS : couvert, pluie le matin.
-👁️ VISIBILITE : bonne, localement moyenne sous précipitations.
-
-📉 Tendance pour la nuit du 3  au 4, et la journée du vendredi 4 décembre :
-• VENT : Sud-Est 2 à 4, revenant secteur Est l'après-midi.
-• MER : peu agitée, s'atténuant belle en fin de nuit.
+📅 Tendance pour la journée du vendredi 4 décembre :
+🌬️ VENT : Sud-Est 2 à 3, parfois 4 en matinée.
+🌊 MER : belle.
+🌊 HOULE : non significative.
+⛅ TEMPS : nuageux à très nuageux avec petites pluies le matin.
+👁️ VISIBILITE : bonne, mais moyenne sous pluie.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce jeudi (moins de 2.2 mm).
-🌬️ Vent & Rafales : Vent faible à modéré (10 à 15 km/h) ce jeudi. Aucun coup de vent à craindre.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce jeudi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce vendredi (moins de 2.4 mm).
+🌬️ Vent & Rafales : Vent faible à modéré (5 à 15 km/h) ce vendredi. Aucun coup de vent à craindre.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce vendredi, rares grisailles matinales très vite dissipées.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (samedi 5 décembre au lundi 7 décembre)
@@ -356,32 +311,26 @@ L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "BAIE DE SOMME - LA HAGUE" MIDI (jeudi 3 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "BAIE DE SOMME - LA HAGUE" MATIN
 📍 Origine Météo-France. 
-Bulletin côtier pour la bande des 20 milles, de la baie de Somme au cap de la Hague, du mercredi 2 décembre 2026 à 12H30 légales.
+Bulletin côtier pour la bande des 20 milles, de la baie de Somme au cap de la Hague, du jeudi 3 décembre 2026 à 06H30 légales.
 
 ⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
 
-🌐 Situation générale : Thalweg s'étendant de la Norvège à l'ouest du Portugal se décalant vers l'est.
-Dans ce thalweg, dépression relative 1021 hPa à l'ouest du golfe de Gascogne et se décalant lentement vers l'est en se comblant, prévue 1028 hPa à l'ouest de la Bretagne demain soir.
-Nouvel anticyclone prévu 1028 hPa au sud-ouest de l'Irlande à la mi-journée, se renforçant 1034 hPa sur les îles britanniques la nuit prochaine, puis 1039 sur le mer du Nord demain après-midi.
+🌐 Situation générale : Anticyclone 1033 hPa sur les îles britanniques, se décale vers l'est et prévu 1042 hPa sur l'Allemagne vendredi midi. Dorsale associée 1030 hPa s'étendant jusqu'au large Atlantique évoluant peu. Minimum relatif 1025 hPa au large du Golfe de Gascogne, se décale nord en se comblant en journée.
 
-📅 Prévisions pour la journée du jeudi 3 décembre :
-🌬️ VENT : Secteur Sud 3 à 4, localement Variable dépressionnaire 3 à 5 au nord du Cotentin le matin, revenant Sud à Sud-Est 2 à 4 l'après-midi.
-🌊 MER : peu agitée à agitée, localement belle en Baie de Seine, devenant belle à peu agitée partout l'après-midi.
-🌊 HOULE : Ouest 0.5 à 1 m, mais non significative en baie de Seine.
-⛅ TEMPS : très nuageux à couvert et pluvieux.
-👁️ VISIBILITE :  moyenne à mauvaise sous précipitations.
-
-📉 Tendance pour la nuit du 3  au 4, et la journée du vendredi 4 décembre :
-• VENT : Sud à Sud-Est 2 à 4, revenant Est à Sud-Est le matin.
-• MER : belle à peu agitée.
+📅 Tendance pour la journée du vendredi 4 décembre :
+🌬️ VENT : Sud-Est 2 à 3, passagèrement 4.
+🌊 MER : belle, localement peu sur nord Cotentin.
+🌊 HOULE : Ouest à Sud-Ouest 0.5 à 1 m sur nord Cotentin, non significative ailleurs.
+⛅ TEMPS :  nuageux à très nuageux avec petites pluies, s'estompant l'après-midi.
+👁️ VISIBILITE : bonne, mais moyenne sous pluie.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Passages pluvieux ou averses intermittentes ce jeudi notamment vers Le Havre (cumuls de 3.0 mm).
-🌬️ Vent & Rafales : Vent sensible mais régulier (5 à 15 km/h, pointes à 35 km/h) ce jeudi.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce jeudi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce vendredi (moins de 0.1 mm).
+🌬️ Vent & Rafales : Vent faible à modéré (5 à 15 km/h) ce vendredi. Aucun coup de vent à craindre.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce vendredi, rares grisailles matinales très vite dissipées.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (samedi 5 décembre au lundi 7 décembre)
