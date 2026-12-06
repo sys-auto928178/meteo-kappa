@@ -1,6 +1,6 @@
 ================================================================================
 📡 RAPPORT EXHAUSTIF DES PRÉVISIONS VISUELLES (MODE VISIO EN PLATEAU)
-DATE CIBLE : VENDREDI 4 DÉCEMBRE 2026
+DATE CIBLE : LUNDI 7 DÉCEMBRE 2026
 FICHIER SOURCE : /home/runner/work/meteo-kappa/meteo-kappa/cnews/BULLETINS_AUTOMATIQUES_DEMAIN.json
 ================================================================================
 
@@ -20,26 +20,11 @@ Ce vendredi matin, le réveil se fait dans une ambiance grise et humide, caract�
 🌞 [3/6] COMMENTAIRE CARTE APRÈS-MIDI (summaryAfternoon) -> Carte J1 Après-midi :
 L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux denses accompagnés d'averses éparses. Le thermomètre affiche des maximales atteignant 10°C à Brest, 13°C à Rennes, 10°C à Poitiers, 10°C à Lille, 12°C à Paris. Les zones littorales profitent d'une brise marine rafraîchissante qui modère les ardeurs du mercure. En soirée, l'atmosphère conserve une grande douceur idéale pour les sorties et activités de plein air.
 
-🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (vendredi 4 décembre 2026)
-📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
-
-⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
-
-🌐 Situation générale : Anticyclone 1033 hPa sur les îles britanniques, se décale vers l'est et prévu 1042 hPa sur l'Allemagne vendredi midi. Dorsale associée 1030 hPa s'étendant jusqu'au large Atlantique évoluant peu. Minimum relatif 1025 hPa au large du Golfe de Gascogne, se décale nord en se comblant en journée.
-
-📅 Tendance pour la journée du vendredi 4 décembre :
-🌬️ VENT : Sud-Est 2 à 3, parfois 4 en matinée.
-🌊 MER : belle.
-🌊 HOULE : non significative.
-⛅ TEMPS : nuageux à très nuageux avec petites pluies le matin.
-👁️ VISIBILITE : bonne, mais moyenne sous pluie.
-
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Passages pluvieux ou averses intermittentes ce vendredi notamment vers Lille, Brest (cumuls de 4.2 mm).
-🌬️ Vent & Rafales : Vent faible à modéré (5 à 15 km/h) ce vendredi. Aucun coup de vent à craindre.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce vendredi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Temps sec sur l'ensemble du secteur ce lundi, aucune précipitation mesurable à prévoir.
+🌬️ Vent & Rafales : Vent faible à modéré (5 à 15 km/h) ce lundi. Aucun coup de vent à craindre.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce lundi.
+❄️ Gelées & Visibilité : Gelées matinales au lever du jour (jusqu'à -2°C) et visibilité localement réduite par des brouillards givrants.
 🏔️ Météo montagne
 
     Alpes : Conditions froides et sèches ce vendredi. Gelées matinales généralisées en altitude, températures maximales fraîches en vallée. Isotherme 0°C oscillant vers 2200m.
@@ -92,25 +77,25 @@ L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (vendredi 4 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
 ⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
 
-🌐 Situation générale : Anticyclone 1033 hPa sur les îles britanniques, se décale vers l'est et prévu 1042 hPa sur l'Allemagne vendredi midi. Dorsale associée 1030 hPa s'étendant jusqu'au large Atlantique évoluant peu. Minimum relatif 1025 hPa au large du Golfe de Gascogne, se décale nord en se comblant en journée.
+🌐 Situation générale : Anticyclone 1042 hPa sur le nord des îles britanniques, se décalant sur la Mer du Nord à la mi-journée, puis sur le nord de la France demain midi. Dorsale s'étendant jusqu'aux Açores.
 
-📅 Tendance pour la journée du vendredi 4 décembre :
-🌬️ VENT : Sud-Est 2 à 3, parfois 4 en matinée.
+📅 Tendance pour la journée du lundi 7 décembre :
+🌬️ VENT : Variable 2 à 4, secteur Sud dominant le matin.
 🌊 MER : belle.
 🌊 HOULE : non significative.
-⛅ TEMPS : nuageux à très nuageux avec petites pluies le matin.
-👁️ VISIBILITE : bonne, mais moyenne sous pluie.
+⛅ TEMPS : couvert, avec quelques bancs de brume le matin.
+👁️ VISIBILITE : parfois mauvaise par bancs de brume.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce vendredi (moins de 2.4 mm).
-🌬️ Vent & Rafales : Vent faible à modéré (5 à 10 km/h) ce vendredi. Aucun coup de vent à craindre.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce vendredi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Temps sec sur l'ensemble du secteur ce lundi, aucune précipitation mesurable à prévoir.
+🌬️ Vent & Rafales : Vent faible à modéré (10 à 10 km/h) ce lundi. Aucun coup de vent à craindre.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce lundi.
+❄️ Gelées & Visibilité : Gelées matinales au lever du jour (jusqu'à -2°C) et visibilité localement réduite par des brouillards givrants.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (dimanche 6 décembre au mardi 8 décembre)
@@ -151,26 +136,26 @@ L'après-midi, le temps est marqué par un ensoleillement agréable avec des tem
 🌊 Température de l’eau : 21°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "AIGUILLON - FRONTIÈRE ESPAGNOLE" MATIN (vendredi 4 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "AIGUILLON - FRONTIÈRE ESPAGNOLE" MATIN
 📍 Origine Météo-France. 
-Bulletin côtier pour la bande des 20 milles, de l'anse de l'Aiguillon à la frontière espagnole, du jeudi 3 décembre 2026 à 06H15 légales.
+Bulletin côtier pour la bande des 20 milles, de l'anse de l'Aiguillon à la frontière espagnole, du dimanche 6 décembre 2026 à 06H15 légales.
 
 ⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
 
-🌐 Situation générale : Anticyclone 1033 hPa sur les îles britanniques, se décale vers l'est et prévu 1042 hPa sur l'Allemagne vendredi midi. Dorsale associée 1030 hPa s'étendant jusqu'au large Atlantique évoluant peu. Minimum relatif 1025 hPa au large du Golfe de Gascogne, se décale nord en se comblant en journée.
+🌐 Situation générale : Anticyclone 1042 hPa sur le nord des îles britanniques, se décalant sur la Mer du Nord à la mi-journée, puis sur le nord de la France demain midi. Dorsale s'étendant jusqu'aux Açores.
 
-📅 Tendance pour la journée du vendredi 4 décembre :
-🌬️ VENT :  Est 1 à 3, passagèrement 4 vers l'île de Ré l'après-midi.
-🌊 MER : peu agitée à agitée, s'atténuant peu agitée l'après-midi.
-🌊 HOULE : Nord-Ouest 1 à 1.5 m, s'atténuant 0.5 à 1 m l'après-midi.
-⛅ TEMPS : peu nuageux à nuageux. Bancs de brume côtiers le matin.
-👁️ VISIBILITE : bonne, localement mauvaise par brume.
+📅 Tendance pour la journée du lundi 7 décembre :
+🌬️ VENT : secteur Est 2 à 4, mollissant progressivement secteur Nord-Est 1 à 3.
+🌊 MER : s'atténuant peu agitée.
+🌊 HOULE : longue d'Ouest à Nord-Ouest s'atténuant autour de 1 m.
+⛅ TEMPS : très nuageux à couvert, avec quelques bancs de brume le matin.
+👁️ VISIBILITE : bonne, parfois mauvaise par bancs de brume.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Temps sec sur l'ensemble du secteur ce vendredi, aucune précipitation mesurable à prévoir.
-🌬️ Vent & Rafales : Vent faible à modéré (5 à 15 km/h) ce vendredi. Aucun coup de vent à craindre.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce vendredi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Temps sec sur l'ensemble du secteur ce lundi, aucune précipitation mesurable à prévoir.
+🌬️ Vent & Rafales : Vent faible à modéré (10 à 15 km/h) ce lundi. Aucun coup de vent à craindre.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce lundi.
+❄️ Gelées & Visibilité : Gelées matinales au lever du jour (jusqu'à 0°C) et visibilité localement réduite par des brouillards givrants.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (dimanche 6 décembre au mardi 8 décembre)
@@ -210,25 +195,25 @@ L'après-midi, le temps est marqué par un ensoleillement agréable avec des tem
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (vendredi 4 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
 ⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
 
-🌐 Situation générale : Anticyclone 1033 hPa sur les îles britanniques, se décale vers l'est et prévu 1042 hPa sur l'Allemagne vendredi midi. Dorsale associée 1030 hPa s'étendant jusqu'au large Atlantique évoluant peu. Minimum relatif 1025 hPa au large du Golfe de Gascogne, se décale nord en se comblant en journée.
+🌐 Situation générale : Anticyclone 1042 hPa sur le nord des îles britanniques, se décalant sur la Mer du Nord à la mi-journée, puis sur le nord de la France demain midi. Dorsale s'étendant jusqu'aux Açores.
 
-📅 Tendance pour la journée du vendredi 4 décembre :
-🌬️ VENT : Sud-Est 2 à 3, parfois 4 en matinée.
+📅 Tendance pour la journée du lundi 7 décembre :
+🌬️ VENT : Variable 2 à 4, secteur Sud dominant le matin.
 🌊 MER : belle.
 🌊 HOULE : non significative.
-⛅ TEMPS : nuageux à très nuageux avec petites pluies le matin.
-👁️ VISIBILITE : bonne, mais moyenne sous pluie.
+⛅ TEMPS : couvert, avec quelques bancs de brume le matin.
+👁️ VISIBILITE : parfois mauvaise par bancs de brume.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce vendredi (moins de 0.4 mm).
-🌬️ Vent & Rafales : Vent faible à modéré (5 à 15 km/h) ce vendredi. Aucun coup de vent à craindre.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce vendredi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Temps sec sur l'ensemble du secteur ce lundi, aucune précipitation mesurable à prévoir.
+🌬️ Vent & Rafales : Vent faible à modéré (10 à 15 km/h) ce lundi. Aucun coup de vent à craindre.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce lundi.
+❄️ Gelées & Visibilité : Gelées matinales au lever du jour (jusqu'à 0°C) et visibilité localement réduite par des brouillards givrants.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (dimanche 6 décembre au mardi 8 décembre)
@@ -268,25 +253,25 @@ L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (vendredi 4 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
 ⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
 
-🌐 Situation générale : Anticyclone 1033 hPa sur les îles britanniques, se décale vers l'est et prévu 1042 hPa sur l'Allemagne vendredi midi. Dorsale associée 1030 hPa s'étendant jusqu'au large Atlantique évoluant peu. Minimum relatif 1025 hPa au large du Golfe de Gascogne, se décale nord en se comblant en journée.
+🌐 Situation générale : Anticyclone 1042 hPa sur le nord des îles britanniques, se décalant sur la Mer du Nord à la mi-journée, puis sur le nord de la France demain midi. Dorsale s'étendant jusqu'aux Açores.
 
-📅 Tendance pour la journée du vendredi 4 décembre :
-🌬️ VENT : Sud-Est 2 à 3, parfois 4 en matinée.
+📅 Tendance pour la journée du lundi 7 décembre :
+🌬️ VENT : Variable 2 à 4, secteur Sud dominant le matin.
 🌊 MER : belle.
 🌊 HOULE : non significative.
-⛅ TEMPS : nuageux à très nuageux avec petites pluies le matin.
-👁️ VISIBILITE : bonne, mais moyenne sous pluie.
+⛅ TEMPS : couvert, avec quelques bancs de brume le matin.
+👁️ VISIBILITE : parfois mauvaise par bancs de brume.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce vendredi (moins de 2.4 mm).
-🌬️ Vent & Rafales : Vent faible à modéré (5 à 15 km/h) ce vendredi. Aucun coup de vent à craindre.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce vendredi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Temps sec sur l'ensemble du secteur ce lundi, aucune précipitation mesurable à prévoir.
+🌬️ Vent & Rafales : Vent faible à modéré (10 à 10 km/h) ce lundi. Aucun coup de vent à craindre.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce lundi.
+❄️ Gelées & Visibilité : Gelées matinales au lever du jour (jusqu'à -2°C) et visibilité localement réduite par des brouillards givrants.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (dimanche 6 décembre au mardi 8 décembre)
@@ -326,26 +311,26 @@ L'après-midi, le temps est marqué par un ensoleillement agréable avec des tem
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "BAIE DE SOMME - LA HAGUE" MATIN (vendredi 4 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "BAIE DE SOMME - LA HAGUE" MATIN
 📍 Origine Météo-France. 
-Bulletin côtier pour la bande des 20 milles, de la baie de Somme au cap de la Hague, du jeudi 3 décembre 2026 à 06H30 légales.
+Bulletin côtier pour la bande des 20 milles, de la baie de Somme au cap de la Hague, du dimanche 6 décembre 2026 à 06H30 légales.
 
 ⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
 
-🌐 Situation générale : Anticyclone 1033 hPa sur les îles britanniques, se décale vers l'est et prévu 1042 hPa sur l'Allemagne vendredi midi. Dorsale associée 1030 hPa s'étendant jusqu'au large Atlantique évoluant peu. Minimum relatif 1025 hPa au large du Golfe de Gascogne, se décale nord en se comblant en journée.
+🌐 Situation générale : Anticyclone 1042 hPa sur le nord des îles britanniques, se décalant sur la Mer du Nord à la mi-journée, puis sur le nord de la France demain midi. Dorsale s'étendant jusqu'aux Açores.
 
-📅 Tendance pour la journée du vendredi 4 décembre :
-🌬️ VENT : Sud-Est 2 à 3, passagèrement 4.
-🌊 MER : belle, localement peu sur nord Cotentin.
-🌊 HOULE : Ouest à Sud-Ouest 0.5 à 1 m sur nord Cotentin, non significative ailleurs.
-⛅ TEMPS :  nuageux à très nuageux avec petites pluies, s'estompant l'après-midi.
-👁️ VISIBILITE : bonne, mais moyenne sous pluie.
+📅 Tendance pour la journée du lundi 7 décembre :
+🌬️ VENT : secteur Sud-Est 2 à 4, mollissant 1 à 3 l'après-midi.
+🌊 MER : belle à peu agitée.
+🌊 HOULE : Nord-Est 0.5 à 1 m vers Baie de Seine et nord Cotentin, s'amortissant l'après-midi, mais non significative ailleurs.
+⛅ TEMPS : nuageux, avec quelques bancs de brume le matin, puis éclaircies l'après-midi.
+👁️ VISIBILITE : mauvaise par bancs de brume, puis bonne.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce vendredi (moins de 0.1 mm).
-🌬️ Vent & Rafales : Vent faible à modéré (5 à 15 km/h) ce vendredi. Aucun coup de vent à craindre.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce vendredi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Temps sec sur l'ensemble du secteur ce lundi, aucune précipitation mesurable à prévoir.
+🌬️ Vent & Rafales : Vent faible à modéré (5 à 10 km/h) ce lundi. Aucun coup de vent à craindre.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce lundi.
+❄️ Gelées & Visibilité : Gelées matinales au lever du jour (jusqu'à -2°C) et visibilité localement réduite par des brouillards givrants.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (dimanche 6 décembre au mardi 8 décembre)
