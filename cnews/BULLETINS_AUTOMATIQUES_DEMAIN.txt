@@ -1,6 +1,6 @@
 ================================================================================
 📡 RAPPORT EXHAUSTIF DES PRÉVISIONS VISUELLES (MODE VISIO EN PLATEAU)
-DATE CIBLE : LUNDI 7 DÉCEMBRE 2026
+DATE CIBLE : MARDI 8 DÉCEMBRE 2026
 FICHIER SOURCE : /home/runner/work/meteo-kappa/meteo-kappa/cnews/BULLETINS_AUTOMATIQUES_DEMAIN.json
 ================================================================================
 
@@ -20,26 +20,11 @@ Ce lundi matin, le réveil se fait dans une ambiance lumineuse et vivifiante apr
 🌞 [3/6] COMMENTAIRE CARTE APRÈS-MIDI (summaryAfternoon) -> Carte J1 Après-midi :
 L'après-midi, le temps est marqué par un ensoleillement agréable avec des températures de saison particulièrement douces. Le thermomètre affiche des maximales atteignant 8°C à Rouen, 10°C à Rennes, 5°C à Paris, 5°C à Brest, 6°C à Tours. Les zones littorales profitent d'une brise marine rafraîchissante qui modère les ardeurs du mercure. En soirée, l'atmosphère conserve une grande douceur idéale pour les sorties et activités de plein air.
 
-🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (lundi 7 décembre 2026)
-📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
-
-⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
-
-🌐 Situation générale : Anticyclone 1042 hPa sur le nord des îles britanniques, se décalant sur la Mer du Nord à la mi-journée, puis sur le nord de la France demain midi. Dorsale s'étendant jusqu'aux Açores.
-
-📅 Tendance pour la journée du lundi 7 décembre :
-🌬️ VENT : Variable 2 à 4, secteur Sud dominant le matin.
-🌊 MER : belle.
-🌊 HOULE : non significative.
-⛅ TEMPS : couvert, avec quelques bancs de brume le matin.
-👁️ VISIBILITE : parfois mauvaise par bancs de brume.
-
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Temps sec sur l'ensemble du secteur ce lundi, aucune précipitation mesurable à prévoir.
-🌬️ Vent & Rafales : Vent faible à modéré (5 à 15 km/h) ce lundi. Aucun coup de vent à craindre.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce lundi.
-❄️ Gelées & Visibilité : Gelées matinales au lever du jour (jusqu'à -2°C) et visibilité localement réduite par des brouillards givrants.
+🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce mardi (moins de 0.1 mm).
+🌬️ Vent & Rafales : Vent faible à modéré (5 à 10 km/h) ce mardi. Aucun coup de vent à craindre.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mardi.
+❄️ Gelées & Visibilité : Gelées matinales au lever du jour (jusqu'à -4°C) et visibilité localement réduite par des brouillards givrants.
 🏔️ Météo montagne
 
     Alpes : Conditions froides et sèches ce lundi. Gelées matinales généralisées en altitude, températures maximales fraîches en vallée. Isotherme 0°C oscillant vers 2200m.
@@ -92,24 +77,28 @@ L'après-midi, le temps est marqué par un ensoleillement agréable avec des tem
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (lundi 7 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
 ⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
 
-🌐 Situation générale : Anticyclone 1042 hPa sur le nord des îles britanniques, se décalant sur la Mer du Nord à la mi-journée, puis sur le nord de la France demain midi. Dorsale s'étendant jusqu'aux Açores.
+🌐 Situation générale : Anticyclone 1041 hPa sur la Belgique, prévu 1040 hPa en soirée sur le nord-ouest de la France, puis 1038 hPa demain après-midi sur le golfe de Gascogne. Dorsale associée s'étendant jusqu'à Madère.
 
-📅 Tendance pour la journée du lundi 7 décembre :
-🌬️ VENT : Variable 2 à 4, secteur Sud dominant le matin.
-🌊 MER : belle.
+📅 Prévisions pour la journée du mardi 8 décembre :
+🌬️ VENT : Nord-Ouest 3 à 4.
+🌊 MER : belle à peu agitée.
 🌊 HOULE : non significative.
-⛅ TEMPS : couvert, avec quelques bancs de brume le matin.
-👁️ VISIBILITE : parfois mauvaise par bancs de brume.
+⛅ TEMPS : très nuageux à couvert, localement quelques bancs de brume le matin
+👁️ VISIBILITE : moyenne à bonne, localement mauvaise par bancs de brume le matin.
+
+📉 Tendance pour la nuit du 8  au 9, et la journée du mercredi 9 décembre :
+• VENT : Ouest à Nord-Ouest 3 à 4, fraîchissant 5 à 6 la nuit puis mollissant Nord à Nord-Ouest 4 à 5 en fin de journée.
+• MER : peu agitée à agitée.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Temps sec sur l'ensemble du secteur ce lundi, aucune précipitation mesurable à prévoir.
-🌬️ Vent & Rafales : Vent faible à modéré (10 à 10 km/h) ce lundi. Aucun coup de vent à craindre.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce lundi.
+🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce mardi (moins de 0.1 mm).
+🌬️ Vent & Rafales : Vent faible à modéré (10 à 15 km/h) ce mardi. Aucun coup de vent à craindre.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mardi.
 ❄️ Gelées & Visibilité : Gelées matinales au lever du jour (jusqu'à -2°C) et visibilité localement réduite par des brouillards givrants.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
@@ -151,26 +140,30 @@ L'après-midi, le temps est marqué par un ensoleillement agréable avec des tem
 🌊 Température de l’eau : 21°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "AIGUILLON - FRONTIÈRE ESPAGNOLE" MATIN (lundi 7 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "AIGUILLON - FRONTIÈRE ESPAGNOLE" MIDI
 📍 Origine Météo-France. 
-Bulletin côtier pour la bande des 20 milles, de l'anse de l'Aiguillon à la frontière espagnole, du dimanche 6 décembre 2026 à 06H15 légales.
+Bulletin côtier pour la bande des 20 milles, de l'anse de l'Aiguillon à la frontière espagnole, du lundi 7 décembre 2026 à 12H30 légales.
 
 ⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
 
-🌐 Situation générale : Anticyclone 1042 hPa sur le nord des îles britanniques, se décalant sur la Mer du Nord à la mi-journée, puis sur le nord de la France demain midi. Dorsale s'étendant jusqu'aux Açores.
+🌐 Situation générale : Anticyclone 1041 hPa sur la Belgique, prévu 1040 hPa en soirée sur le nord-ouest de la France, puis 1038 hPa demain après-midi sur le golfe de Gascogne. Dorsale associée s'étendant jusqu'à Madère.
 
-📅 Tendance pour la journée du lundi 7 décembre :
-🌬️ VENT : secteur Est 2 à 4, mollissant progressivement secteur Nord-Est 1 à 3.
-🌊 MER : s'atténuant peu agitée.
-🌊 HOULE : longue d'Ouest à Nord-Ouest s'atténuant autour de 1 m.
-⛅ TEMPS : très nuageux à couvert, avec quelques bancs de brume le matin.
-👁️ VISIBILITE : bonne, parfois mauvaise par bancs de brume.
+📅 Prévisions pour la journée du mardi 8 décembre :
+🌬️ VENT : Nord à Nord-Est 2 à 4, mais localement Variable 1 à 3 au sud de Biscarrosse jusqu'en milieu d'après-midi.
+🌊 MER : peu agitée.
+🌊 HOULE : devenant non significative.
+⛅ TEMPS : nuageux à très nuageux, quelques bancs de brume.
+👁️ VISIBILITE : bonne, mais localement mauvaise par bancs de brume le matin.
+
+📉 Tendance pour la nuit du 8  au 9, et la journée du mercredi 9 décembre :
+• VENT : secteur Nord-Est 2 à 4, virant progressivement Nord-Ouest 3 à 4 par le nord en fin de nuit et journée, puis fraîchissant localement 4 à 5 sur côte Charente et nord Gironde l'après-midi.
+• MER : peu agitée, devenant agitée au nord d'Arcachon l'après-midi.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Temps sec sur l'ensemble du secteur ce lundi, aucune précipitation mesurable à prévoir.
-🌬️ Vent & Rafales : Vent faible à modéré (10 à 15 km/h) ce lundi. Aucun coup de vent à craindre.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce lundi.
-❄️ Gelées & Visibilité : Gelées matinales au lever du jour (jusqu'à 0°C) et visibilité localement réduite par des brouillards givrants.
+🌧️ Pluies & Humidité : Temps sec sur l'ensemble du secteur ce mardi, aucune précipitation mesurable à prévoir.
+🌬️ Vent & Rafales : Vent faible à modéré (5 à 15 km/h) ce mardi. Aucun coup de vent à craindre.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mardi.
+❄️ Gelées & Visibilité : Gelées matinales au lever du jour (jusqu'à -1°C) et visibilité localement réduite par des brouillards givrants.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (mercredi 9 décembre au vendredi 11 décembre)
@@ -210,25 +203,29 @@ L'après-midi, le temps est marqué par un ensoleillement agréable avec des tem
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (lundi 7 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
 ⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
 
-🌐 Situation générale : Anticyclone 1042 hPa sur le nord des îles britanniques, se décalant sur la Mer du Nord à la mi-journée, puis sur le nord de la France demain midi. Dorsale s'étendant jusqu'aux Açores.
+🌐 Situation générale : Anticyclone 1041 hPa sur la Belgique, prévu 1040 hPa en soirée sur le nord-ouest de la France, puis 1038 hPa demain après-midi sur le golfe de Gascogne. Dorsale associée s'étendant jusqu'à Madère.
 
-📅 Tendance pour la journée du lundi 7 décembre :
-🌬️ VENT : Variable 2 à 4, secteur Sud dominant le matin.
-🌊 MER : belle.
+📅 Prévisions pour la journée du mardi 8 décembre :
+🌬️ VENT : Nord-Ouest 3 à 4.
+🌊 MER : belle à peu agitée.
 🌊 HOULE : non significative.
-⛅ TEMPS : couvert, avec quelques bancs de brume le matin.
-👁️ VISIBILITE : parfois mauvaise par bancs de brume.
+⛅ TEMPS : très nuageux à couvert, localement quelques bancs de brume le matin
+👁️ VISIBILITE : moyenne à bonne, localement mauvaise par bancs de brume le matin.
+
+📉 Tendance pour la nuit du 8  au 9, et la journée du mercredi 9 décembre :
+• VENT : Ouest à Nord-Ouest 3 à 4, fraîchissant 5 à 6 la nuit puis mollissant Nord à Nord-Ouest 4 à 5 en fin de journée.
+• MER : peu agitée à agitée.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Temps sec sur l'ensemble du secteur ce lundi, aucune précipitation mesurable à prévoir.
-🌬️ Vent & Rafales : Vent faible à modéré (10 à 15 km/h) ce lundi. Aucun coup de vent à craindre.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce lundi.
-❄️ Gelées & Visibilité : Gelées matinales au lever du jour (jusqu'à 0°C) et visibilité localement réduite par des brouillards givrants.
+🌧️ Pluies & Humidité : Passages pluvieux ou averses intermittentes ce mardi notamment vers Lefaux (cumuls de 3.3 mm).
+🌬️ Vent & Rafales : Vent faible à modéré (10 à 15 km/h) ce mardi. Aucun coup de vent à craindre.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mardi.
+❄️ Gelées & Visibilité : Gelées matinales au lever du jour (jusqu'à -1°C) et visibilité localement réduite par des brouillards givrants.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (mercredi 9 décembre au vendredi 11 décembre)
@@ -268,24 +265,28 @@ L'après-midi, le temps est marqué par un ensoleillement agréable avec des tem
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (lundi 7 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
 ⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
 
-🌐 Situation générale : Anticyclone 1042 hPa sur le nord des îles britanniques, se décalant sur la Mer du Nord à la mi-journée, puis sur le nord de la France demain midi. Dorsale s'étendant jusqu'aux Açores.
+🌐 Situation générale : Anticyclone 1041 hPa sur la Belgique, prévu 1040 hPa en soirée sur le nord-ouest de la France, puis 1038 hPa demain après-midi sur le golfe de Gascogne. Dorsale associée s'étendant jusqu'à Madère.
 
-📅 Tendance pour la journée du lundi 7 décembre :
-🌬️ VENT : Variable 2 à 4, secteur Sud dominant le matin.
-🌊 MER : belle.
+📅 Prévisions pour la journée du mardi 8 décembre :
+🌬️ VENT : Nord-Ouest 3 à 4.
+🌊 MER : belle à peu agitée.
 🌊 HOULE : non significative.
-⛅ TEMPS : couvert, avec quelques bancs de brume le matin.
-👁️ VISIBILITE : parfois mauvaise par bancs de brume.
+⛅ TEMPS : très nuageux à couvert, localement quelques bancs de brume le matin
+👁️ VISIBILITE : moyenne à bonne, localement mauvaise par bancs de brume le matin.
+
+📉 Tendance pour la nuit du 8  au 9, et la journée du mercredi 9 décembre :
+• VENT : Ouest à Nord-Ouest 3 à 4, fraîchissant 5 à 6 la nuit puis mollissant Nord à Nord-Ouest 4 à 5 en fin de journée.
+• MER : peu agitée à agitée.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Temps sec sur l'ensemble du secteur ce lundi, aucune précipitation mesurable à prévoir.
-🌬️ Vent & Rafales : Vent faible à modéré (10 à 10 km/h) ce lundi. Aucun coup de vent à craindre.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce lundi.
+🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce mardi (moins de 0.1 mm).
+🌬️ Vent & Rafales : Vent faible à modéré (10 à 15 km/h) ce mardi. Aucun coup de vent à craindre.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mardi.
 ❄️ Gelées & Visibilité : Gelées matinales au lever du jour (jusqu'à -2°C) et visibilité localement réduite par des brouillards givrants.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
@@ -326,26 +327,30 @@ L'après-midi, le temps est marqué par un ensoleillement agréable avec des tem
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "BAIE DE SOMME - LA HAGUE" MATIN (lundi 7 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "BAIE DE SOMME - LA HAGUE" MIDI
 📍 Origine Météo-France. 
-Bulletin côtier pour la bande des 20 milles, de la baie de Somme au cap de la Hague, du dimanche 6 décembre 2026 à 06H30 légales.
+Bulletin côtier pour la bande des 20 milles, de la baie de Somme au cap de la Hague, du lundi 7 décembre 2026 à 12H30 légales.
 
 ⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
 
-🌐 Situation générale : Anticyclone 1042 hPa sur le nord des îles britanniques, se décalant sur la Mer du Nord à la mi-journée, puis sur le nord de la France demain midi. Dorsale s'étendant jusqu'aux Açores.
+🌐 Situation générale : Anticyclone 1041 hPa sur la Belgique, prévu 1040 hPa en soirée sur le nord-ouest de la France, puis 1038 hPa demain après-midi sur le golfe de Gascogne. Dorsale associée s'étendant jusqu'à Madère.
 
-📅 Tendance pour la journée du lundi 7 décembre :
-🌬️ VENT : secteur Sud-Est 2 à 4, mollissant 1 à 3 l'après-midi.
+📅 Prévisions pour la journée du mardi 8 décembre :
+🌬️ VENT : Ouest à Sud-Ouest 2 à 4, virant progressivement Nord-Ouest 3 à 4 par l'ouest.
 🌊 MER : belle à peu agitée.
-🌊 HOULE : Nord-Est 0.5 à 1 m vers Baie de Seine et nord Cotentin, s'amortissant l'après-midi, mais non significative ailleurs.
-⛅ TEMPS : nuageux, avec quelques bancs de brume le matin, puis éclaircies l'après-midi.
-👁️ VISIBILITE : mauvaise par bancs de brume, puis bonne.
+🌊 HOULE : Ouest 0.5 à 1 m au nord du Cotentin.
+⛅ TEMPS : ciel très nuageux à couvert, pluies faibles ou bruines éparses.
+👁️ VISIBILITE : bonne, localement moyenne sous précipitations.
+
+📉 Tendance pour la nuit du 8  au 9, et la journée du mercredi 9 décembre :
+• VENT : revenant Ouest 3 à 4 en soirée, fraîchissant Nord-Ouest 4 à 5 la nuit, parfois 6 de La Baie de Somme au Havre.
+• MER : peu agitée à agitée.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Temps sec sur l'ensemble du secteur ce lundi, aucune précipitation mesurable à prévoir.
-🌬️ Vent & Rafales : Vent faible à modéré (5 à 10 km/h) ce lundi. Aucun coup de vent à craindre.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce lundi.
-❄️ Gelées & Visibilité : Gelées matinales au lever du jour (jusqu'à -2°C) et visibilité localement réduite par des brouillards givrants.
+🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce mardi (moins de 0.1 mm).
+🌬️ Vent & Rafales : Vent faible à modéré (5 à 15 km/h) ce mardi. Aucun coup de vent à craindre.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mardi.
+❄️ Gelées & Visibilité : Gelées matinales au lever du jour (jusqu'à -3°C) et visibilité localement réduite par des brouillards givrants.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (mercredi 9 décembre au vendredi 11 décembre)
