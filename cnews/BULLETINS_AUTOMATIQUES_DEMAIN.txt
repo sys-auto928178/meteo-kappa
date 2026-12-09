@@ -1,6 +1,6 @@
 ================================================================================
 📡 RAPPORT EXHAUSTIF DES PRÉVISIONS VISUELLES (MODE VISIO EN PLATEAU)
-DATE CIBLE : MERCREDI 9 DÉCEMBRE 2026
+DATE CIBLE : JEUDI 10 DÉCEMBRE 2026
 FICHIER SOURCE : /home/runner/work/meteo-kappa/meteo-kappa/cnews/BULLETINS_AUTOMATIQUES_DEMAIN.json
 ================================================================================
 
@@ -20,31 +20,11 @@ Ce mercredi matin, le réveil se fait dans une ambiance grise et humide, caract�
 🌞 [3/6] COMMENTAIRE CARTE APRÈS-MIDI (summaryAfternoon) -> Carte J1 Après-midi :
 L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux denses accompagnés d'averses éparses. Le thermomètre affiche des maximales atteignant 13°C à Paris, 12°C à Lille, 13°C à Caen, 14°C à Rennes, 11°C à Laon. Les zones littorales profitent d'une brise marine rafraîchissante qui modère les ardeurs du mercure. En soirée, l'atmosphère conserve une grande douceur idéale pour les sorties et activités de plein air.
 
-🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (mercredi 9 décembre 2026)
-📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
-
-⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
-
-🌐 Situation générale : Anticyclone 1040 hPa sur l'ouest de la France, se décalant vers l'ouest, prévu 1035 hPa à l'ouest de la Corogne demain après-midi.
-Perturbation circulant sur les îles britanniques, puis la Mer du Nord.
-
-📅 Prévisions pour la journée du mercredi 9 décembre :
-🌬️ VENT : Ouest à Nord-Ouest 5 à 6, mollissant 4 à 5 l'après-midi.
-🌊 MER : peu agitée à agitée.
-🌊 HOULE : s'amplifiant Sud-Ouest 0.5 à 1 m.
-⛅ TEMPS : ciel très nuageux à couvert, quelques pluies.
-👁️ VISIBILITE : moyenne sous précipitations.
-
-📉 Tendance pour la nuit du 9  au 10, et la journée du jeudi 10 décembre :
-• VENT : Ouest à Nord-Ouest 4 à 5, fraîchissant Ouest à Sud-Ouest 5 à 6 en seconde partie de nuit, puis virant Ouest à Nord-Ouest le matin, parfois 7. Rafales.
-• MER : peu agitée à agitée, devenant agitée à forte le matin.
-
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce mercredi (moins de 2.9 mm).
-🌬️ Vent & Rafales : Vent sensible mais régulier (10 à 20 km/h, pointes à 40 km/h) ce mercredi.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mercredi.
-❄️ Gelées & Visibilité : Gelées matinales au lever du jour (jusqu'à 0°C) et visibilité localement réduite par des brouillards givrants.
+🌧️ Pluies & Humidité : Passages pluvieux ou averses intermittentes ce jeudi notamment vers Lille, Laon, Caen (cumuls de 8.5 mm).
+🌬️ Vent & Rafales : Vent modéré à assez fort ce jeudi, pointes de 55 km/h possibles sous les averses.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce jeudi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
 🏔️ Météo montagne
 
     Alpes : Conditions froides et sèches ce mercredi. Gelées matinales généralisées en altitude, températures maximales fraîches en vallée. Isotherme 0°C oscillant vers 2200m.
@@ -97,30 +77,31 @@ L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (mercredi 9 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
-⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
+⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
+• Avis de grand frais
+• VENT : Sud-Ouest 7. Rafales.
 
-🌐 Situation générale : Anticyclone 1040 hPa sur l'ouest de la France, se décalant vers l'ouest, prévu 1035 hPa à l'ouest de la Corogne demain après-midi.
-Perturbation circulant sur les îles britanniques, puis la Mer du Nord.
+🌐 Situation générale : Anticyclone 1036 hPa au nord-ouest de la Corogne, se décale vers le sud-ouest en s'affaissant, prévu 1033 hPa au large du Portugal jeudi après-midi. Dorsale associée 1035 hPa s'étendant jusqu'au sud de la France, prévue s'affaisser 1020 à 1025 hPa jeudi après-midi. Nouveau thalweg prévu balayer la Manche demain.
 
-📅 Prévisions pour la journée du mercredi 9 décembre :
-🌬️ VENT : Ouest à Nord-Ouest 5 à 6, mollissant 4 à 5 l'après-midi.
-🌊 MER : peu agitée à agitée.
-🌊 HOULE : s'amplifiant Sud-Ouest 0.5 à 1 m.
-⛅ TEMPS : ciel très nuageux à couvert, quelques pluies.
-👁️ VISIBILITE : moyenne sous précipitations.
+📅 Prévisions pour la journée du jeudi 10 décembre :
+🌬️ VENT : Ouest à Sud-Ouest 5 à 6, parfois 7, puis virant Nord-Ouest l'après-midi. Rafales.
+🌊 MER : agitée à forte en Manche, mais agitée en Mer du Nord.
+🌊 HOULE : non significative, s'établissant Sud-Ouest 0.5 à 1 m l'après-midi.
+⛅ TEMPS : couvert avec pluie, puis averses.
+👁️ VISIBILITE : moyenne à mauvaise sous précipitations.
 
-📉 Tendance pour la nuit du 9  au 10, et la journée du jeudi 10 décembre :
-• VENT : Ouest à Nord-Ouest 4 à 5, fraîchissant Ouest à Sud-Ouest 5 à 6 en seconde partie de nuit, puis virant Ouest à Nord-Ouest le matin, parfois 7. Rafales.
-• MER : peu agitée à agitée, devenant agitée à forte le matin.
+📉 Tendance pour la nuit du 10  au 11, et la journée du vendredi 11 décembre :
+• VENT : Nord-Ouest 5 à 6 avec rafales, mollissant 4 à 5 la nuit.
+• MER : agitée, localement forte en Manche, s'atténuant peu agitée à agitée en fin de nuit.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Passages pluvieux ou averses intermittentes ce mercredi notamment vers Lille, Dunkerque, Valenciennes (cumuls de 5.7 mm).
-🌬️ Vent & Rafales : Vent sensible mais régulier (15 à 25 km/h, pointes à 50 km/h) ce mercredi.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mercredi.
-❄️ Gelées & Visibilité : Gelées matinales au lever du jour (jusqu'à 0°C) et visibilité localement réduite par des brouillards givrants.
+🌧️ Pluies & Humidité : Pluies soutenues et régulières ce jeudi avec des cumuls notables (jusqu'à 15.4 mm localement).
+🌬️ Vent & Rafales : Vent modéré à assez fort ce jeudi, pointes de 65 km/h possibles sous les averses.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce jeudi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (vendredi 11 décembre au dimanche 13 décembre)
@@ -161,33 +142,32 @@ L'après-midi, le temps est marqué par un ensoleillement agréable avec des tem
 🌊 Température de l’eau : 21°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "AIGUILLON - FRONTIÈRE ESPAGNOLE" MIDI (mercredi 9 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "AIGUILLON - FRONTIÈRE ESPAGNOLE" MIDI
 📍 Origine Météo-France. 
-Bulletin côtier pour la bande des 20 milles, de l'anse de l'Aiguillon à la frontière espagnole, du mardi 8 décembre 2026 à 12H30 légales.
+Bulletin côtier pour la bande des 20 milles, de l'anse de l'Aiguillon à la frontière espagnole, du mercredi 9 décembre 2026 à 12H30 légales.
 
 ⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
 
-🌐 Situation générale : Anticyclone 1040 hPa sur l'ouest de la France, se décalant vers l'ouest, prévu 1035 hPa à l'ouest de la Corogne demain après-midi.
-Perturbation circulant sur les îles britanniques, puis la Mer du Nord.
+🌐 Situation générale : Anticyclone 1036 hPa au nord-ouest de la Corogne, se décale vers le sud-ouest en s'affaissant, prévu 1033 hPa au large du Portugal jeudi après-midi. Dorsale associée 1035 hPa s'étendant jusqu'au sud de la France, prévue s'affaisser 1020 à 1025 hPa jeudi après-midi. Nouveau thalweg prévu balayer la Manche demain.
 
-📅 Prévisions pour la journée du mercredi 9 décembre :
-🌬️ VENT : Variable 2 à 4, fraîchissant Nord-Ouest 3 à 4 au nord d'Arcachon l'après-midi.
-🌊 MER : peu agitée, devenant agitée sur côte Charente l'après-midi.
-🌊 HOULE : s'amplifiant longue d'Ouest 0.5 à 1 m.
-⛅ TEMPS : ciel très nuageux à couvert, quelques pluies.
-👁️ VISIBILITE : parfois moyenne sous pluie.
+📅 Prévisions pour la journée du jeudi 10 décembre :
+🌬️ VENT : 
+- au nord d'Arcachon : fraîchissant Nord-Ouest 4 à 5 en matinée, puis 5 à 6 l'après-midi.
+- au sud d'Arcachon : secteur Sud-Ouest 2 à 4, virant Ouest à Nord-Ouest 3 à 4 l'après-midi, parfois 5 au nord de Messanges.
+🌊 MER : peu agitée à agitée, du sud au nord.
+🌊 HOULE : Ouest à Nord-Ouest 0.5 à 1 m.
+⛅ TEMPS : couvert avec pluies éparses.
+👁️ VISIBILITE : parfois moyenne à mauvaise sous précipitations.
 
-📉 Tendance pour la nuit du 9  au 10, et la journée du jeudi 10 décembre :
-• VENT : 
-- au nord d'Arcachon : Ouest à Nord-Ouest 3 à 4, parfois 5, fraîchissant 5 à 6 l'après-midi.
-- au sud d'Arcachon : secteur Sud-Ouest 2 à 4, virant progressivement Ouest 4 à 5 par le nord en journée, puis fraîchissant 5 à 6 le soir.
-• MER : peu agitée à agitée, devenant progressivement agitée par le nord.
+📉 Tendance pour la nuit du 10  au 11, et la journée du vendredi 11 décembre :
+• VENT : Ouest à Nord-Ouest 5 à 6, mollissant Nord-Ouest 4 à 5 par le nord en milieu de nuit, puis 3 à 4 en matinée.
+• MER : agitée à forte, s'atténuant agitée en fin de matinée.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce mercredi (moins de 0.6 mm).
-🌬️ Vent & Rafales : Vent sensible mais régulier (10 à 25 km/h, pointes à 40 km/h) ce mercredi.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mercredi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mercredi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Passages pluvieux ou averses intermittentes ce jeudi notamment vers La Rochelle, Rochefort, Royan (cumuls de 5.6 mm).
+🌬️ Vent & Rafales : Vent modéré à assez fort ce jeudi, pointes de 55 km/h possibles sous les averses.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce jeudi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (vendredi 11 décembre au dimanche 13 décembre)
@@ -227,30 +207,31 @@ L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (mercredi 9 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
-⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
+⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
+• Avis de grand frais
+• VENT : Sud-Ouest 7. Rafales.
 
-🌐 Situation générale : Anticyclone 1040 hPa sur l'ouest de la France, se décalant vers l'ouest, prévu 1035 hPa à l'ouest de la Corogne demain après-midi.
-Perturbation circulant sur les îles britanniques, puis la Mer du Nord.
+🌐 Situation générale : Anticyclone 1036 hPa au nord-ouest de la Corogne, se décale vers le sud-ouest en s'affaissant, prévu 1033 hPa au large du Portugal jeudi après-midi. Dorsale associée 1035 hPa s'étendant jusqu'au sud de la France, prévue s'affaisser 1020 à 1025 hPa jeudi après-midi. Nouveau thalweg prévu balayer la Manche demain.
 
-📅 Prévisions pour la journée du mercredi 9 décembre :
-🌬️ VENT : Ouest à Nord-Ouest 5 à 6, mollissant 4 à 5 l'après-midi.
-🌊 MER : peu agitée à agitée.
-🌊 HOULE : s'amplifiant Sud-Ouest 0.5 à 1 m.
-⛅ TEMPS : ciel très nuageux à couvert, quelques pluies.
-👁️ VISIBILITE : moyenne sous précipitations.
+📅 Prévisions pour la journée du jeudi 10 décembre :
+🌬️ VENT : Ouest à Sud-Ouest 5 à 6, parfois 7, puis virant Nord-Ouest l'après-midi. Rafales.
+🌊 MER : agitée à forte en Manche, mais agitée en Mer du Nord.
+🌊 HOULE : non significative, s'établissant Sud-Ouest 0.5 à 1 m l'après-midi.
+⛅ TEMPS : couvert avec pluie, puis averses.
+👁️ VISIBILITE : moyenne à mauvaise sous précipitations.
 
-📉 Tendance pour la nuit du 9  au 10, et la journée du jeudi 10 décembre :
-• VENT : Ouest à Nord-Ouest 4 à 5, fraîchissant Ouest à Sud-Ouest 5 à 6 en seconde partie de nuit, puis virant Ouest à Nord-Ouest le matin, parfois 7. Rafales.
-• MER : peu agitée à agitée, devenant agitée à forte le matin.
+📉 Tendance pour la nuit du 10  au 11, et la journée du vendredi 11 décembre :
+• VENT : Nord-Ouest 5 à 6 avec rafales, mollissant 4 à 5 la nuit.
+• MER : agitée, localement forte en Manche, s'atténuant peu agitée à agitée en fin de nuit.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Passages pluvieux ou averses intermittentes ce mercredi notamment vers Leffrinckoucke, Gravelines, Offekerque (cumuls de 5.3 mm).
-🌬️ Vent & Rafales : Vent sensible mais régulier (20 à 30 km/h, pointes à 50 km/h) ce mercredi.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mercredi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mercredi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Passages pluvieux ou averses intermittentes ce jeudi notamment vers Leffrinckoucke, Offekerque, Marck (cumuls de 4.7 mm).
+🌬️ Vent & Rafales : Vent modéré à assez fort ce jeudi, pointes de 65 km/h possibles sous les averses.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce jeudi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (vendredi 11 décembre au dimanche 13 décembre)
@@ -290,30 +271,31 @@ L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (mercredi 9 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
-⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
+⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
+• Avis de grand frais
+• VENT : Sud-Ouest 7. Rafales.
 
-🌐 Situation générale : Anticyclone 1040 hPa sur l'ouest de la France, se décalant vers l'ouest, prévu 1035 hPa à l'ouest de la Corogne demain après-midi.
-Perturbation circulant sur les îles britanniques, puis la Mer du Nord.
+🌐 Situation générale : Anticyclone 1036 hPa au nord-ouest de la Corogne, se décale vers le sud-ouest en s'affaissant, prévu 1033 hPa au large du Portugal jeudi après-midi. Dorsale associée 1035 hPa s'étendant jusqu'au sud de la France, prévue s'affaisser 1020 à 1025 hPa jeudi après-midi. Nouveau thalweg prévu balayer la Manche demain.
 
-📅 Prévisions pour la journée du mercredi 9 décembre :
-🌬️ VENT : Ouest à Nord-Ouest 5 à 6, mollissant 4 à 5 l'après-midi.
-🌊 MER : peu agitée à agitée.
-🌊 HOULE : s'amplifiant Sud-Ouest 0.5 à 1 m.
-⛅ TEMPS : ciel très nuageux à couvert, quelques pluies.
-👁️ VISIBILITE : moyenne sous précipitations.
+📅 Prévisions pour la journée du jeudi 10 décembre :
+🌬️ VENT : Ouest à Sud-Ouest 5 à 6, parfois 7, puis virant Nord-Ouest l'après-midi. Rafales.
+🌊 MER : agitée à forte en Manche, mais agitée en Mer du Nord.
+🌊 HOULE : non significative, s'établissant Sud-Ouest 0.5 à 1 m l'après-midi.
+⛅ TEMPS : couvert avec pluie, puis averses.
+👁️ VISIBILITE : moyenne à mauvaise sous précipitations.
 
-📉 Tendance pour la nuit du 9  au 10, et la journée du jeudi 10 décembre :
-• VENT : Ouest à Nord-Ouest 4 à 5, fraîchissant Ouest à Sud-Ouest 5 à 6 en seconde partie de nuit, puis virant Ouest à Nord-Ouest le matin, parfois 7. Rafales.
-• MER : peu agitée à agitée, devenant agitée à forte le matin.
+📉 Tendance pour la nuit du 10  au 11, et la journée du vendredi 11 décembre :
+• VENT : Nord-Ouest 5 à 6 avec rafales, mollissant 4 à 5 la nuit.
+• MER : agitée, localement forte en Manche, s'atténuant peu agitée à agitée en fin de nuit.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Passages pluvieux ou averses intermittentes ce mercredi notamment vers St-Hilaire-sur-Helpe, Valenciennes, Troisvilles (cumuls de 5.7 mm).
-🌬️ Vent & Rafales : Vent sensible mais régulier (15 à 25 km/h, pointes à 50 km/h) ce mercredi.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mercredi.
-❄️ Gelées & Visibilité : Gelées matinales au lever du jour (jusqu'à 0°C) et visibilité localement réduite par des brouillards givrants.
+🌧️ Pluies & Humidité : Pluies soutenues et régulières ce jeudi avec des cumuls notables (jusqu'à 15.4 mm localement).
+🌬️ Vent & Rafales : Vent modéré à assez fort ce jeudi, pointes de 65 km/h possibles sous les averses.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce jeudi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (vendredi 11 décembre au dimanche 13 décembre)
@@ -353,31 +335,32 @@ L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "BAIE DE SOMME - LA HAGUE" MIDI (mercredi 9 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "BAIE DE SOMME - LA HAGUE" MIDI
 📍 Origine Météo-France. 
-Bulletin côtier pour la bande des 20 milles, de la baie de Somme au cap de la Hague, du mardi 8 décembre 2026 à 12H30 légales.
+Bulletin côtier pour la bande des 20 milles, de la baie de Somme au cap de la Hague, du mercredi 9 décembre 2026 à 12H30 légales.
 
 ⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
 
-🌐 Situation générale : Anticyclone 1040 hPa sur l'ouest de la France, se décalant vers l'ouest, prévu 1035 hPa à l'ouest de la Corogne demain après-midi.
-Perturbation circulant sur les îles britanniques, puis la Mer du Nord.
+🌐 Situation générale : Anticyclone 1036 hPa au nord-ouest de la Corogne, se décale vers le sud-ouest en s'affaissant, prévu 1033 hPa au large du Portugal jeudi après-midi. Dorsale associée 1035 hPa s'étendant jusqu'au sud de la France, prévue s'affaisser 1020 à 1025 hPa jeudi après-midi. Nouveau thalweg prévu balayer la Manche demain.
 
-📅 Prévisions pour la journée du mercredi 9 décembre :
-🌬️ VENT : Ouest à Nord-Ouest 5 à 6.
-🌊 MER : agitée.
-🌊 HOULE : s'amplifiant Ouest à Sud-Ouest 0.5 à 1 m, mais Nord-Ouest en baie de Seine.
-⛅ TEMPS : ciel très nuageux, quelques pluies.
-👁️ VISIBILITE : bonne, localement moyenne sous précipitations.
+📅 Prévisions pour la journée du jeudi 10 décembre :
+🌬️ VENT : Ouest 5 à 6, virant Ouest à Nord-Ouest à la mi-journée, avec menace de 7. Rafales.
+🌊 MER : devenant agitée à forte, mais mais peu agitée à agitée en baie de Seine.
+🌊 HOULE : 
+- en baie de Seine : Nord-Ouest 0.5 à 1 m, s'amortissant en fin d'après-midi. 
+- ailleurs : non significative, s'établissant Sud-Ouest 1 à 1.5 m sur nord Cotentin en fin d'après-midi.
+⛅ TEMPS : couvert avec pluie, puis averses.
+👁️ VISIBILITE : moyenne à mauvaise sous précipitations.
 
-📉 Tendance pour la nuit du 9  au 10, et la journée du jeudi 10 décembre :
-• VENT : Ouest à Nord-Ouest 4 à 5, parfois 6, fraîchissant Ouest à Sud-Ouest 5 à 6, parfois 7, en fin de nuit, puis virant Ouest à Nord-Ouest l'après-midi. Rafales.
-• MER : agitée, mais peu agitée à agitée en baie de Seine, devenant agitée à forte le matin.
+📉 Tendance pour la nuit du 10  au 11, et la journée du vendredi 11 décembre :
+• VENT : Nord-Ouest 5 à 6, mollissant 4 à 5 en fin de nuit, puis Nord à Nord-Ouest 3 à 4 en matinée.
+• MER : agitée à forte, s'atténuant peu agitée à agitée en matinée.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Passages pluvieux ou averses intermittentes ce mercredi notamment vers Rouen, Dieppe (cumuls de 4.2 mm).
-🌬️ Vent & Rafales : Vent sensible mais régulier (15 à 25 km/h, pointes à 45 km/h) ce mercredi.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mercredi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mercredi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce jeudi (moins de 1.7 mm).
+🌬️ Vent & Rafales : Vent modéré à assez fort ce jeudi, pointes de 65 km/h possibles sous les averses.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce jeudi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (vendredi 11 décembre au dimanche 13 décembre)
