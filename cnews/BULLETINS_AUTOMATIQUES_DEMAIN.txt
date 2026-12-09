@@ -12,13 +12,34 @@ FICHIER SOURCE : /home/runner/work/meteo-kappa/meteo-kappa/cnews/BULLETINS_AUTOM
 ☀️ [1/6] RÉSUMÉ SYNOPTIQUE DU JOUR (todaySummary) :
 GRISAILLE ET AVERSES DANS LA DOUCEUR
 
-Ce mercredi commence sous les nuages bas, dans une atmosphère humide, avec des pluies et des averses régulières. L’après-midi reste bien chargé, même si les averses deviennent plus éparses. Après 4 degrés à Lille et 5 à Paris au réveil, les maximales atteignent 12 degrés à Lille, 13 à Paris et 14 à Rennes. Le vent reste discret, avec une brise rafraîchissante sur les littoraux.
+Ce jeudi commence sous un ciel bas, avec des pluies et des averses régulières. L’après-midi, les nuages restent nombreux et s’accompagnent encore d’averses éparses. La douceur domine, avec 12 degrés à Brest et jusqu’à 14 à Nantes, Caen et Rouen. Le vent reste discret, avec une brise marine sur le littoral.
 
 🌅 [2/6] COMMENTAIRE CARTE MATIN (summaryMorning) -> Carte J1 Matin :
-Ce mercredi matin, le réveil se fait dans une ambiance grise et humide, caractérisée par des bancs de stratus bas et des passages de pluies. Les températures au lever du jour s'échelonnent avec 6°C à Nantes, 4°C à Lille, 5°C à Paris, 10°C à Rennes, 4°C à Brest. Le vent souffle discrètement, maintenant un ressenti très doux sur l'ensemble du secteur. Des passages nuageux denses et des averses régulières arrosent le secteur au fil de la matinée.
+Ce jeudi matin, le réveil se fait dans une ambiance grise et humide, caractérisée par des bancs de stratus bas et des passages de pluies. Les températures au lever du jour s'échelonnent avec 10°C à Brest, 8°C à Nantes, 10°C à Caen, 10°C à Rouen, 11°C à Rennes. Le vent souffle discrètement, maintenant un ressenti très doux sur l'ensemble du secteur. Des passages nuageux denses et des averses régulières arrosent le secteur au fil de la matinée.
 
 🌞 [3/6] COMMENTAIRE CARTE APRÈS-MIDI (summaryAfternoon) -> Carte J1 Après-midi :
-L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux denses accompagnés d'averses éparses. Le thermomètre affiche des maximales atteignant 13°C à Paris, 12°C à Lille, 13°C à Caen, 14°C à Rennes, 11°C à Laon. Les zones littorales profitent d'une brise marine rafraîchissante qui modère les ardeurs du mercure. En soirée, l'atmosphère conserve une grande douceur idéale pour les sorties et activités de plein air.
+L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux denses accompagnés d'averses éparses. Le thermomètre affiche des maximales atteignant 14°C à Caen, 14°C à Nantes, 12°C à Brest, 12°C à Laon, 14°C à Rouen. Les zones littorales profitent d'une brise marine rafraîchissante qui modère les ardeurs du mercure. En soirée, l'atmosphère conserve une grande douceur idéale pour les sorties et activités de plein air.
+
+🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (jeudi 10 décembre 2026)
+📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
+
+⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
+• Avis de grand frais
+• VENT : Sud-Ouest 7. Rafales.
+
+🌐 Situation générale : Anticyclone 1036 hPa au nord-ouest de la Corogne, se décale vers le sud-ouest en s'affaissant, prévu 1033 hPa au large du Portugal jeudi après-midi. Dorsale associée 1035 hPa s'étendant jusqu'au sud de la France, prévue s'affaisser 1020 à 1025 hPa jeudi après-midi. Nouveau thalweg prévu balayer la Manche demain.
+
+📅 Prévisions pour la journée du jeudi 10 décembre :
+🌬️ VENT : Ouest à Sud-Ouest 5 à 6, parfois 7, puis virant Nord-Ouest l'après-midi. Rafales.
+🌊 MER : agitée à forte en Manche, mais agitée en Mer du Nord.
+🌊 HOULE : non significative, s'établissant Sud-Ouest 0.5 à 1 m l'après-midi.
+⛅ TEMPS : couvert avec pluie, puis averses.
+👁️ VISIBILITE : moyenne à mauvaise sous précipitations.
+
+📉 Tendance pour la nuit du 10  au 11, et la journée du vendredi 11 décembre :
+• VENT : Nord-Ouest 5 à 6 avec rafales, mollissant 4 à 5 la nuit.
+• MER : agitée, localement forte en Manche, s'atténuant peu agitée à agitée en fin de nuit.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
 🌧️ Pluies & Humidité : Passages pluvieux ou averses intermittentes ce jeudi notamment vers Lille, Laon, Caen (cumuls de 8.5 mm).
@@ -27,26 +48,26 @@ L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux
 🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
 🏔️ Météo montagne
 
-    Alpes : Conditions froides et sèches ce mercredi. Gelées matinales généralisées en altitude, températures maximales fraîches en vallée. Isotherme 0°C oscillant vers 2200m.
+    Alpes : Conditions froides et sèches ce jeudi. Gelées matinales généralisées en altitude, températures maximales fraîches en vallée. Isotherme 0°C oscillant vers 2200m.
 
-    Pyrénées : Ciel bien dégagé ce mercredi. Fraîcheur vive sur les sommets avec un vent de crête modéré. Inversion thermique possible en matinée.
+    Pyrénées : Ciel bien dégagé ce jeudi. Fraîcheur vive sur les sommets avec un vent de crête modéré. Inversion thermique possible en matinée.
 
-    Massif central : Temps lumineux mais piquant ce mercredi. Brumes matinales dans les creux, journée fraîche et dégagée sur les crêtes.
+    Massif central : Temps lumineux mais piquant ce jeudi. Brumes matinales dans les creux, journée fraîche et dégagée sur les crêtes.
 
-    Vosges : Atmosphère vivifiante et ensoleillée ce mercredi. Gelées blanches au lever du jour, après-midi sèche et calme.
+    Vosges : Atmosphère vivifiante et ensoleillée ce jeudi. Gelées blanches au lever du jour, après-midi sèche et calme.
 
-    Jura : Temps sec et froid ce mercredi. Beau soleil sur les plateaux après dissipation des grisailles locales.
+    Jura : Temps sec et froid ce jeudi. Beau soleil sur les plateaux après dissipation des grisailles locales.
 
-    Corse : Beau temps dominant sur le relief corse ce mercredi, vent d'altitude modéré sur les cols.
+    Corse : Beau temps dominant sur le relief corse ce jeudi, vent d'altitude modéré sur les cols.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
-📉 Tendance – 3 jours suivants (vendredi 11 décembre au dimanche 13 décembre)
+📉 Tendance – 3 jours suivants (samedi 12 décembre au lundi 14 décembre)
 
-▶ vendredi 11 décembre : Les nuages dominent une grande partie de la journée, avec des averses prévues à Brest et à Caen. Lille se distingue par un temps ensoleillé. Les températures vont de 6 à 10 degrés à Lille, de 6 à 12 à Paris et de 11 à 14 à Rennes. Le vent de sud-ouest reste modéré, un peu plus sensible à Brest, avec des rafales à 40 km/h.
+▶ samedi 12 décembre : Le ciel est souvent chargé, avec des averses vers Rennes et Nantes. À l’inverse, le soleil est présent à Lille, tandis que les nuages dominent à Paris et en Normandie. La matinée est froide dans le Nord-Est, avec 0 degré à Laon et 1 à Lille, mais 11 degrés à Rennes. L’après-midi, les maximales atteignent 10 degrés à Lille et 14 à Nantes. Le vent de sud-ouest reste modéré, plus sensible à Brest.
 
-▶ samedi 12 décembre : Les températures reculent et la matinée s’annonce plus fraîche, avec 0 degré à Laon et 3 à Paris. Le soleil est prévu à Lille, Laon et Brest, tandis que les nuages restent nombreux de la Normandie au Centre. Des averses sont attendues à Rennes. L’après-midi, comptez 8 degrés à Laon et 10 à Paris. Le vent de sud-ouest reste plutôt faible.
+▶ dimanche 13 décembre : Les averses gagnent du terrain et concernent notamment Lille, Paris, Caen et Nantes. À Rouen comme à Rennes, c’est plutôt une pluie faible qui est attendue. Les températures matinales vont de 2 degrés à Laon à 10 degrés à Rouen ; les maximales atteignent 11 degrés à Lille et 14 à Nantes. Le vent de sud-ouest accompagne ce temps humide, avec des rafales jusqu’à 45 km/h à Brest.
 
-▶ dimanche 13 décembre : Le temps devient plus humide, avec des averses de Lille à Nantes, en passant par Rouen et Paris. Des pluies faibles sont également prévues à Brest, Laon, Tours et Poitiers. Après 4 degrés au réveil à Lille et 9 à Nantes, les maximales atteignent respectivement 11 et 14 degrés. Le vent de sud-ouest se renforce par endroits, avec des rafales jusqu’à 55 km/h à Lille.
+▶ lundi 14 décembre : La douceur s’accentue et la pluie faible domine sur une grande partie des régions, tandis que des averses persistent à Rennes et que le ciel reste nuageux à Poitiers. Au réveil, il fait 6 degrés à Lille et 9 à Brest ; les maximales montent à 13 degrés à Paris et 15 à Rouen. Le vent de sud-ouest se renforce, avec des rafales pouvant atteindre 55 km/h à Lille et à Caen.
 
 
 --------------------------------------------------------------------------------
@@ -55,29 +76,29 @@ L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux
 --------------------------------------------------------------------------------
 
 ☀️ [1/6] RÉSUMÉ SYNOPTIQUE DU JOUR (todaySummary) :
-GRISAILLE ET AVERSES
+GRISAILLE ET DOUCEUR
 
-Ce mercredi, les nuages dominent et la pluie accompagne une bonne partie de la matinée. Les averses deviennent plus éparses dans l’après-midi, sans que le ciel ne se dégage franchement. Après un réveil frais, avec 1 °C à Maubeuge et Valenciennes, les températures remontent jusqu’à 9 °C à Maubeuge et 13 °C à Hazebrouck. Le vent reste discret, avec une brise rafraîchissante près du littoral.
+Ce jeudi, les nuages bas et les pluies dominent dès le réveil, dans une atmosphère humide et douce. Les averses se font plus éparses l’après-midi, mais le ciel reste chargé. Les maximales vont de 10°C à Avesnes-sur-Helpe à 13°C à Roubaix et Hazebrouck. Le vent reste discret, avec une brise marine sur le littoral.
 
 🌅 [2/6] COMMENTAIRE CARTE MATIN (summaryMorning) -> Carte J1 Matin :
-Ce mercredi matin, le réveil se fait dans une ambiance grise et humide, caractérisée par des bancs de stratus bas et des passages de pluies. Les températures au lever du jour s'échelonnent avec 4°C à Lille, 2°C à Dunkerque, 1°C à Maubeuge, 1°C à Valenciennes, 4°C à Bailleul. Le vent souffle discrètement, maintenant un ressenti très doux sur l'ensemble du secteur. Des passages nuageux denses et des averses régulières arrosent le secteur au fil de la matinée.
+Ce jeudi matin, le réveil se fait dans une ambiance grise et humide, caractérisée par des bancs de stratus bas et des passages de pluies. Les températures au lever du jour s'échelonnent avec 10°C à Hazebrouck, 7°C à Cambrai, 9°C à Valenciennes, 6°C à Avesnes-sur-Helpe, 8°C à Maubeuge. Le vent souffle discrètement, maintenant un ressenti très doux sur l'ensemble du secteur. Des passages nuageux denses et des averses régulières arrosent le secteur au fil de la matinée.
 
 🌞 [3/6] COMMENTAIRE CARTE APRÈS-MIDI (summaryAfternoon) -> Carte J1 Après-midi :
-L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux denses accompagnés d'averses éparses. Le thermomètre affiche des maximales atteignant 9°C à Maubeuge, 13°C à Hazebrouck, 12°C à Valenciennes, 10°C à Douai, 10°C à Bailleul. Les zones littorales profitent d'une brise marine rafraîchissante qui modère les ardeurs du mercure. En soirée, l'atmosphère conserve une grande douceur idéale pour les sorties et activités de plein air.
+L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux denses accompagnés d'averses éparses. Le thermomètre affiche des maximales atteignant 11°C à Maubeuge, 13°C à Roubaix, 12°C à Bailleul, 10°C à Avesnes-sur-Helpe, 13°C à Hazebrouck. Les zones littorales profitent d'une brise marine rafraîchissante qui modère les ardeurs du mercure. En soirée, l'atmosphère conserve une grande douceur idéale pour les sorties et activités de plein air.
 
 🏖️ [4/6] MÉTÉO DES PLAGES (beach) -> Littoral J1 :
-🏖️ MÉTÉO DES PLAGES – CÔTE D’OPALE & CÔTE PICARDE (mercredi 9 décembre 2026)
+🏖️ MÉTÉO DES PLAGES – CÔTE D’OPALE & CÔTE PICARDE (jeudi 10 décembre 2026)
 
 🌴 Dunkerque / Malo-les-Bains / Bray-Dunes
-☀️ Circulation d'un flux océanique d'ouest perturbé et humide sur la côte. Températures de 2°C le matin à 13°C l'après-midi.
+☀️ Circulation d'un flux océanique d'ouest perturbé et humide sur la côte. Températures de 8°C le matin à 13°C l'après-midi.
 🌊 Température de l’eau : 16°C à 17°C
 
 🌴 Le Touquet / Berck / Baie de Somme
-☀️ Ambiance agréable sur le littoral ce mercredi. Maximales atteignant 14°C sur le sable.
+☀️ Ambiance agréable sur le littoral ce jeudi. Maximales atteignant 14°C sur le sable.
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (jeudi 10 décembre 2026)
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
 ⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
@@ -104,13 +125,13 @@ L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux
 🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
-📉 Tendance – 3 jours suivants (vendredi 11 décembre au dimanche 13 décembre)
+📉 Tendance – 3 jours suivants (samedi 12 décembre au lundi 14 décembre)
 
-▶ vendredi 11 décembre : Le soleil reprend sa place sur une grande partie du département, même si les nuages restent plus présents vers Bailleul et Avesnes-sur-Helpe. La journée sera plus fraîche que jeudi : au réveil, on attend 3 °C à Douai et 6 °C à Lille. Les maximales iront de 7 °C à Maubeuge à 10 °C à Lille. Le vent de sud-ouest soufflera modérément, avec quelques rafales jusqu’à 45 km/h à Dunkerque.
+▶ samedi 12 décembre : Le soleil s’impose pour commencer le week-end, après un réveil parfois froid. Il fera -1°C à Douai, 0°C à Maubeuge et 1°C à Lille. L’après-midi, les températures atteindront 5°C à Maubeuge, 10°C à Lille et jusqu’à 13°C à Hazebrouck. Le vent de sud-ouest restera modéré, autour de 15 à 20 km/h, accompagnant cette journée lumineuse sur l’ensemble du secteur.
 
-▶ samedi 12 décembre : Le temps reste souvent ensoleillé, mais la fraîcheur s’accentue, surtout au lever du jour. Le thermomètre pourra descendre à 0 °C à Avesnes-sur-Helpe et affichera 3 °C à Lille. Dans la journée, comptez 6 °C à Douai et 9 °C à Lille. Quelques secteurs garderont davantage de nuages, notamment vers Cambrai et Bailleul. Le vent de sud-ouest sera généralement modéré, autour de 15 à 20 km/h.
+▶ dimanche 13 décembre : Changement de décor avec le retour des averses sur la région ; une pluie faible est prévue à Hazebrouck. La matinée sera moins froide dans plusieurs secteurs, même si le thermomètre affichera encore 1°C à Cambrai et Avesnes-sur-Helpe, contre 4°C à Lille. Les maximales iront de 9°C à Avesnes à 11°C à Lille. Le vent de sud-ouest soufflera généralement entre 15 et 20 km/h, avec des rafales à 40 km/h vers Maubeuge.
 
-▶ dimanche 13 décembre : Changement de décor pour finir le week-end, avec le retour d’un temps humide. Des averses sont attendues à Lille, tandis que des pluies faibles concerneront notamment Dunkerque et l’Avesnois. Après 1 °C au réveil à Maubeuge et 4 °C à Lille, les maximales remonteront vers 9 °C à Avesnes-sur-Helpe et 11 °C à Lille. Le vent de sud-ouest se renforcera, avec des rafales atteignant 50 à 60 km/h.
+▶ lundi 14 décembre : La pluie faible restera présente et le vent de sud-ouest se renforcera. Il soufflera entre 25 et 35 km/h, avec des rafales atteignant 55 km/h à Lille et 65 km/h à Dunkerque. La douceur gagnera du terrain : dès le matin, il fera 5°C à Avesnes-sur-Helpe et 9°C à Bailleul. Les maximales s’échelonneront de 10°C à Avesnes à 14°C à Bailleul, avec 13°C à Lille.
 
 
 --------------------------------------------------------------------------------
@@ -119,30 +140,30 @@ L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux
 --------------------------------------------------------------------------------
 
 ☀️ [1/6] RÉSUMÉ SYNOPTIQUE DU JOUR (todaySummary) :
-SOLEIL ET DOUCEUR
+DOUCEUR SOUS LES AVERSES
 
-Après la dissipation de rares brumes matinales, le soleil s’impose progressivement sur la Charente-Maritime. Le réveil reste frais, avec 3 degrés à Saintes et 6 à Saint-Pierre-d’Oléron. L’après-midi sera lumineuse et douce, avec 12 degrés à Rochefort et 13 à La Rochelle. Une brise marine rafraîchira légèrement le littoral.
+Ce jeudi, la grisaille et l’humidité dominent dès le réveil, avec des nuages bas et des passages de pluie. Les averses restent présentes dans l’après-midi, sous un ciel souvent chargé. Les températures sont douces pour la saison : de 8 à 11 degrés le matin dans les villes relevées, puis 13 à Royan et 14 à La Rochelle, Marennes et Jonzac. Le vent reste discret, avec une brise marine sur le littoral.
 
 🌅 [2/6] COMMENTAIRE CARTE MATIN (summaryMorning) -> Carte J1 Matin :
-Ce mercredi matin, le réveil se fait dans une ambiance lumineuse et vivifiante après la dissipation des rares brumes matinales. Les températures au lever du jour s'échelonnent avec 6°C à Saint-Pierre-d'Oléron, 3°C à Saintes, 4°C à Marennes, 4°C à Saint-Jean-d'Angély, 5°C à Saint-Martin-de-Ré. Le vent souffle discrètement, maintenant un ressenti très doux sur l'ensemble du secteur. La matinée se poursuit sous un ensoleillement en progression constante.
+Ce jeudi matin, le réveil se fait dans une ambiance grise et humide, caractérisée par des bancs de stratus bas et des passages de pluies. Les températures au lever du jour s'échelonnent avec 11°C à Saint-Martin-de-Ré, 9°C à Saint-Jean-d'Angély, 8°C à Jonzac, 10°C à Rochefort, 11°C à Saint-Pierre-d'Oléron. Le vent souffle discrètement, maintenant un ressenti très doux sur l'ensemble du secteur. Des passages nuageux denses et des averses régulières arrosent le secteur au fil de la matinée.
 
 🌞 [3/6] COMMENTAIRE CARTE APRÈS-MIDI (summaryAfternoon) -> Carte J1 Après-midi :
-L'après-midi, le temps est marqué par un ensoleillement agréable avec des températures de saison particulièrement douces. Le thermomètre affiche des maximales atteignant 13°C à La Rochelle, 13°C à Saint-Pierre-d'Oléron, 13°C à Saint-Martin-de-Ré, 12°C à Marennes, 12°C à Rochefort. Les zones littorales profitent d'une brise marine rafraîchissante qui modère les ardeurs du mercure. En soirée, l'atmosphère conserve une grande douceur idéale pour les sorties et activités de plein air.
+L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux denses accompagnés d'averses éparses. Le thermomètre affiche des maximales atteignant 14°C à Marennes, 14°C à Jonzac, 14°C à La Rochelle, 14°C à Saint-Pierre-d'Oléron, 13°C à Royan. Les zones littorales profitent d'une brise marine rafraîchissante qui modère les ardeurs du mercure. En soirée, l'atmosphère conserve une grande douceur idéale pour les sorties et activités de plein air.
 
 🏖️ [4/6] MÉTÉO DES PLAGES (beach) -> Littoral J1 :
-🏖️ MÉTÉO DES PLAGES – LITTORAL CHARENTAIS (mercredi 9 décembre 2026)
+🏖️ MÉTÉO DES PLAGES – LITTORAL CHARENTAIS (jeudi 10 décembre 2026)
 
 🌴 La Rochelle / Île de Ré / Île d’Oléron
-☀️ Influence anticyclonique calme assurant un temps sec et modérément doux sur l'ensemble des plages charentaises ce mercredi.
-🌡️ Température sur le littoral : 5°C à 13°C
+☀️ Circulation d'un flux océanique d'ouest perturbé et humide sur l'ensemble des plages charentaises ce jeudi.
+🌡️ Température sur le littoral : 11°C à 14°C
 🌊 Température de l’eau : 20°C à 21°C
 
 🌴 Royan / Côte de Beauté / Rochefort
-☀️ Ensoleillement généreux ce mercredi, maximales de 14°C tempérées par la brise marine.
+☀️ Ensoleillement généreux ce jeudi, maximales de 15°C tempérées par la brise marine.
 🌊 Température de l’eau : 21°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "AIGUILLON - FRONTIÈRE ESPAGNOLE" MIDI
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "AIGUILLON - FRONTIÈRE ESPAGNOLE" MIDI (jeudi 10 décembre 2026)
 📍 Origine Météo-France. 
 Bulletin côtier pour la bande des 20 milles, de l'anse de l'Aiguillon à la frontière espagnole, du mercredi 9 décembre 2026 à 12H30 légales.
 
@@ -170,13 +191,13 @@ Bulletin côtier pour la bande des 20 milles, de l'anse de l'Aiguillon à la fro
 🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
-📉 Tendance – 3 jours suivants (vendredi 11 décembre au dimanche 13 décembre)
+📉 Tendance – 3 jours suivants (samedi 12 décembre au lundi 14 décembre)
 
-▶ vendredi 11 décembre : Le ciel sera nuageux sur l’ensemble du département, dans une ambiance toujours douce. Au réveil, les températures iront de 6 degrés à Jonzac à 10 à La Rochelle et sur les îles. L’après-midi, il fera généralement 12 degrés, jusqu’à 13 à La Rochelle. Le vent de sud-ouest soufflera modérément, avec des rafales autour de 40 km/h sur les îles de Ré et d’Oléron.
+▶ samedi 12 décembre : Après l’éclaircie de vendredi, les averses reviennent sur l’ensemble du département. La douceur résiste, même si le réveil est plus frais à Rochefort avec 6 degrés, contre 9 à La Rochelle et 10 à Saint-Martin-de-Ré. Les maximales atteignent 12 degrés à Jonzac et 13 sur le littoral rochelais. Le vent de sud-ouest reste faible à modéré, de 5 à 20 kilomètres par heure selon les secteurs.
 
-▶ samedi 12 décembre : Les nuages resteront présents pour commencer le week-end, mais le vent de sud-ouest se fera plus discret. La matinée sera plus fraîche dans l’intérieur, avec 4 degrés à Saintes et à Jonzac, contre 9 sur les îles. Les maximales atteindront 10 degrés à Saintes, 11 à La Rochelle et jusqu’à 13 à Saint-Pierre-d’Oléron et à Saint-Martin-de-Ré.
+▶ dimanche 13 décembre : Les averses restent au programme, dans une atmosphère encore plus douce dès le matin. Il fait 9 degrés à Rochefort, 11 à La Rochelle et 12 à Saint-Martin-de-Ré. Dans la journée, les maximales atteignent 14 degrés dans la plupart des villes, contre 13 sur l’île de Ré. Le vent de sud-ouest souffle généralement entre 15 et 25 kilomètres par heure, avec des rafales à 40 à La Rochelle et Rochefort.
 
-▶ dimanche 13 décembre : Changement de décor avec le retour des averses sur l’ensemble du département. Les températures repartiront à la hausse : de 8 degrés le matin à Jonzac à 13 à Saint-Martin-de-Ré, puis 13 à 14 degrés au meilleur de la journée. Le vent de sud-ouest se renforcera, notamment près des côtes, avec des rafales pouvant atteindre 55 km/h à La Rochelle et 50 km/h à Saint-Pierre-d’Oléron.
+▶ lundi 14 décembre : Pour commencer la semaine, le temps reste humide et les averses concernent toujours l’ensemble du territoire. Les températures matinales sont très douces : 10 degrés à Surgères, 12 à Rochefort et 13 sur les îles de Ré et d’Oléron. Les maximales vont de 13 degrés à Saint-Martin-de-Ré à 15 à Saintes. Le vent de sud-ouest atteint 20 à 30 kilomètres par heure, avec des rafales jusqu’à 45 à La Rochelle, Rochefort et Surgères.
 
 
 --------------------------------------------------------------------------------
@@ -185,29 +206,29 @@ Bulletin côtier pour la bande des 20 milles, de l'anse de l'Aiguillon à la fro
 --------------------------------------------------------------------------------
 
 ☀️ [1/6] RÉSUMÉ SYNOPTIQUE DU JOUR (todaySummary) :
-GRISAILLE ET AVERSES
+GRISAILLE ET AVERSES DANS LA DOUCEUR
 
-Ce mercredi s’annonce gris et humide, avec des nuages bas et des passages de pluie dès le matin. Les averses restent présentes dans l’après-midi, sous un ciel souvent chargé. Malgré ce temps maussade, les températures sont douces : de 4 à 8 °C au réveil, puis de 10 à 12 °C l’après-midi. Le vent reste discret, avec une brise près du littoral.
+Ce jeudi, les nuages bas et les pluies donnent le ton dès le réveil, dans une atmosphère humide mais douce. Les averses restent présentes au fil de la journée, même si elles deviennent plus éparses l’après-midi. Le thermomètre atteint alors 12 degrés à Gravelines et Leffrinckoucke, et 13 degrés à Groffliers. Le vent reste discret, avec une brise marine sur le littoral.
 
 🌅 [2/6] COMMENTAIRE CARTE MATIN (summaryMorning) -> Carte J1 Matin :
-Ce mercredi matin, le réveil se fait dans une ambiance grise et humide, caractérisée par des bancs de stratus bas et des passages de pluies. Les températures au lever du jour s'échelonnent avec 7°C à Marck, 5°C à Remilly-Wirquin, 8°C à Offekerque, 4°C à Cauchy-à-la-Tour, 7°C à Robecq. Le vent souffle discrètement, maintenant un ressenti très doux sur l'ensemble du secteur. Des passages nuageux denses et des averses régulières arrosent le secteur au fil de la matinée.
+Ce jeudi matin, le réveil se fait dans une ambiance grise et humide, caractérisée par des bancs de stratus bas et des passages de pluies. Les températures au lever du jour s'échelonnent avec 10°C à Marck, 10°C à Offekerque, 10°C à Lefaux, 9°C à Leffrinckoucke, 11°C à Groffliers. Le vent souffle discrètement, maintenant un ressenti très doux sur l'ensemble du secteur. Des passages nuageux denses et des averses régulières arrosent le secteur au fil de la matinée.
 
 🌞 [3/6] COMMENTAIRE CARTE APRÈS-MIDI (summaryAfternoon) -> Carte J1 Après-midi :
-L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux denses accompagnés d'averses éparses. Le thermomètre affiche des maximales atteignant 10°C à Racquinghem, 12°C à Marck, 11°C à Remilly-Wirquin, 11°C à Offekerque, 11°C à Lefaux. Les zones littorales profitent d'une brise marine rafraîchissante qui modère les ardeurs du mercure. En soirée, l'atmosphère conserve une grande douceur idéale pour les sorties et activités de plein air.
+L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux denses accompagnés d'averses éparses. Le thermomètre affiche des maximales atteignant 12°C à Gravelines, 13°C à Groffliers, 12°C à Racquinghem, 12°C à Leffrinckoucke, 12°C à Offekerque. Les zones littorales profitent d'une brise marine rafraîchissante qui modère les ardeurs du mercure. En soirée, l'atmosphère conserve une grande douceur idéale pour les sorties et activités de plein air.
 
 🏖️ [4/6] MÉTÉO DES PLAGES (beach) -> Littoral J1 :
-🏖️ MÉTÉO DES PLAGES – CÔTE D’OPALE & CÔTE PICARDE (mercredi 9 décembre 2026)
+🏖️ MÉTÉO DES PLAGES – CÔTE D’OPALE & CÔTE PICARDE (jeudi 10 décembre 2026)
 
 🌴 Dunkerque / Malo-les-Bains / Bray-Dunes
-☀️ Circulation d'un flux océanique d'ouest perturbé et humide sur la côte. Températures de 4°C le matin à 13°C l'après-midi.
+☀️ Circulation d'un flux océanique d'ouest perturbé et humide sur la côte. Températures de 10°C le matin à 13°C l'après-midi.
 🌊 Température de l’eau : 16°C à 17°C
 
 🌴 Le Touquet / Berck / Baie de Somme
-☀️ Ambiance agréable sur le littoral ce mercredi. Maximales atteignant 14°C sur le sable.
+☀️ Ambiance agréable sur le littoral ce jeudi. Maximales atteignant 14°C sur le sable.
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (jeudi 10 décembre 2026)
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
 ⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
@@ -234,13 +255,13 @@ L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux
 🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
-📉 Tendance – 3 jours suivants (vendredi 11 décembre au dimanche 13 décembre)
+📉 Tendance – 3 jours suivants (samedi 12 décembre au lundi 14 décembre)
 
-▶ vendredi 11 décembre : Le soleil revient pour terminer la semaine, mais dans une ambiance plus fraîche. Au réveil, les températures vont de 2 °C à Lefaux à 7 °C à Marck. Les maximales atteignent 8 °C à Remilly-Wirquin et 10 °C à Gravelines. Le vent de sud-ouest reste présent, de 15 à 30 km/h, avec des rafales pouvant atteindre 55 km/h à Gravelines et à Marck.
+▶ samedi 12 décembre : Le soleil domine pour commencer le week-end, mais la fraîcheur marque le réveil. Il fera jusqu’à moins 1 degré à Lefaux et Racquinghem, tandis que Marck affichera 5 degrés. L’après-midi, les maximales varieront de 7 degrés à Gravelines à 13 degrés à Groffliers et Robecq. Le vent de sud-ouest restera modéré, généralement autour de 15 à 20 km/h, avec quelques rafales atteignant 40 km/h.
 
-▶ samedi 12 décembre : Le soleil se maintient, accompagné d’un froid plus marqué au lever du jour. Le thermomètre descend jusqu’à −1 °C à Lefaux et 0 °C à Cauchy-à-la-Tour. L’après-midi, les maximales vont de 5 °C à Cauchy-à-la-Tour à 10 °C à Groffliers. Le vent souffle toujours de sud-ouest, généralement entre 15 et 20 km/h, avec des rafales jusqu’à 40 km/h à Remilly-Wirquin.
+▶ dimanche 13 décembre : Changement de décor avec le retour d’un temps humide. Les averses concerneront notamment Gravelines et Groffliers, tandis que des pluies faibles sont prévues à Marck et dans l’intérieur. Le réveil sera plus doux que la veille, avec 4 degrés à Leffrinckoucke et 7 à Gravelines. Les maximales atteindront 11 à 12 degrés. Le vent de sud-ouest soufflera entre 20 et 30 km/h, avec des rafales jusqu’à 55 km/h à Marck.
 
-▶ dimanche 13 décembre : Changement de décor pour la fin du week-end, avec le retour d’un temps humide. De faibles pluies sont prévues sur une grande partie du secteur, tandis que des averses concernent notamment Groffliers et Remilly-Wirquin. Les températures remontent : de 3 °C à Leffrinckoucke le matin jusqu’à 12 °C à Marck l’après-midi. Le vent de sud-ouest se renforce, avec des rafales atteignant 60 km/h à Cauchy-à-la-Tour.
+▶ lundi 14 décembre : La semaine débutera sous des pluies faibles, accompagnées d’un vent de sud-ouest plus soutenu. Il soufflera entre 30 et 40 km/h, avec des rafales jusqu’à 70 km/h à Offekerque et 75 km/h à Marck. La douceur sera bien présente dès le matin, avec 6 degrés à Remilly-Wirquin et 10 à Racquinghem. Les maximales iront de 11 degrés à Leffrinckoucke à 14 degrés à Gravelines.
 
 
 --------------------------------------------------------------------------------
@@ -249,29 +270,29 @@ L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux
 --------------------------------------------------------------------------------
 
 ☀️ [1/6] RÉSUMÉ SYNOPTIQUE DU JOUR (todaySummary) :
-GRISAILLE ET AVERSES
+GRISAILLE ET AVERSES DANS LA DOUCEUR
 
-Ce mercredi, les nuages bas et la pluie accompagnent un réveil froid, avec 0 degré à Troisvilles et 4 à Lille. Les averses restent régulières dans la matinée, puis deviennent plus éparses l’après-midi, sous un ciel toujours très nuageux. Les températures remontent nettement, jusqu’à 9 degrés à Troisvilles et 12 à Valenciennes comme à Lille. Le vent reste discret, avec une brise marine sur le littoral.
+Ce jeudi, les nuages bas et les pluies donnent le ton dès le réveil, dans une atmosphère humide. Les averses restent présentes au fil de la matinée, puis deviennent plus éparses l’après-midi sous un ciel encore très nuageux. Les températures sont douces pour la saison, avec 10 degrés au meilleur de la journée à Saint-Hilaire-sur-Helpe, 12 à Dunkerque et 13 à Roubaix. Le vent reste discret, avec une brise marine sur le littoral.
 
 🌅 [2/6] COMMENTAIRE CARTE MATIN (summaryMorning) -> Carte J1 Matin :
-Ce mercredi matin, le réveil se fait dans une ambiance grise et humide, caractérisée par des bancs de stratus bas et des passages de pluies. Les températures au lever du jour s'échelonnent avec 1°C à Valenciennes, 4°C à Lille, 0°C à Troisvilles, 4°C à Roubaix, 1°C à Maubeuge. Le vent souffle discrètement, maintenant un ressenti très doux sur l'ensemble du secteur. Des passages nuageux denses et des averses régulières arrosent le secteur au fil de la matinée.
+Ce jeudi matin, le réveil se fait dans une ambiance grise et humide, caractérisée par des bancs de stratus bas et des passages de pluies. Les températures au lever du jour s'échelonnent avec 9°C à Douai, 9°C à Watten, 6°C à St-Hilaire-sur-Helpe, 10°C à Steenvoorde, 9°C à Roubaix. Le vent souffle discrètement, maintenant un ressenti très doux sur l'ensemble du secteur. Des passages nuageux denses et des averses régulières arrosent le secteur au fil de la matinée.
 
 🌞 [3/6] COMMENTAIRE CARTE APRÈS-MIDI (summaryAfternoon) -> Carte J1 Après-midi :
-L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux denses accompagnés d'averses éparses. Le thermomètre affiche des maximales atteignant 9°C à Troisvilles, 12°C à Valenciennes, 12°C à Roubaix, 12°C à Lille, 10°C à Douai. Les zones littorales profitent d'une brise marine rafraîchissante qui modère les ardeurs du mercure. En soirée, l'atmosphère conserve une grande douceur idéale pour les sorties et activités de plein air.
+L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux denses accompagnés d'averses éparses. Le thermomètre affiche des maximales atteignant 12°C à Watten, 12°C à Dunkerque, 13°C à Roubaix, 10°C à St-Hilaire-sur-Helpe, 11°C à Troisvilles. Les zones littorales profitent d'une brise marine rafraîchissante qui modère les ardeurs du mercure. En soirée, l'atmosphère conserve une grande douceur idéale pour les sorties et activités de plein air.
 
 🏖️ [4/6] MÉTÉO DES PLAGES (beach) -> Littoral J1 :
-🏖️ MÉTÉO DES PLAGES – CÔTE D’OPALE & CÔTE PICARDE (mercredi 9 décembre 2026)
+🏖️ MÉTÉO DES PLAGES – CÔTE D’OPALE & CÔTE PICARDE (jeudi 10 décembre 2026)
 
 🌴 Dunkerque / Malo-les-Bains / Bray-Dunes
-☀️ Circulation d'un flux océanique d'ouest perturbé et humide sur la côte. Températures de 2°C le matin à 13°C l'après-midi.
+☀️ Circulation d'un flux océanique d'ouest perturbé et humide sur la côte. Températures de 8°C le matin à 13°C l'après-midi.
 🌊 Température de l’eau : 16°C à 17°C
 
 🌴 Le Touquet / Berck / Baie de Somme
-☀️ Ambiance agréable sur le littoral ce mercredi. Maximales atteignant 14°C sur le sable.
+☀️ Ambiance agréable sur le littoral ce jeudi. Maximales atteignant 14°C sur le sable.
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (jeudi 10 décembre 2026)
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
 ⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
@@ -298,13 +319,13 @@ L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux
 🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
-📉 Tendance – 3 jours suivants (vendredi 11 décembre au dimanche 13 décembre)
+📉 Tendance – 3 jours suivants (samedi 12 décembre au lundi 14 décembre)
 
-▶ vendredi 11 décembre : Le soleil reprend largement sa place dans la région, même si les nuages restent présents à Saint-Hilaire-sur-Helpe. L’air se rafraîchit : au réveil, comptez 2 degrés à Troisvilles et 6 à Lille. Les maximales iront de 7 degrés à Maubeuge à 10 dans la métropole lilloise. Le vent de sud-ouest soufflera entre 15 et 20 km/h, avec des rafales atteignant 45 km/h à Dunkerque.
+▶ samedi 12 décembre : Le soleil s’impose sur l’ensemble de la région, mais le réveil sera frais, avec quelques gelées possibles. Le thermomètre affichera −1 degré à Douai, 0 à Maubeuge et 3 à Steenvoorde. L’après-midi, les écarts seront sensibles : 5 degrés à Maubeuge, 10 à Lille et jusqu’à 13 à Steenvoorde. Un vent de sud-ouest généralement faible accompagnera cette journée lumineuse.
 
-▶ samedi 12 décembre : Le soleil reste dominant, mais le froid gagne encore du terrain. Les températures matinales descendront jusqu’à 0 degré à Troisvilles et Saint-Hilaire-sur-Helpe, où le ciel restera nuageux. L’après-midi, il fera 5 degrés à Troisvilles, 8 à Valenciennes et 9 à Lille. Le vent de sud-ouest restera modéré, autour de 15 km/h, et jusqu’à 20 km/h à Dunkerque.
+▶ dimanche 13 décembre : Changement de décor avec le retour des averses sur une grande partie de la région. Vers Steenvoorde et Watten, c’est une pluie faible qui est prévue. Les températures remontent dès le matin, de 1 degré à Saint-Hilaire-sur-Helpe à 7 à Watten. Les maximales atteindront 9 degrés à Saint-Hilaire et 11 à Lille comme à Steenvoorde. Le vent de sud-ouest soufflera autour de 15 à 20 km/h.
 
-▶ dimanche 13 décembre : Changement de décor pour terminer le week-end, avec le retour de faibles pluies sur une grande partie de la région et des averses vers Lille et Roubaix. Après une matinée froide, les températures remonteront : de 1 degré au réveil à Maubeuge jusqu’à 10 au meilleur de la journée, et de 4 à 11 degrés à Lille. Le vent de sud-ouest se renforcera, avec des rafales de 50 à 60 km/h.
+▶ lundi 14 décembre : La semaine débutera sous une pluie faible, avec une douceur plus marquée. Au réveil, il fera 5 degrés à Saint-Hilaire-sur-Helpe, 6 à Lille et 10 à Watten. Les maximales grimperont respectivement à 10, 13 et 14 degrés dans ces trois villes. Le vent de sud-ouest se renforcera, avec des rafales atteignant 60 km/h à Watten et 65 km/h à Dunkerque.
 
 
 --------------------------------------------------------------------------------
@@ -313,29 +334,29 @@ L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux
 --------------------------------------------------------------------------------
 
 ☀️ [1/6] RÉSUMÉ SYNOPTIQUE DU JOUR (todaySummary) :
-GRISAILLE ET AVERSES DANS LA DOUCEUR
+GRISAILLE, AVERSES ET DOUCEUR
 
-Ce mercredi, la grisaille et l’humidité dominent en Normandie. Les nuages bas et les passages pluvieux accompagnent la matinée, avant de laisser place à des averses plus éparses l’après-midi. Après 3 degrés au réveil à Rouen et 7 à Caen, les maximales atteignent 11 à 13 degrés dans les villes citées. Le vent reste discret, avec une brise marine sur le littoral.
+Ce jeudi, la Normandie reste sous un ciel bien chargé, dans une ambiance humide et très douce pour la saison. Après les pluies et les averses de la matinée, quelques averses persistent l’après-midi. Les températures atteignent 11 °C à Dieppe et jusqu’à 14 °C à Caen et Lisieux, avec une brise sur le littoral.
 
 🌅 [2/6] COMMENTAIRE CARTE MATIN (summaryMorning) -> Carte J1 Matin :
-Ce mercredi matin, le réveil se fait dans une ambiance grise et humide, caractérisée par des bancs de stratus bas et des passages de pluies. Les températures au lever du jour s'échelonnent avec 6°C à Lisieux, 3°C à Rouen, 7°C à Caen, 5°C à Dieppe, 6°C à Alençon. Le vent souffle discrètement, maintenant un ressenti très doux sur l'ensemble du secteur. Des passages nuageux denses et des averses régulières arrosent le secteur au fil de la matinée.
+Ce jeudi matin, le réveil se fait dans une ambiance grise et humide, caractérisée par des bancs de stratus bas et des passages de pluies. Les températures au lever du jour s'échelonnent avec 10°C à Caen, 11°C à Alençon, 10°C à Evreux, 10°C à Rouen, 8°C à Dieppe. Le vent souffle discrètement, maintenant un ressenti très doux sur l'ensemble du secteur. Des passages nuageux denses et des averses régulières arrosent le secteur au fil de la matinée.
 
 🌞 [3/6] COMMENTAIRE CARTE APRÈS-MIDI (summaryAfternoon) -> Carte J1 Après-midi :
-L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux denses accompagnés d'averses éparses. Le thermomètre affiche des maximales atteignant 13°C à Rouen, 13°C à Cherbourg, 13°C à Lisieux, 11°C à Dieppe, 12°C à Evreux. Les zones littorales profitent d'une brise marine rafraîchissante qui modère les ardeurs du mercure. En soirée, l'atmosphère conserve une grande douceur idéale pour les sorties et activités de plein air.
+L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux denses accompagnés d'averses éparses. Le thermomètre affiche des maximales atteignant 14°C à Caen, 13°C à Cherbourg, 14°C à Lisieux, 11°C à Dieppe, 13°C à Evreux. Les zones littorales profitent d'une brise marine rafraîchissante qui modère les ardeurs du mercure. En soirée, l'atmosphère conserve une grande douceur idéale pour les sorties et activités de plein air.
 
 🏖️ [4/6] MÉTÉO DES PLAGES (beach) -> Littoral J1 :
-🏖️ MÉTÉO DES PLAGES – CÔTE D’ALBÂTRE & MANCHE (mercredi 9 décembre 2026)
+🏖️ MÉTÉO DES PLAGES – CÔTE D’ALBÂTRE & MANCHE (jeudi 10 décembre 2026)
 
 🌴 Le Havre / Deauville / Cabourg
-☀️ Temps agréable ce mercredi. Températures sur les plages : 4°C à 14°C.
+☀️ Temps agréable ce jeudi. Températures sur les plages : 10°C à 14°C.
 🌊 Température de l’eau : 17°C à 18°C
 
 🌴 Dieppe / Fécamp / Cherbourg
-☀️ Belle luminosité ce mercredi, brise littorale rafraîchissante avec maximales de 14°C.
+☀️ Belle luminosité ce jeudi, brise littorale rafraîchissante avec maximales de 14°C.
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "BAIE DE SOMME - LA HAGUE" MIDI
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "BAIE DE SOMME - LA HAGUE" MIDI (jeudi 10 décembre 2026)
 📍 Origine Météo-France. 
 Bulletin côtier pour la bande des 20 milles, de la baie de Somme au cap de la Hague, du mercredi 9 décembre 2026 à 12H30 légales.
 
@@ -363,11 +384,11 @@ Bulletin côtier pour la bande des 20 milles, de la baie de Somme au cap de la H
 🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
-📉 Tendance – 3 jours suivants (vendredi 11 décembre au dimanche 13 décembre)
+📉 Tendance – 3 jours suivants (samedi 12 décembre au lundi 14 décembre)
 
-▶ vendredi 11 décembre : La journée reste largement nuageuse, avec un ciel couvert à Dieppe et des averses prévues à Caen. Les températures perdent quelques degrés : comptez 5 degrés le matin à Rouen et 8 à Caen, puis respectivement 10 et 11 degrés au meilleur de la journée. Le vent de sud-ouest souffle entre 15 et 30 km/h, avec des rafales jusqu’à 55 km/h à Dieppe.
+▶ samedi 12 décembre : Les nuages dominent pour commencer le week-end, avec un ciel particulièrement chargé à Dieppe et couvert vers Cherbourg et Lisieux. Le réveil est frais à Rouen, avec 0 °C, contre 6 °C à Caen et 8 °C à Cherbourg. L’après-midi, les maximales atteignent 12 °C à Rouen et Caen, et 14 °C à Alençon. Le vent de sud-ouest reste modéré, avec des rafales à 45 km/h vers Cherbourg.
 
-▶ samedi 12 décembre : Le ciel sera plus lumineux à Rouen et à Évreux, où le soleil est attendu, tandis que les nuages resteront présents sur une grande partie de la région. La matinée s’annonce plus fraîche, avec 2 degrés à Rouen et à Dieppe, 5 à Caen. Les maximales iront de 9 degrés à Évreux à 12 à Alençon. Le vent de sud-ouest faiblira, autour de 10 à 15 km/h.
+▶ dimanche 13 décembre : Le temps devient plus humide, avec des averses sur une grande partie de la région et de faibles pluies vers Cherbourg et Dieppe. Les températures matinales vont de 4 °C à Évreux à 9 °C à Caen. Au plus doux de la journée, comptez 11 °C à Rouen et 12 °C à Cherbourg. Le vent de sud-ouest accompagne ces passages pluvieux, avec des rafales jusqu’à 45 km/h à Dieppe.
 
-▶ dimanche 13 décembre : Retour des précipitations sur l’ensemble de la région, sous forme d’averses notamment à Rouen, Caen et Cherbourg, et de pluie faible à Dieppe et Lisieux. Les températures remontent un peu : 5 degrés le matin à Évreux, 8 à Cherbourg, puis 11 et 12 degrés l’après-midi. Le vent de sud-ouest se renforcera légèrement, avec des rafales pouvant atteindre 55 km/h à Cherbourg.
+▶ lundi 14 décembre : La semaine débute sous de faibles pluies et dans une douceur qui se maintient. Il fait 7 °C au lever du jour à Rouen, 9 °C à Caen, puis les températures grimpent jusqu’à 13 °C à Cherbourg et 14 °C à Caen. Le vent de sud-ouest se renforce : les rafales peuvent atteindre 55 km/h à Caen et au Havre, et 70 km/h vers Cherbourg.
 
