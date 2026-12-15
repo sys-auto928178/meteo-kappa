@@ -1,6 +1,6 @@
 ================================================================================
 📡 RAPPORT EXHAUSTIF DES PRÉVISIONS VISUELLES (MODE VISIO EN PLATEAU)
-DATE CIBLE : MARDI 15 DÉCEMBRE 2026
+DATE CIBLE : MERCREDI 16 DÉCEMBRE 2026
 FICHIER SOURCE : /home/runner/work/meteo-kappa/meteo-kappa/cnews/BULLETINS_AUTOMATIQUES_DEMAIN.json
 ================================================================================
 
@@ -20,32 +20,11 @@ Ce mardi matin, le réveil se fait dans une ambiance lumineuse et vivifiante apr
 🌞 [3/6] COMMENTAIRE CARTE APRÈS-MIDI (summaryAfternoon) -> Carte J1 Après-midi :
 L'après-midi, le temps est marqué par un ensoleillement agréable avec des températures de saison particulièrement douces. Le thermomètre affiche des maximales atteignant 13°C à Tours, 13°C à Caen, 13°C à Paris, 13°C à Rouen, 12°C à Laon. Les zones littorales profitent d'une brise marine rafraîchissante qui modère les ardeurs du mercure. En soirée, l'atmosphère conserve une grande douceur idéale pour les sorties et activités de plein air.
 
-🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (mardi 15 décembre 2026)
-📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
-
-⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
-
-🌐 Situation générale : Anticyclone de l'Espagne à la France.
-Thalweg s'étendant du sud de l'Islande à la mer du Nord. 
-Puis nouveau thalweg Atlantique abordant la Pointe Bretagne mercredi en début de matinée.
-
-📅 Prévisions pour la journée du mardi 15 décembre :
-🌬️ VENT : Sud-Ouest 5 à 6.
-🌊 MER : agitée.
-🌊 HOULE : Ouest 1 à 1.5 m en Manche.
-⛅ TEMPS : très nuageux.
-👁️ VISIBILITE : bonne.
-
-📉 Tendance pour la nuit du 15  au 16, et la journée du mercredi 16 décembre :
-• VENT : Sud-Ouest 5 à 6, fraîchissant 6 à 7 en deuxième partie de nuit, puis mollissant Sud à Sud-Ouest 5 à 6 l'après-midi. Rafales.
-• MER : devenant agitée à forte.
-
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce mardi (moins de 0.1 mm).
-🌬️ Vent & Rafales : Vent sensible mais régulier (5 à 30 km/h, pointes à 50 km/h) ce mardi.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mardi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mardi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Temps sec sur l'ensemble du secteur ce mercredi, aucune précipitation mesurable à prévoir.
+🌬️ Vent & Rafales : Vent faible à modéré (10 à 20 km/h) ce mercredi. Aucun coup de vent à craindre.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mercredi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mercredi, rares grisailles matinales très vite dissipées.
 🏔️ Météo montagne
 
     Alpes : Conditions froides et sèches ce mardi. Gelées matinales généralisées en altitude, températures maximales fraîches en vallée. Isotherme 0°C oscillant vers 2200m.
@@ -98,31 +77,31 @@ L'après-midi, le temps est marqué par un ensoleillement agréable avec des tem
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (mardi 15 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
-⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
+⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
+• Avis de grand frais.
+• VENT : Sud-Ouest 7. Rafales.
 
-🌐 Situation générale : Anticyclone de l'Espagne à la France.
-Thalweg s'étendant du sud de l'Islande à la mer du Nord. 
-Puis nouveau thalweg Atlantique abordant la Pointe Bretagne mercredi en début de matinée.
+🌐 Situation générale : Thalweg en Atlantique, abordant l'entrée de Manche cette nuit, puis circulant en Manche demain. Anticyclone 1030 hPa sur le sud de la France, se décalant progressivement vers l'Europe centrale.
 
-📅 Prévisions pour la journée du mardi 15 décembre :
-🌬️ VENT : Sud-Ouest 5 à 6.
-🌊 MER : agitée.
+📅 Prévisions pour la journée du mercredi 16 décembre :
+🌬️ VENT : Sud à Sud-Ouest fraîchissant 6 à 7 le matin. Rafales.
+🌊 MER : agitée, devenant agitée à forte le matin.
 🌊 HOULE : Ouest 1 à 1.5 m en Manche.
-⛅ TEMPS : très nuageux.
-👁️ VISIBILITE : bonne.
+⛅ TEMPS : très nuageux, devenant pluvieux en soirée.
+👁️ VISIBILITE : bonne, localement moyenne sous pluie.
 
-📉 Tendance pour la nuit du 15  au 16, et la journée du mercredi 16 décembre :
-• VENT : Sud-Ouest 5 à 6, fraîchissant 6 à 7 en deuxième partie de nuit, puis mollissant Sud à Sud-Ouest 5 à 6 l'après-midi. Rafales.
-• MER : devenant agitée à forte.
+📉 Tendance pour la nuit du 16  au 17, et la journée du jeudi 17 décembre :
+• VENT : Sud-Ouest 5 à 6, parfois 7 dans le détroit au début, virant rapidement Nord-Ouest 3 à 4 en début de nuit, puis revenant Sud 4 à 5 en matinée. Rafales.
+• MER : agitée à forte, devenant peu agitée à agitée en début de nuit, temporairement peu agitée le matin.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Temps sec sur l'ensemble du secteur ce mardi, aucune précipitation mesurable à prévoir.
-🌬️ Vent & Rafales : Vent sensible mais régulier (15 à 20 km/h, pointes à 40 km/h) ce mardi.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mardi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mardi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Temps sec sur l'ensemble du secteur ce mercredi, aucune précipitation mesurable à prévoir.
+🌬️ Vent & Rafales : Vent sensible mais régulier (25 à 30 km/h, pointes à 50 km/h) ce mercredi.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mercredi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mercredi, rares grisailles matinales très vite dissipées.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (jeudi 17 décembre au samedi 19 décembre)
@@ -163,32 +142,31 @@ L'après-midi, le temps est marqué par un ensoleillement agréable avec des tem
 🌊 Température de l’eau : 21°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "AIGUILLON - FRONTIÈRE ESPAGNOLE" MIDI (mardi 15 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "AIGUILLON - FRONTIÈRE ESPAGNOLE" MIDI
 📍 Origine Météo-France. 
-Bulletin côtier pour la bande des 20 milles, de l'anse de l'Aiguillon à la frontière espagnole, du lundi 14 décembre 2026 à 12H30 légales.
+Bulletin côtier pour la bande des 20 milles, de l'anse de l'Aiguillon à la frontière espagnole, du mardi 15 décembre 2026 à 12H30 légales.
 
 ⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
 
-🌐 Situation générale : Anticyclone de l'Espagne à la France.
-Thalweg s'étendant du sud de l'Islande à la mer du Nord. 
-Puis nouveau thalweg Atlantique abordant la Pointe Bretagne mercredi en début de matinée.
+🌐 Situation générale : Thalweg abordant le sud de l'Irlande demain matin, le large Atlantique ce soir puis l'entrée de Manche demain matin.
+Anticyclone 1030 hPa sur le sud de la France, se décalant sur l'est de la France ce soir.
 
-📅 Prévisions pour la journée du mardi 15 décembre :
-🌬️ VENT : secteur Sud-Est 2 à 4.
-🌊 MER : s'amplifiant agitée, puis agitée à forte l'après-midi.
-🌊 HOULE : Ouest à Nord-Ouest 1 à 1.5 m, s'amplifiant longue 2 à 2.5 m l'après-midi.
-⛅ TEMPS : couvert et brumeux le matin. Ensoleillé l'après-midi.
-👁️ VISIBILITE : bonne, localement mauvaise à très mauvaise par brume.
+📅 Prévisions pour la journée du mercredi 16 décembre :
+🌬️ VENT : fraîchissant Sud 4 à 5 parfois 6 le matin, puis mollissant Sud-Ouest 4 à 5 l'après-midi. Rafales.
+🌊 MER : agitée à forte, devenant forte l'après-midi
+🌊 HOULE : longue d'Ouest à Nord-Ouest 2 à 3 m.
+⛅ TEMPS : ensoleillé.
+👁️ VISIBILITE : bonne.
 
-📉 Tendance pour la nuit du 15  au 16, et la journée du mercredi 16 décembre :
-• VENT : Sud à Sud-Est 3 à 4, fraîchissant Sud 4 à 5, parfois 6 à la mi-journée. Rafales.
-• MER : forte.
+📉 Tendance pour la nuit du 16  au 17, et la journée du jeudi 17 décembre :
+• VENT : Sud-Ouest 4 à 5, mollissant secteur Ouest 2 à 4 en seconde partie de nuit, puis fraîchissant Sud à Sud-Ouest 3 à 4 en matinée, et fraîchissant 4 à 5 à la fin.
+• MER : forte, devenant agitée en matinée.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce mardi (moins de 0.1 mm).
-🌬️ Vent & Rafales : Vent faible à modéré (10 à 15 km/h) ce mardi. Aucun coup de vent à craindre.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mardi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mardi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce mercredi (moins de 1.7 mm).
+🌬️ Vent & Rafales : Vent sensible mais régulier (15 à 30 km/h, pointes à 50 km/h) ce mercredi.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mercredi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mercredi, rares grisailles matinales très vite dissipées.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (jeudi 17 décembre au samedi 19 décembre)
@@ -228,31 +206,31 @@ L'après-midi, le temps est marqué par un ensoleillement agréable avec des tem
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (mardi 15 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
-⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
+⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
+• Avis de grand frais.
+• VENT : Sud-Ouest 7. Rafales.
 
-🌐 Situation générale : Anticyclone de l'Espagne à la France.
-Thalweg s'étendant du sud de l'Islande à la mer du Nord. 
-Puis nouveau thalweg Atlantique abordant la Pointe Bretagne mercredi en début de matinée.
+🌐 Situation générale : Thalweg en Atlantique, abordant l'entrée de Manche cette nuit, puis circulant en Manche demain. Anticyclone 1030 hPa sur le sud de la France, se décalant progressivement vers l'Europe centrale.
 
-📅 Prévisions pour la journée du mardi 15 décembre :
-🌬️ VENT : Sud-Ouest 5 à 6.
-🌊 MER : agitée.
+📅 Prévisions pour la journée du mercredi 16 décembre :
+🌬️ VENT : Sud à Sud-Ouest fraîchissant 6 à 7 le matin. Rafales.
+🌊 MER : agitée, devenant agitée à forte le matin.
 🌊 HOULE : Ouest 1 à 1.5 m en Manche.
-⛅ TEMPS : très nuageux.
-👁️ VISIBILITE : bonne.
+⛅ TEMPS : très nuageux, devenant pluvieux en soirée.
+👁️ VISIBILITE : bonne, localement moyenne sous pluie.
 
-📉 Tendance pour la nuit du 15  au 16, et la journée du mercredi 16 décembre :
-• VENT : Sud-Ouest 5 à 6, fraîchissant 6 à 7 en deuxième partie de nuit, puis mollissant Sud à Sud-Ouest 5 à 6 l'après-midi. Rafales.
-• MER : devenant agitée à forte.
+📉 Tendance pour la nuit du 16  au 17, et la journée du jeudi 17 décembre :
+• VENT : Sud-Ouest 5 à 6, parfois 7 dans le détroit au début, virant rapidement Nord-Ouest 3 à 4 en début de nuit, puis revenant Sud 4 à 5 en matinée. Rafales.
+• MER : agitée à forte, devenant peu agitée à agitée en début de nuit, temporairement peu agitée le matin.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce mardi (moins de 0.1 mm).
-🌬️ Vent & Rafales : Vent sensible mais régulier (20 à 25 km/h, pointes à 45 km/h) ce mardi.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mardi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mardi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce mercredi (moins de 0.5 mm).
+🌬️ Vent & Rafales : Vent modéré à assez fort ce mercredi, pointes de 55 km/h possibles sous les averses.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mercredi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mercredi, rares grisailles matinales très vite dissipées.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (jeudi 17 décembre au samedi 19 décembre)
@@ -292,31 +270,31 @@ L'après-midi, le temps est marqué par un ensoleillement agréable avec des tem
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (mardi 15 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
-⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
+⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
+• Avis de grand frais.
+• VENT : Sud-Ouest 7. Rafales.
 
-🌐 Situation générale : Anticyclone de l'Espagne à la France.
-Thalweg s'étendant du sud de l'Islande à la mer du Nord. 
-Puis nouveau thalweg Atlantique abordant la Pointe Bretagne mercredi en début de matinée.
+🌐 Situation générale : Thalweg en Atlantique, abordant l'entrée de Manche cette nuit, puis circulant en Manche demain. Anticyclone 1030 hPa sur le sud de la France, se décalant progressivement vers l'Europe centrale.
 
-📅 Prévisions pour la journée du mardi 15 décembre :
-🌬️ VENT : Sud-Ouest 5 à 6.
-🌊 MER : agitée.
+📅 Prévisions pour la journée du mercredi 16 décembre :
+🌬️ VENT : Sud à Sud-Ouest fraîchissant 6 à 7 le matin. Rafales.
+🌊 MER : agitée, devenant agitée à forte le matin.
 🌊 HOULE : Ouest 1 à 1.5 m en Manche.
-⛅ TEMPS : très nuageux.
-👁️ VISIBILITE : bonne.
+⛅ TEMPS : très nuageux, devenant pluvieux en soirée.
+👁️ VISIBILITE : bonne, localement moyenne sous pluie.
 
-📉 Tendance pour la nuit du 15  au 16, et la journée du mercredi 16 décembre :
-• VENT : Sud-Ouest 5 à 6, fraîchissant 6 à 7 en deuxième partie de nuit, puis mollissant Sud à Sud-Ouest 5 à 6 l'après-midi. Rafales.
-• MER : devenant agitée à forte.
+📉 Tendance pour la nuit du 16  au 17, et la journée du jeudi 17 décembre :
+• VENT : Sud-Ouest 5 à 6, parfois 7 dans le détroit au début, virant rapidement Nord-Ouest 3 à 4 en début de nuit, puis revenant Sud 4 à 5 en matinée. Rafales.
+• MER : agitée à forte, devenant peu agitée à agitée en début de nuit, temporairement peu agitée le matin.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Temps sec sur l'ensemble du secteur ce mardi, aucune précipitation mesurable à prévoir.
-🌬️ Vent & Rafales : Vent sensible mais régulier (15 à 20 km/h, pointes à 40 km/h) ce mardi.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mardi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mardi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce mercredi (moins de 0.4 mm).
+🌬️ Vent & Rafales : Vent modéré à assez fort ce mercredi, pointes de 55 km/h possibles sous les averses.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mercredi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mercredi, rares grisailles matinales très vite dissipées.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (jeudi 17 décembre au samedi 19 décembre)
@@ -356,34 +334,34 @@ L'après-midi, le temps est marqué par un ensoleillement agréable avec des tem
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "BAIE DE SOMME - LA HAGUE" MIDI (mardi 15 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "BAIE DE SOMME - LA HAGUE" MIDI
 📍 Origine Météo-France. 
-Bulletin côtier pour la bande des 20 milles, de la baie de Somme au cap de la Hague, du lundi 14 décembre 2026 à 12H30 légales.
+Bulletin côtier pour la bande des 20 milles, de la baie de Somme au cap de la Hague, du mardi 15 décembre 2026 à 12H30 légales.
 
-⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
+⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
+• Avis de grand frais.
+• VENT : Sud-Ouest 7 sur nord Cotentin et au large. Rafales.
 
-🌐 Situation générale : Anticyclone de l'Espagne à la France.
-Thalweg s'étendant du sud de l'Islande à la mer du Nord. 
-Puis nouveau thalweg Atlantique abordant la Pointe Bretagne mercredi en début de matinée.
+🌐 Situation générale : Thalweg en Atlantique, abordant l'entrée de Manche cette nuit, puis circulant en Manche demain. Anticyclone 1030 hPa sur le sud de la France, se décalant progressivement vers l'Europe centrale.
 
-📅 Prévisions pour la journée du mardi 15 décembre :
-🌬️ VENT : Sud-Ouest 4 à 5, localement 5 à 6 sur nord Cotentin.
-🌊 MER : agitée, et localement forte vers la Hague, mais belle à peu agitée en Baie de Seine.
+📅 Prévisions pour la journée du mercredi 16 décembre :
+🌬️ VENT : Sud à Sud-Ouest 5 à 6, localement 6 à 7 sur nord Cotentin et au large jusqu'en milieu d'après-midi, puis virant Ouest à Nord-Ouest 3 à 4 de la baie de Veys à La Hague en fin de journée.. Rafales.
+🌊 MER : agitée, localement agitée à forte sur nord Cotentin, mais peu agitée en Baie de Seine.
 🌊 HOULE : 
 - en baie de Seine : non significative.
-- ailleurs : Ouest 0.5 à 1.5 m, s'amplifiant 1.5 à 2 m l'après-midi sur nord Cotentin.
-⛅ TEMPS : nuageux à très nuageux, se couvrant avec pluies éparses en fin de journée.
-👁️ VISIBILITE : bonne, parfois moyenne sous pluies.
+- ailleurs : Ouest 1 à 1.5 m, localement 1.5 à 2 m sur nord Cotentin et croisée le matin.
+⛅ TEMPS : nuageux, devenant couvert et pluvieux l'après-midi.
+👁️ VISIBILITE : bonne, mais moyenne sous pluie.
 
-📉 Tendance pour la nuit du 15  au 16, et la journée du mercredi 16 décembre :
-• VENT : Sud-Ouest fraîchissant 5 à 6, parfois 7, revenant Sud à Sud-Ouest le matin, et virant Ouest à Nord-Ouest 4 à 5 en fin de journée. Rafales.
-• MER : agitée, et localement agitée à forte sur nord Cotentin, mais peu agitée en Baie de Seine.
+📉 Tendance pour la nuit du 16  au 17, et la journée du jeudi 17 décembre :
+• VENT : Ouest à Nord-Ouest 3 à 4, mais Sud-Ouest 5 à 6 à l'est de Fécamp au début, puis revenant Sud-Ouest 4 à 5 en fin de nuit, et fraîchissant Sud 5 à 6 à la mi-journée, localement 7 vers La Hague à la fin. Rafales.
+• MER : peu agitée à agitée, devenant forte vers La Hague à la fin.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce mardi (moins de 0.2 mm).
-🌬️ Vent & Rafales : Vent sensible mais régulier (10 à 25 km/h, pointes à 45 km/h) ce mardi.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mardi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mardi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce mercredi (moins de 0.5 mm).
+🌬️ Vent & Rafales : Vent modéré à assez fort ce mercredi, pointes de 55 km/h possibles sous les averses.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mercredi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mercredi, rares grisailles matinales très vite dissipées.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (jeudi 17 décembre au samedi 19 décembre)
