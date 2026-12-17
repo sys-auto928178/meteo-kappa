@@ -6321,7 +6321,7 @@
             }
 
             globalWeatherData.forEach((loc, idx) => {
-                if (hiddenMarkers.has(idx) || !loc) {
+                if (!currentConfig.cities[idx] || hiddenMarkers.has(idx) || !loc) {
                     values[idx] = null;
                     return;
                 }
@@ -6393,7 +6393,7 @@
                         else v = Math.round(rawVal / 5) * 5;
 
                     } else {
-                        const isWeatherOrTemp = (param === 'weather_temp' || param === 'weather');
+                        const isWeatherOrTemp = (param === 'weather_temp' || param === 'weather' || param === 'temp');
                         const wantsMin = (param === 'temp_min' || (isWeatherOrTemp && isMorning));
                         const wantsMax = (param === 'temp_max' || (isWeatherOrTemp && (isAfternoon || is24h)));
 
@@ -6421,11 +6421,19 @@
                     }
                 }
                 values[idx] = { val: v, wind: windData };
-                if (v !== null && v < minV) minV = v; if (v !== null && v > maxV) maxV = v;
+                if (param.startsWith('gusts')) {
+                    if (v !== null && v >= 40) {
+                        if (v < minV) minV = v;
+                        if (v > maxV) maxV = v;
+                    }
+                } else {
+                    if (v !== null && v < minV) minV = v;
+                    if (v !== null && v > maxV) maxV = v;
+                }
             });
 
             // Déterminer le type précis pour la couleur et la légende
-            const isMin = (param === 'temp_min' || (param === 'weather_temp' && period === 'morning'));
+            const isMin = (param === 'temp_min' || ((param === 'weather_temp' || param === 'temp') && period === 'morning'));
             let colorType = param;
             if (param === 'temp' || param === 'weather_temp') colorType = isMin ? 'temp_min' : 'temp_max';
             else if (param.startsWith('gusts')) colorType = 'gusts';
@@ -6626,7 +6634,7 @@
                     // On utilise une température spécifique pour les moyennes, même si la carte affiche autre chose (Rafales...)
                     let v = null;
                     const isMorning = (period === 'morning');
-                    const wantsMin = (param === 'temp_min' || (param === 'weather_temp' && isMorning) || (param === 'weather' && isMorning));
+                    const wantsMin = (param === 'temp_min' || ((param === 'weather_temp' || param === 'weather' || param === 'temp') && isMorning));
 
                     if (wantsMin) {
                         if (loc.daily && loc.daily.temperature_2m_min && loc.daily.temperature_2m_min[dayIdx] !== null) v = loc.daily.temperature_2m_min[dayIdx];
@@ -6878,7 +6886,7 @@
         function updateLegend(type, min, max) {
             const legend = document.getElementById('legend');
             const isLegendVisible = document.getElementById('show-legend-check').checked;
-            if (!isLegendVisible) {
+            if (!isLegendVisible || !Number.isFinite(min) || !Number.isFinite(max) || (type === 'gusts' && max < 40)) {
                 legend.style.opacity = '0';
                 return;
             }
