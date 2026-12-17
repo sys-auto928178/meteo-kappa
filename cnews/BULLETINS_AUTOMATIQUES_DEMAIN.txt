@@ -9,6 +9,11 @@ FICHIER SOURCE : /home/runner/work/meteo-kappa/meteo-kappa/cnews/BULLETINS_AUTOM
 🗺️ ZONE CARTE MÉTÉO-FRANCE : france_pictos (National) (Cartes Matin & Après-midi)
 --------------------------------------------------------------------------------
 
+📣 ACCROCHE JOUR 1 (summaryLancement) :
+UN VENDREDI GRIS ET DOUX
+
+Les nuages et l’humidité dominent aujourd’hui, avec des pluies puis des averses. Les températures restent douces pour la saison.
+
 ☀️ [1/6] RÉSUMÉ SYNOPTIQUE DU JOUR (todaySummary) :
 GRISAILLE ET DOUCEUR
 
@@ -20,31 +25,21 @@ Ce vendredi matin, le réveil se fait dans une ambiance grise et humide, caract�
 🌞 [3/6] COMMENTAIRE CARTE APRÈS-MIDI (summaryAfternoon) -> Carte J1 Après-midi :
 L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux denses accompagnés d'averses éparses. Le thermomètre affiche des maximales atteignant 11°C à Lille, 14°C à Nantes, 12°C à Caen, 11°C à Laon, 14°C à Rennes. Les zones littorales profitent d'une brise marine rafraîchissante qui modère les ardeurs du mercure. En soirée, l'atmosphère conserve une grande douceur idéale pour les sorties et activités de plein air.
 
-🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (vendredi 18 décembre 2026)
-📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
+📣 ACCROCHE JOUR 2 (summaryLancement2) :
+UN SAMEDI VENTEUX À L’OUEST
 
-⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
+Demain, le vent de sud-ouest se renforce à l’ouest, avec des averses dans plusieurs secteurs. Le soleil est attendu à Caen.
 
-🌐 Situation générale : Thalweg s'étendant de la Mer du Nord à la péninsule ibérique se décalant vers l'est.
-Nouvelle perturbation Atlantique active prévue du nord de l'Irlande à l'ouest du Portugal à la mi-journée, associée à une dépression 970 hPa entre Irlande et Islande, se décalant vers l'est et prévue sur l'entrée de Manche et le golfe de Gascogne la nuit prochaine, puis gagnant l'est de la Manche vendredi matin.
+🌅 COMMENTAIRE CARTE MATIN J2 (summaryMorning2) -> Carte J2 Matin :
+Ce samedi matin (samedi 19 décembre), la journée débute sous un ciel généralement lumineux et peu nuageux. Les températures matinales sont douces et affichent 8°C à Nantes, 7°C à Poitiers, 7°C à Caen, 7°C à Tours, 8°C à Brest. Les vents matinaux restent faibles à modérés, assurant une excellente visibilité. La matinée s'annonce agréable et propice aux activités extérieures.
 
-📅 Prévisions pour la journée du vendredi 18 décembre :
-🌬️ VENT : Sud 5 à 6, localement 7 le matin en Manche et dans le détroit, virant Sud à Sud-Ouest l'après-midi. Rafales.
-🌊 MER : peu agitée à agitée.
-🌊 HOULE : Ouest à Sud-Ouest 0.5 à 1 m.
-⛅ TEMPS : devenant couvert et pluvieux.
-👁️ VISIBILITE : moyenne à mauvaise sous pluie.
-
-📉 Tendance pour la nuit du 18  au 19, et la journée du samedi 19 décembre :
-• VENT : fraîchissant Sud à Sud-Ouest 6 à 7, passagèrement 8 en Manche et dans le détroit en fin de nuit, puis mollissant 5 à 6 en milieu d'après-midi. Fortes rafales.
-• MER : peu agitée à agitée, devenant agitée à forte en Manche et dans le détroit en fin de nuit.
+🌞 COMMENTAIRE CARTE APRÈS-MIDI J2 (summaryAfternoon2) -> Carte J2 Après-midi :
+L'après-midi du samedi 19 décembre, le soleil s'impose malgré quelques passages nuageux inoffensifs. Les températures maximales évoluent vers 12°C à Tours, 12°C à Rouen, 14°C à Paris, 13°C à Lille, 12°C à Rennes. L'ambiance reste estivale et lumineuse avec un vent faible à modéré.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-⚠️ Coup de vent violent : Rafales tempétueuses pouvant atteindre 90 km/h ce vendredi.
-🌧️ Pluies & Humidité : Pluies soutenues et régulières ce vendredi avec des cumuls notables (jusqu'à 19.3 mm localement).
-🌬️ Vent & Rafales : Coup de vent marqué ce vendredi avec des rafales atteignant 90 km/h sur les zones exposées.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
+🌧️ Pluies & Humidité : Pluies soutenues et régulières ce vendredi avec des cumuls notables (jusqu'à 27.8 mm localement).
+🌬️ Vent & Rafales : Vent modéré à assez fort ce vendredi, pointes de 75 km/h possibles sous les averses.
+⚡ Risque Orageux : Risque d'instabilité orageuse locale l'après-midi ou en soirée ce vendredi.
 🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce vendredi, rares grisailles matinales très vite dissipées.
 🏔️ Météo montagne
 
@@ -59,6 +54,11 @@ Nouvelle perturbation Atlantique active prévue du nord de l'Irlande à l'ouest 
     Jura : Temps sec et froid ce vendredi. Beau soleil sur les plateaux après dissipation des grisailles locales.
 
     Corse : Beau temps dominant sur le relief corse ce vendredi, vent d'altitude modéré sur les cols.
+
+📣 ACCROCHE TENDANCE (forecastLancement) :
+HUMIDE, PUIS UN PEU PLUS FRAIS
+
+Les averses restent présentes en début de semaine, malgré quelques éclaircies. Les températures baissent progressivement, surtout mardi.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (dimanche 20 décembre au mardi 22 décembre)
@@ -75,6 +75,11 @@ Nouvelle perturbation Atlantique active prévue du nord de l'Irlande à l'ouest 
 🗺️ ZONE CARTE MÉTÉO-FRANCE : hdf (Cartes Matin & Après-midi)
 --------------------------------------------------------------------------------
 
+📣 ACCROCHE JOUR 1 (summaryLancement) :
+UNE JOURNÉE GRISE ET DOUCE
+
+Nuages et averses accompagnent ce vendredi dans le Nord, avec une douceur qui se maintient tout au long de la journée.
+
 ☀️ [1/6] RÉSUMÉ SYNOPTIQUE DU JOUR (todaySummary) :
 GRISAILLE ET DOUCEUR HUMIDE
 
@@ -85,6 +90,17 @@ Ce vendredi matin, le réveil se fait dans une ambiance grise et humide, caract�
 
 🌞 [3/6] COMMENTAIRE CARTE APRÈS-MIDI (summaryAfternoon) -> Carte J1 Après-midi :
 L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux denses accompagnés d'averses éparses. Le thermomètre affiche des maximales atteignant 11°C à Dunkerque, 10°C à Avesnes-sur-Helpe, 11°C à Lille, 10°C à Hazebrouck, 10°C à Douai. Les zones littorales profitent d'une brise marine rafraîchissante qui modère les ardeurs du mercure. En soirée, l'atmosphère conserve une grande douceur idéale pour les sorties et activités de plein air.
+
+📣 ACCROCHE JOUR 2 (summaryLancement2) :
+UN SAMEDI DOUX ET VENTÉ
+
+Les nuages restent présents samedi, avec quelques averses et un vent de sud-ouest parfois soutenu en rafales.
+
+🌅 COMMENTAIRE CARTE MATIN J2 (summaryMorning2) -> Carte J2 Matin :
+Ce samedi matin (samedi 19 décembre), la journée débute sous un ciel généralement lumineux et peu nuageux. Les températures matinales sont douces et affichent 7°C à Hazebrouck, 6°C à Avesnes-sur-Helpe, 7°C à Douai, 7°C à Dunkerque, 6°C à Cambrai. Les vents matinaux restent faibles à modérés, assurant une excellente visibilité. La matinée s'annonce agréable et propice aux activités extérieures.
+
+🌞 COMMENTAIRE CARTE APRÈS-MIDI J2 (summaryAfternoon2) -> Carte J2 Après-midi :
+L'après-midi du samedi 19 décembre, le soleil s'impose malgré quelques passages nuageux inoffensifs. Les températures maximales évoluent vers 13°C à Roubaix, 10°C à Cambrai, 12°C à Dunkerque, 13°C à Lille, 8°C à Maubeuge. L'ambiance reste estivale et lumineuse avec un vent faible à modéré.
 
 🏖️ [4/6] MÉTÉO DES PLAGES (beach) -> Littoral J1 :
 🏖️ MÉTÉO DES PLAGES – CÔTE D’OPALE & CÔTE PICARDE (vendredi 18 décembre 2026)
@@ -98,30 +114,38 @@ L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (vendredi 18 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
-⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
+⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
+• Avis de Grand Frais
+• Valable du vendredi 18 décembre à 07H00 UTC au vendredi 18 décembre à 15H00 UTC
+• VENT : Sud 7. Rafales.
 
-🌐 Situation générale : Thalweg s'étendant de la Mer du Nord à la péninsule ibérique se décalant vers l'est.
-Nouvelle perturbation Atlantique active prévue du nord de l'Irlande à l'ouest du Portugal à la mi-journée, associée à une dépression 970 hPa entre Irlande et Islande, se décalant vers l'est et prévue sur l'entrée de Manche et le golfe de Gascogne la nuit prochaine, puis gagnant l'est de la Manche vendredi matin.
+🌐 Situation générale : Perturbation atlantique s'étendant du nord de l'Irlande à l'ouest du Portugal, se décalant vers l'est, prévue sur l'entrée de Manche et le golfe de Gascogne ce soir, puis s'évacuant sur le mer du Nord demain. 
+Profonde dépression atlantique "DIANE" prévue 961 hPa à l'ouest de l'Irlande demain soir. Thalweg associé abordant le golfe de Gascogne demain après-midi, et atteignant la Bretagne le soir.
 
 📅 Prévisions pour la journée du vendredi 18 décembre :
-🌬️ VENT : Sud 5 à 6, localement 7 le matin en Manche et dans le détroit, virant Sud à Sud-Ouest l'après-midi. Rafales.
+🌬️ VENT : fraîchissant Sud 6 à 7, puis virant Sud à Sud-Ouest 5 à 6 en milieu d'après-midi. Rafales.
 🌊 MER : peu agitée à agitée.
-🌊 HOULE : Ouest à Sud-Ouest 0.5 à 1 m.
+🌊 HOULE : Ouest à Sud-Ouest 0.5 à 1.5 m.
 ⛅ TEMPS : devenant couvert et pluvieux.
 👁️ VISIBILITE : moyenne à mauvaise sous pluie.
 
 📉 Tendance pour la nuit du 18  au 19, et la journée du samedi 19 décembre :
-• VENT : fraîchissant Sud à Sud-Ouest 6 à 7, passagèrement 8 en Manche et dans le détroit en fin de nuit, puis mollissant 5 à 6 en milieu d'après-midi. Fortes rafales.
+• VENT : Sud à Sud-Ouest 5 à 6 le soir, fraîchissant Sud 6 à 7 en début de nuit,  passagèrement 8 en fin de nuit, puis mollissant Sud à Sud-Ouest 5 à 6 en début d'après-midi. Fortes rafales.
 • MER : peu agitée à agitée, devenant agitée à forte en Manche et dans le détroit en fin de nuit.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce vendredi (moins de 1.9 mm).
-🌬️ Vent & Rafales : Vent sensible mais régulier (20 à 25 km/h, pointes à 45 km/h) ce vendredi.
+🌧️ Pluies & Humidité : Risque d'averses ou de faibles pluies passagères ce vendredi.
+🌬️ Vent & Rafales : Vent faible à modéré (15 à 15 km/h) ce vendredi. Aucun coup de vent à craindre.
 ⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
 🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce vendredi, rares grisailles matinales très vite dissipées.
+
+📣 ACCROCHE TENDANCE (forecastLancement) :
+UN TEMPS HUMIDE ET PLUS FRAIS
+
+Après un dimanche souvent nuageux, les pluies et les averses gagnent du terrain lundi. Les températures baissent progressivement jusqu’à mardi, tandis que le vent se renforce sur le littoral.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (dimanche 20 décembre au mardi 22 décembre)
@@ -138,6 +162,11 @@ Nouvelle perturbation Atlantique active prévue du nord de l'Irlande à l'ouest 
 🗺️ ZONE CARTE MÉTÉO-FRANCE : naq (Cartes Matin & Après-midi)
 --------------------------------------------------------------------------------
 
+📣 ACCROCHE JOUR 1 (summaryLancement) :
+UNE JOURNÉE GRISE ET DOUCE
+
+Nuages bas, pluies puis averses rythment ce vendredi en Charente-Maritime, dans une ambiance remarquablement douce.
+
 ☀️ [1/6] RÉSUMÉ SYNOPTIQUE DU JOUR (todaySummary) :
 GRISAILLE ET AVERSES DANS LA DOUCEUR
 
@@ -148,6 +177,17 @@ Ce vendredi matin, le réveil se fait dans une ambiance grise et humide, caract�
 
 🌞 [3/6] COMMENTAIRE CARTE APRÈS-MIDI (summaryAfternoon) -> Carte J1 Après-midi :
 L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux denses accompagnés d'averses éparses. Le thermomètre affiche des maximales atteignant 13°C à Rochefort, 12°C à Marennes, 11°C à Jonzac, 14°C à La Rochelle, 11°C à Surgères. Les zones littorales profitent d'une brise marine rafraîchissante qui modère les ardeurs du mercure. En soirée, l'atmosphère conserve une grande douceur idéale pour les sorties et activités de plein air.
+
+📣 ACCROCHE JOUR 2 (summaryLancement2) :
+AVERSES ET VENT DE SUD-OUEST
+
+Samedi, les averses s’accompagnent d’un vent soutenu, particulièrement près des côtes et sur les îles.
+
+🌅 COMMENTAIRE CARTE MATIN J2 (summaryMorning2) -> Carte J2 Matin :
+Ce samedi matin (samedi 19 décembre), la journée débute sous un ciel généralement lumineux et peu nuageux. Les températures matinales sont douces et affichent 11°C à Royan, 10°C à Saintes, 12°C à Saint-Martin-de-Ré, 10°C à Saint-Jean-d'Angély, 11°C à Marennes. Les vents matinaux restent faibles à modérés, assurant une excellente visibilité. La matinée s'annonce agréable et propice aux activités extérieures.
+
+🌞 COMMENTAIRE CARTE APRÈS-MIDI J2 (summaryAfternoon2) -> Carte J2 Après-midi :
+L'après-midi du samedi 19 décembre, le soleil s'impose malgré quelques passages nuageux inoffensifs. Les températures maximales évoluent vers 13°C à Surgères, 14°C à Marennes, 13°C à Saintes, 14°C à Royan, 14°C à Saint-Martin-de-Ré. L'ambiance reste estivale et lumineuse avec un vent faible à modéré.
 
 🏖️ [4/6] MÉTÉO DES PLAGES (beach) -> Littoral J1 :
 🏖️ MÉTÉO DES PLAGES – LITTORAL CHARENTAIS (vendredi 18 décembre 2026)
@@ -162,33 +202,39 @@ L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux
 🌊 Température de l’eau : 21°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "AIGUILLON - FRONTIÈRE ESPAGNOLE" MIDI (vendredi 18 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "AIGUILLON - FRONTIÈRE ESPAGNOLE" SOIR
 📍 Origine Météo-France. 
-Bulletin côtier pour la bande des 20 milles, de l'anse de l'Aiguillon à la frontière espagnole, du jeudi 17 décembre 2026 à 12H30 légales.
+Bulletin côtier pour la bande des 20 milles, de l'anse de l'Aiguillon à la frontière espagnole, du jeudi 17 décembre 2026 à 18H15 légales.
 
 ⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
 • Avis de grand frais.
-• VENT : Sud à Sud-Ouest 7. Rafales.
+• Valable du vendredi 18 décembre à 01H00 UTC au vendredi 18 décembre à 15H00 UTC
+• VENT : Sud à Sud-Ouest 7, virant Ouest à Sud-Ouest le matin, mais mollissant au nord de Biscarosse. Fortes rafales sous averses.
 
-🌐 Situation générale : Thalweg s'étendant de la Mer du Nord à la péninsule ibérique se décalant vers l'est.
-Nouvelle perturbation atlantique active prévue du nord de l'Irlande à l'ouest du Portugal à la mi-journée, associée à une dépression 970 hPa au nord-ouest de l'Irlande, se décalant vers l'est, prévue sur l'entrée de Manche et le golfe de Gascogne la nuit prochaine, puis gagnant l'est de la Manche vendredi matin.
+🌐 Situation générale : Perturbation atlantique s'étendant du nord de l'Irlande à l'ouest du Portugal, se décalant vers l'est, prévue sur l'entrée de Manche et le golfe de Gascogne ce soir, puis s'évacuant sur le mer du Nord demain. 
+Profonde dépression atlantique "DIANE" prévue 961 hPa à l'ouest de l'Irlande demain soir. Thalweg associé abordant le golfe de Gascogne demain après-midi, et atteignant la Bretagne le soir.
 
 📅 Prévisions pour la journée du vendredi 18 décembre :
-🌬️ VENT : Ouest à Sud-Ouest 5 à 6, parfois 7, mollissant 4 à 5 en milieu d'après-midi, parfois 6. Fortes rafales sous averses orageuses.
+🌬️ VENT : mollissant Ouest à Sud-Ouest 5 à 6, mais localement 6 à 7 au sud de Biscarosse, puis 4 à 5 en fin d'après-midi. Rafales, parfois fortes sous averses.
 🌊 MER : forte, devenant forte à très forte l'après-midi.
 🌊 HOULE : longue d'Ouest à Nord-Ouest s'amplifiant 2 à 3 m le matin, puis 3 à 4 m l'après-midi.
 ⛅ TEMPS : averses orageuses.
 👁️ VISIBILITE : moyenne à mauvaise sous averses.
 
 📉 Tendance pour la nuit du 18  au 19, et la journée du samedi 19 décembre :
-• VENT : Sud à Sud-Ouest 5 à 6, fraîchissant 6 à 7 en milieu de nuit, parfois 8 au nord de Lacanau, puis Ouest à Sud-Ouest 7 à 8 l'après-midi, mais mollissant localement 3 à 5 au sud de Messanges. Fortes rafales
+• VENT : Sud à Sud-Ouest 5 à 6, fraîchissant 6 à 7 en milieu de nuit, parfois 8 au nord de Lacanau, puis Ouest à Sud-Ouest 7 à 8 l'après-midi, mais mollissant localement 5 à 6 sur Côte Basque. Fortes rafales
 • MER : forte à très forte et croisée, devenant très forte à grosse l'après-midi.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Passages pluvieux ou averses intermittentes ce vendredi notamment vers La Rochelle, Rochefort, Saintes (cumuls de 10.8 mm).
-🌬️ Vent & Rafales : Vent modéré à assez fort ce vendredi, pointes de 70 km/h possibles sous les averses.
+🌧️ Pluies & Humidité : Risque d'averses ou de faibles pluies passagères ce vendredi.
+🌬️ Vent & Rafales : Vent faible à modéré (15 à 15 km/h) ce vendredi. Aucun coup de vent à craindre.
 ⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
 🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce vendredi, rares grisailles matinales très vite dissipées.
+
+📣 ACCROCHE TENDANCE (forecastLancement) :
+DU SOLEIL AU RETOUR DES PLUIES
+
+Dimanche s’annonce ensoleillé mais venteux. Les pluies faibles reviennent lundi et se maintiennent mardi, toujours accompagnées d’un vent de sud-ouest.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (dimanche 20 décembre au mardi 22 décembre)
@@ -205,6 +251,11 @@ Nouvelle perturbation atlantique active prévue du nord de l'Irlande à l'ouest 
 🗺️ ZONE CARTE MÉTÉO-FRANCE : hdf (Cartes Matin & Après-midi)
 --------------------------------------------------------------------------------
 
+📣 ACCROCHE JOUR 1 (summaryLancement) :
+LE SOLEIL AU RENDEZ-VOUS
+
+Ce vendredi, les rares brumes s’effacent pour laisser place à une journée lumineuse et douce.
+
 ☀️ [1/6] RÉSUMÉ SYNOPTIQUE DU JOUR (todaySummary) :
 UNE JOURNÉE LUMINEUSE ET DOUCE
 
@@ -215,6 +266,17 @@ Ce vendredi matin, le réveil se fait dans une ambiance lumineuse et vivifiante 
 
 🌞 [3/6] COMMENTAIRE CARTE APRÈS-MIDI (summaryAfternoon) -> Carte J1 Après-midi :
 L'après-midi, le temps est marqué par un ensoleillement agréable avec des températures de saison particulièrement douces. Le thermomètre affiche des maximales atteignant 9°C à Racquinghem, 11°C à Leffrinckoucke, 9°C à Lefaux, 11°C à Groffliers, 10°C à Marck. Les zones littorales profitent d'une brise marine rafraîchissante qui modère les ardeurs du mercure. En soirée, l'atmosphère conserve une grande douceur idéale pour les sorties et activités de plein air.
+
+📣 ACCROCHE JOUR 2 (summaryLancement2) :
+DOUCEUR ET VENT DE SUD-OUEST
+
+Samedi, soleil et nuages se partageront le ciel dans une ambiance douce, mais le vent soufflera avec des rafales parfois marquées.
+
+🌅 COMMENTAIRE CARTE MATIN J2 (summaryMorning2) -> Carte J2 Matin :
+Ce samedi matin (samedi 19 décembre), la journée débute sous un ciel généralement lumineux et peu nuageux. Les températures matinales sont douces et affichent 7°C à Leffrinckoucke, 7°C à Marck, 7°C à Robecq, 6°C à Lefaux, 6°C à Cauchy-à-la-Tour. Les vents matinaux restent faibles à modérés, assurant une excellente visibilité. La matinée s'annonce agréable et propice aux activités extérieures.
+
+🌞 COMMENTAIRE CARTE APRÈS-MIDI J2 (summaryAfternoon2) -> Carte J2 Après-midi :
+L'après-midi du samedi 19 décembre, le soleil s'impose malgré quelques passages nuageux inoffensifs. Les températures maximales évoluent vers 12°C à Robecq, 13°C à Groffliers, 12°C à Marck, 11°C à Lefaux, 11°C à Remilly-Wirquin. L'ambiance reste estivale et lumineuse avec un vent faible à modéré.
 
 🏖️ [4/6] MÉTÉO DES PLAGES (beach) -> Littoral J1 :
 🏖️ MÉTÉO DES PLAGES – CÔTE D’OPALE & CÔTE PICARDE (vendredi 18 décembre 2026)
@@ -228,30 +290,38 @@ L'après-midi, le temps est marqué par un ensoleillement agréable avec des tem
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (vendredi 18 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
-⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
+⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
+• Avis de Grand Frais
+• Valable du vendredi 18 décembre à 07H00 UTC au vendredi 18 décembre à 15H00 UTC
+• VENT : Sud 7. Rafales.
 
-🌐 Situation générale : Thalweg s'étendant de la Mer du Nord à la péninsule ibérique se décalant vers l'est.
-Nouvelle perturbation Atlantique active prévue du nord de l'Irlande à l'ouest du Portugal à la mi-journée, associée à une dépression 970 hPa entre Irlande et Islande, se décalant vers l'est et prévue sur l'entrée de Manche et le golfe de Gascogne la nuit prochaine, puis gagnant l'est de la Manche vendredi matin.
+🌐 Situation générale : Perturbation atlantique s'étendant du nord de l'Irlande à l'ouest du Portugal, se décalant vers l'est, prévue sur l'entrée de Manche et le golfe de Gascogne ce soir, puis s'évacuant sur le mer du Nord demain. 
+Profonde dépression atlantique "DIANE" prévue 961 hPa à l'ouest de l'Irlande demain soir. Thalweg associé abordant le golfe de Gascogne demain après-midi, et atteignant la Bretagne le soir.
 
 📅 Prévisions pour la journée du vendredi 18 décembre :
-🌬️ VENT : Sud 5 à 6, localement 7 le matin en Manche et dans le détroit, virant Sud à Sud-Ouest l'après-midi. Rafales.
+🌬️ VENT : fraîchissant Sud 6 à 7, puis virant Sud à Sud-Ouest 5 à 6 en milieu d'après-midi. Rafales.
 🌊 MER : peu agitée à agitée.
-🌊 HOULE : Ouest à Sud-Ouest 0.5 à 1 m.
+🌊 HOULE : Ouest à Sud-Ouest 0.5 à 1.5 m.
 ⛅ TEMPS : devenant couvert et pluvieux.
 👁️ VISIBILITE : moyenne à mauvaise sous pluie.
 
 📉 Tendance pour la nuit du 18  au 19, et la journée du samedi 19 décembre :
-• VENT : fraîchissant Sud à Sud-Ouest 6 à 7, passagèrement 8 en Manche et dans le détroit en fin de nuit, puis mollissant 5 à 6 en milieu d'après-midi. Fortes rafales.
+• VENT : Sud à Sud-Ouest 5 à 6 le soir, fraîchissant Sud 6 à 7 en début de nuit,  passagèrement 8 en fin de nuit, puis mollissant Sud à Sud-Ouest 5 à 6 en début d'après-midi. Fortes rafales.
 • MER : peu agitée à agitée, devenant agitée à forte en Manche et dans le détroit en fin de nuit.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce vendredi (moins de 0.5 mm).
-🌬️ Vent & Rafales : Vent sensible mais régulier (25 à 30 km/h, pointes à 50 km/h) ce vendredi.
+🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce vendredi (moins de 1.8 mm).
+🌬️ Vent & Rafales : Vent sensible mais régulier (15 à 30 km/h, pointes à 50 km/h) ce vendredi.
 ⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
 🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce vendredi, rares grisailles matinales très vite dissipées.
+
+📣 ACCROCHE TENDANCE (forecastLancement) :
+UN TEMPS PLUS GRIS ET HUMIDE
+
+Après un dimanche majoritairement nuageux, les averses gagneront du terrain lundi. Les températures baisseront progressivement jusqu’à mardi.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (dimanche 20 décembre au mardi 22 décembre)
@@ -268,6 +338,11 @@ Nouvelle perturbation Atlantique active prévue du nord de l'Irlande à l'ouest 
 🗺️ ZONE CARTE MÉTÉO-FRANCE : hdf (Cartes Matin & Après-midi)
 --------------------------------------------------------------------------------
 
+📣 ACCROCHE JOUR 1 (summaryLancement) :
+UN VENDREDI GRIS ET DOUX
+
+Les nuages et les averses accompagnent cette journée de vendredi, dans une atmosphère toujours douce pour la saison.
+
 ☀️ [1/6] RÉSUMÉ SYNOPTIQUE DU JOUR (todaySummary) :
 GRISAILLE, AVERSES ET DOUCEUR
 
@@ -278,6 +353,17 @@ Ce vendredi matin, le réveil se fait dans une ambiance grise et humide, caract�
 
 🌞 [3/6] COMMENTAIRE CARTE APRÈS-MIDI (summaryAfternoon) -> Carte J1 Après-midi :
 L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux denses accompagnés d'averses éparses. Le thermomètre affiche des maximales atteignant 12°C à Valenciennes, 10°C à Steenvoorde, 10°C à Douai, 9°C à Watten, 11°C à Roubaix. Les zones littorales profitent d'une brise marine rafraîchissante qui modère les ardeurs du mercure. En soirée, l'atmosphère conserve une grande douceur idéale pour les sorties et activités de plein air.
+
+📣 ACCROCHE JOUR 2 (summaryLancement2) :
+SAMEDI SOUS LE VENT
+
+Des éclaircies sont annoncées samedi, mais les nuages restent présents et le vent de sud-ouest se montre parfois soutenu.
+
+🌅 COMMENTAIRE CARTE MATIN J2 (summaryMorning2) -> Carte J2 Matin :
+Ce samedi matin (samedi 19 décembre), la journée débute sous un ciel généralement lumineux et peu nuageux. Les températures matinales sont douces et affichent 7°C à Douai, 6°C à St-Hilaire-sur-Helpe, 7°C à Roubaix, 7°C à Lille, 7°C à Troisvilles. Les vents matinaux restent faibles à modérés, assurant une excellente visibilité. La matinée s'annonce agréable et propice aux activités extérieures.
+
+🌞 COMMENTAIRE CARTE APRÈS-MIDI J2 (summaryAfternoon2) -> Carte J2 Après-midi :
+L'après-midi du samedi 19 décembre, le soleil s'impose malgré quelques passages nuageux inoffensifs. Les températures maximales évoluent vers 10°C à St-Hilaire-sur-Helpe, 12°C à Steenvoorde, 9°C à Douai, 10°C à Watten, 11°C à Valenciennes. L'ambiance reste estivale et lumineuse avec un vent faible à modéré.
 
 🏖️ [4/6] MÉTÉO DES PLAGES (beach) -> Littoral J1 :
 🏖️ MÉTÉO DES PLAGES – CÔTE D’OPALE & CÔTE PICARDE (vendredi 18 décembre 2026)
@@ -291,30 +377,38 @@ L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (vendredi 18 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
-⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
+⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
+• Avis de Grand Frais
+• Valable du vendredi 18 décembre à 07H00 UTC au vendredi 18 décembre à 15H00 UTC
+• VENT : Sud 7. Rafales.
 
-🌐 Situation générale : Thalweg s'étendant de la Mer du Nord à la péninsule ibérique se décalant vers l'est.
-Nouvelle perturbation Atlantique active prévue du nord de l'Irlande à l'ouest du Portugal à la mi-journée, associée à une dépression 970 hPa entre Irlande et Islande, se décalant vers l'est et prévue sur l'entrée de Manche et le golfe de Gascogne la nuit prochaine, puis gagnant l'est de la Manche vendredi matin.
+🌐 Situation générale : Perturbation atlantique s'étendant du nord de l'Irlande à l'ouest du Portugal, se décalant vers l'est, prévue sur l'entrée de Manche et le golfe de Gascogne ce soir, puis s'évacuant sur le mer du Nord demain. 
+Profonde dépression atlantique "DIANE" prévue 961 hPa à l'ouest de l'Irlande demain soir. Thalweg associé abordant le golfe de Gascogne demain après-midi, et atteignant la Bretagne le soir.
 
 📅 Prévisions pour la journée du vendredi 18 décembre :
-🌬️ VENT : Sud 5 à 6, localement 7 le matin en Manche et dans le détroit, virant Sud à Sud-Ouest l'après-midi. Rafales.
+🌬️ VENT : fraîchissant Sud 6 à 7, puis virant Sud à Sud-Ouest 5 à 6 en milieu d'après-midi. Rafales.
 🌊 MER : peu agitée à agitée.
-🌊 HOULE : Ouest à Sud-Ouest 0.5 à 1 m.
+🌊 HOULE : Ouest à Sud-Ouest 0.5 à 1.5 m.
 ⛅ TEMPS : devenant couvert et pluvieux.
 👁️ VISIBILITE : moyenne à mauvaise sous pluie.
 
 📉 Tendance pour la nuit du 18  au 19, et la journée du samedi 19 décembre :
-• VENT : fraîchissant Sud à Sud-Ouest 6 à 7, passagèrement 8 en Manche et dans le détroit en fin de nuit, puis mollissant 5 à 6 en milieu d'après-midi. Fortes rafales.
+• VENT : Sud à Sud-Ouest 5 à 6 le soir, fraîchissant Sud 6 à 7 en début de nuit,  passagèrement 8 en fin de nuit, puis mollissant Sud à Sud-Ouest 5 à 6 en début d'après-midi. Fortes rafales.
 • MER : peu agitée à agitée, devenant agitée à forte en Manche et dans le détroit en fin de nuit.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce vendredi (moins de 1.8 mm).
-🌬️ Vent & Rafales : Vent sensible mais régulier (20 à 25 km/h, pointes à 45 km/h) ce vendredi.
+🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce vendredi (moins de 2.0 mm).
+🌬️ Vent & Rafales : Vent modéré à assez fort ce vendredi, pointes de 55 km/h possibles sous les averses.
 ⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
 🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce vendredi, rares grisailles matinales très vite dissipées.
+
+📣 ACCROCHE TENDANCE (forecastLancement) :
+PLUS HUMIDE ET PLUS FRAIS
+
+Après un dimanche surtout nuageux, les pluies et les averses gagnent du terrain. Les températures baissent progressivement jusqu’à mardi.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (dimanche 20 décembre au mardi 22 décembre)
@@ -331,6 +425,11 @@ Nouvelle perturbation Atlantique active prévue du nord de l'Irlande à l'ouest 
 🗺️ ZONE CARTE MÉTÉO-FRANCE : normandie (Cartes Matin & Après-midi)
 --------------------------------------------------------------------------------
 
+📣 ACCROCHE JOUR 1 (summaryLancement) :
+UN VENDREDI GRIS ET DOUX
+
+Les nuages et les passages pluvieux dominent aujourd’hui en Normandie, dans une atmosphère toujours douce pour la saison.
+
 ☀️ [1/6] RÉSUMÉ SYNOPTIQUE DU JOUR (todaySummary) :
 GRISAILLE ET DOUCEUR HUMIDE
 
@@ -341,6 +440,17 @@ Ce vendredi matin, le réveil se fait dans une ambiance grise et humide, caract�
 
 🌞 [3/6] COMMENTAIRE CARTE APRÈS-MIDI (summaryAfternoon) -> Carte J1 Après-midi :
 L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux denses accompagnés d'averses éparses. Le thermomètre affiche des maximales atteignant 12°C à Caen, 12°C à Lisieux, 10°C à Dieppe, 12°C à Cherbourg, 11°C à Evreux. Les zones littorales profitent d'une brise marine rafraîchissante qui modère les ardeurs du mercure. En soirée, l'atmosphère conserve une grande douceur idéale pour les sorties et activités de plein air.
+
+📣 ACCROCHE JOUR 2 (summaryLancement2) :
+ÉCLAIRCIES ET VENT DE SUD-OUEST
+
+Samedi, le soleil revient sur une partie de la Normandie, malgré des averses notamment vers Rouen et Dieppe. Le vent de sud-ouest sera parfois soutenu, surtout près des côtes.
+
+🌅 COMMENTAIRE CARTE MATIN J2 (summaryMorning2) -> Carte J2 Matin :
+Ce samedi matin (samedi 19 décembre), la journée débute sous un ciel généralement lumineux et peu nuageux. Les températures matinales sont douces et affichent 8°C à Alençon, 7°C à Rouen, 7°C à Evreux, 7°C à Lisieux, 6°C à Dieppe. Les vents matinaux restent faibles à modérés, assurant une excellente visibilité. La matinée s'annonce agréable et propice aux activités extérieures.
+
+🌞 COMMENTAIRE CARTE APRÈS-MIDI J2 (summaryAfternoon2) -> Carte J2 Après-midi :
+L'après-midi du samedi 19 décembre, le soleil s'impose malgré quelques passages nuageux inoffensifs. Les températures maximales évoluent vers 12°C à Alençon, 11°C à Lisieux, 11°C à Dieppe, 10°C à Cherbourg, 12°C à Rouen. L'ambiance reste estivale et lumineuse avec un vent faible à modéré.
 
 🏖️ [4/6] MÉTÉO DES PLAGES (beach) -> Littoral J1 :
 🏖️ MÉTÉO DES PLAGES – CÔTE D’ALBÂTRE & MANCHE (vendredi 18 décembre 2026)
@@ -354,35 +464,43 @@ L'après-midi, le temps est marqué par un ciel dominé par des passages nuageux
 🌊 Température de l’eau : 17°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "BAIE DE SOMME - LA HAGUE" MIDI (vendredi 18 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "BAIE DE SOMME - LA HAGUE" SOIR
 📍 Origine Météo-France. 
-Bulletin côtier pour la bande des 20 milles, de la baie de Somme au cap de la Hague, du jeudi 17 décembre 2026 à 12H30 légales.
+Bulletin côtier pour la bande des 20 milles, de la baie de Somme au cap de la Hague, du jeudi 17 décembre 2026 à 18H15 légales.
 
 ⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
 • Avis de grand frais à coup de vent.
-• VENT : Sud fraîchissant progressivement 7 par l'ouest, puis localement 8 vers La Hague en milieu de nuit. Fortes rafales.
+• En cours et valable jusqu'au vendredi 18 décembre à 12H00 UTC
+• VENT : Sud 7 sur nord-Cotentin, fraîchissant 7 sur toute la zone en seconde partie de nuit, localement 8 sur nord-Cotentin, puis mollissant progressivement par l'ouest le matin. Fortes rafales.
 
-🌐 Situation générale : Thalweg s'étendant de la Mer du Nord à la péninsule ibérique se décalant vers l'est.
-Nouvelle perturbation Atlantique active prévue du nord de l'Irlande à l'ouest du Portugal à la mi-journée, associée à une dépression 970 hPa entre Irlande et Islande, se décalant vers l'est et prévue sur l'entrée de Manche et le golfe de Gascogne la nuit prochaine, puis gagnant l'est de la Manche vendredi matin.
+🌐 Situation générale : Perturbation atlantique s'étendant du nord de l'Irlande à l'ouest du Portugal, se décalant vers l'est, prévue sur l'entrée de Manche et le golfe de Gascogne ce soir, puis s'évacuant sur le mer du Nord demain. 
+Profonde dépression atlantique "DIANE" prévue 961 hPa à l'ouest de l'Irlande demain soir. Thalweg associé abordant le golfe de Gascogne demain après-midi, et atteignant la Bretagne le soir.
 
 📅 Prévisions pour la journée du vendredi 18 décembre :
 🌬️ VENT : Sud 5 à 6, temporairement 7 le matin, mais localement Ouest à Sud-Ouest 4 à 5 sur nord-Cotentin, mollissant Sud-Ouest 4 à 5 partout à la mi-journée, parfois 6 à l'est de Fécamp, puis fraîchissant 5 à 6 en fin d'après-midi. Rafales.
 🌊 MER : peu agitée à agitée, localement forte au large de La Hague, mais belle à peu agitée en baie de Seine.
-🌊 HOULE :  Ouest 0.5 à 1 m, localement 1 à 2 m sur nord-Cotentin, mais non significative en baie de Seine.
+🌊 HOULE :  
+- en baie de Seine : non significative. 
+- ailleurs : Ouest 0.5 à 1 m, mais localement 1 à 2 m sur nord-Cotentin.
 ⛅ TEMPS : couvert et pluvieux le matin, quelques averses l'après-midi.
 👁️ VISIBILITE : moyenne à mauvaise sous précipitations.
 
 📉 Tendance pour la nuit du 18  au 19, et la journée du samedi 19 décembre :
-• VENT : fraîchissant Sud 6 à 7, passagèrement 7 à 8 en seconde partie de nuit. Fortes rafales.
+• VENT : Sud à Sud-Ouest 5 à 6 le soir, fraîchissant Sud 7 à 8 la nuit par l'ouest, puis mollissant Sud à Sud-Ouest 6 à 7 le matin. Fortes rafales.
 • MER : 
 - en baie de Seine :  peu agitée à agitée.
 - ailleurs : agitée, localement forte vers La Hague, devenant agitée à forte en seconde partie de nuit, localement très forte au large de La Hague en journée.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Passages pluvieux ou averses intermittentes ce vendredi notamment vers Rouen, Cherbourg, Evreux (cumuls de 3.8 mm).
+🌧️ Pluies & Humidité : Passages pluvieux ou averses intermittentes ce vendredi notamment vers Rouen, Caen, Le Havre (cumuls de 6.6 mm).
 🌬️ Vent & Rafales : Vent modéré à assez fort ce vendredi, pointes de 60 km/h possibles sous les averses.
 ⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
 🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce vendredi, rares grisailles matinales très vite dissipées.
+
+📣 ACCROCHE TENDANCE (forecastLancement) :
+UN TEMPS HUMIDE ET PLUS FRAIS
+
+De dimanche à mardi, pluies et averses restent présentes sur la région. Les températures baissent progressivement, sous un vent de sud-ouest toujours sensible.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
 📉 Tendance – 3 jours suivants (dimanche 20 décembre au mardi 22 décembre)
