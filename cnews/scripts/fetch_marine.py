@@ -9,7 +9,8 @@ import urllib.parse
 import re
 import xml.etree.ElementTree as ET
 import json
-import datetime
+
+_CACHED_MF_TOKEN = None
 
 # ponytail: simple dictionary mapping radio/client names to Météo-France coastal marine domains
 MARINE_DOMAINS = {
@@ -20,16 +21,38 @@ MARINE_DOMAINS = {
     "MONA": "BMSCOTE-01-01",
     "HDF": "BMSCOTE-01-01",
     # Baie de Somme à La Hague (Dieppe, Fécamp, Le Havre, Deauville, Cherbourg)
+    "BMSCOTE-01-02": "BMSCOTE-01-02",
     "NORMANDIE": "BMSCOTE-01-02",
+    # La Hague à Penmarc'h (Bretagne)
+    "BMSCOTE-01-03": "BMSCOTE-01-03",
+    "BRETAGNE": "BMSCOTE-01-03",
     # Penmarc'h à Aiguillon (Vendée, Loire-Atlantique)
+    "BMSCOTE-01-04": "BMSCOTE-01-04",
+    "PAYS DE LA LOIRE": "BMSCOTE-01-04",
     "PDL": "BMSCOTE-01-04",
     # Aiguillon à Frontière espagnole (La Rochelle, Royan, Charente-Maritime, Gironde)
+    "BMSCOTE-01-05": "BMSCOTE-01-05",
     "ROCHELLE": "BMSCOTE-01-05",
     "NAQ": "BMSCOTE-01-05",
+    # Frontière espagnole à Port-Camargue (Occitanie)
+    "BMSCOTE-02-01": "BMSCOTE-02-01",
+    "OCCITANIE": "BMSCOTE-02-01",
+    # Port-Camargue à Menton (PACA)
+    "BMSCOTE-02-02": "BMSCOTE-02-02",
+    "BMSCOTE-02-03": "BMSCOTE-02-03",
+    "PACA": "BMSCOTE-02-02",
+    "PROVENCE": "BMSCOTE-02-02",
+    "AZUR": "BMSCOTE-02-03",
+    # Corse
+    "BMSCOTE-02-04": "BMSCOTE-02-04",
+    "CORSE": "BMSCOTE-02-04",
 }
 
-def get_mf_token():
+def get_mf_token(force_refresh=False):
     """Récupère le jeton anonyme de session Météo-France via le cookie mfsession (rot13)."""
+    global _CACHED_MF_TOKEN
+    if _CACHED_MF_TOKEN and not force_refresh:
+        return _CACHED_MF_TOKEN
     try:
         req = urllib.request.Request('https://meteofrance.com', headers={'User-Agent': 'Mozilla/5.0'})
         with urllib.request.urlopen(req, timeout=10) as resp:
@@ -37,10 +60,11 @@ def get_mf_token():
                 m = re.search(r'mfsession=([^;]+)', c)
                 if m:
                     s = urllib.parse.unquote(m.group(1))
-                    return s.translate(str.maketrans(
+                    _CACHED_MF_TOKEN = s.translate(str.maketrans(
                         'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz',
                         'NOPQRSTUVWXYZABCDEFGHIJKLMnopqrstuvwxyzabcdefghijklm'
                     ))
+                    return _CACHED_MF_TOKEN
     except Exception as e:
         print(f"[fetch_marine] Erreur token Météo-France: {e}")
     return None
@@ -105,13 +129,16 @@ def fetch_marine_data(domain_id="BMSCOTE-01-01", day_offset=1):
     return bmr_data, bms_items
 
 def get_marine_text_for_client(client_name="RADIO 6", day_offset=1, date_str=""):
-    """Génère le texte complet de la météo marine pour un client radio donné."""
-    # Détection du domaine marin
-    domain_id = "BMSCOTE-01-01"
+    """Génère le texte complet de la météo marine pour un client radio côtier uniquement."""
+    # Détection stricte du domaine marin (None pour clients nationaux ou intérieurs)
+    domain_id = None
+    c_upper = (client_name or "").upper()
     for k, v in MARINE_DOMAINS.items():
-        if k in client_name.upper():
+        if k in c_upper:
             domain_id = v
             break
+    if not domain_id:
+        return None
             
     bmr_data, bms_items = fetch_marine_data(domain_id, day_offset)
     if not bmr_data:
@@ -127,14 +154,15 @@ def get_marine_text_for_client(client_name="RADIO 6", day_offset=1, date_str="")
         lines.append(f"📍 {bmr_data.get('chapeau', '')}\n")
 
     # BMS éventuel
-    if bms_items:
-        # Nettoyage et synthèse de l'avis de sécurité
-        avis = [it for it in bms_items if "Avis" in it or "VENT :" in it or "Reprise" in it or "En cours" in it]
-        if avis:
-            lines.append("⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :")
-            for a in avis[:4]:
-                lines.append(f"• {a}")
-            lines.append("")
+    avis = [
+        it for it in (bms_items or [])
+        if any(tok in it for tok in ("Avis", "VENT :", "Reprise", "En cours", "Valable"))
+    ]
+    if avis:
+        lines.append("⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :")
+        for a in avis[:4]:
+            lines.append(f"• {a}")
+        lines.append("")
     elif bmr_data.get('bms_ref'):
         lines.append(f"⚠️ AVIS DE SÉCURITÉ : {bmr_data.get('bms_ref')}\n")
 
@@ -148,8 +176,14 @@ def get_marine_text_for_client(client_name="RADIO 6", day_offset=1, date_str="")
         obs_text = bmr_data['obs']['observation'].replace('\n', ' • ')
         lines.append(f"⚓ Dernières observations : {obs_text}\n")
 
-    # Prévision pour le jour cible
-    ech_key = f"j{day_offset}" if f"j{day_offset}" in bmr_data else "j1"
+    # Prévision pour le jour cible (selon les clés XML disponibles : j0/n0/j1/j2)
+    if day_offset == 0:
+        ech_candidates = ["j0", "n0", "j1"]
+    elif day_offset == 1:
+        ech_candidates = ["j1", "j0", "j2"]
+    else:
+        ech_candidates = [f"j{day_offset}", "j2", "j1"]
+    ech_key = next((k for k in ech_candidates if k in bmr_data), "j1")
     fc = bmr_data.get(ech_key, {})
     if fc:
         titre_fc = fc.get('titre', f'Prévisions J+{day_offset}')
@@ -166,8 +200,8 @@ def get_marine_text_for_client(client_name="RADIO 6", day_offset=1, date_str="")
             lines.append(f"👁️ {fc['visibilite']}")
 
     # Tendance ultérieure
-    tendance_key = "j2" if day_offset <= 1 else "j3"
-    if tendance_key in bmr_data:
+    tendance_key = "j1" if (day_offset == 0 and "j1" in bmr_data and ech_key != "j1") else ("j2" if "j2" in bmr_data and ech_key != "j2" else None)
+    if tendance_key:
         tend = bmr_data[tendance_key]
         lines.append(f"\n📉 {tend.get('titre', 'Tendance ultérieure')} :")
         if tend.get('vent'):

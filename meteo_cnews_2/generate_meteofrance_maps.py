@@ -1,4 +1,5 @@
 import os
+import sys
 import re
 import json
 import urllib.request
@@ -18,15 +19,26 @@ try:
 except ImportError:
     from backports.zoneinfo import ZoneInfo  # Python 3.8 fallback
 
-PARIS_TZ = ZoneInfo("Europe/Paris")
+try:
+    PARIS_TZ = ZoneInfo("Europe/Paris")
+    UTC_TZ = ZoneInfo("UTC")
+except Exception:
+    PARIS_TZ = None
+    UTC_TZ = None
+
+def paris_now():
+    """Return current wall-clock time in Europe/Paris (naive datetime for internal comparisons)."""
+    if PARIS_TZ:
+        return datetime.now(PARIS_TZ).replace(tzinfo=None)
+    return datetime.now()
 
 def utc_to_paris_local(iso_str):
     """Convert an ISO datetime string (UTC, no 'Z' suffix) to Europe/Paris local time ISO string."""
     if not iso_str:
         return iso_str
     try:
-        dt_utc = datetime.fromisoformat(iso_str).replace(tzinfo=ZoneInfo("UTC"))
-        dt_local = dt_utc.astimezone(PARIS_TZ)
+        dt_utc = datetime.fromisoformat(iso_str).replace(tzinfo=UTC_TZ) if UTC_TZ else datetime.fromisoformat(iso_str)
+        dt_local = dt_utc.astimezone(PARIS_TZ) if PARIS_TZ else dt_utc
         return dt_local.strftime("%Y-%m-%dT%H:%M:%S")
     except Exception:
         return iso_str
@@ -36,9 +48,14 @@ CHROME_PATH = os.environ.get("CHROME_PATH") or (
     "/usr/bin/google-chrome" if os.name != 'nt' else r"C:\Program Files\Google\Chrome\Application\chrome.exe"
 )
 PROJECT_DIR = os.path.abspath(os.path.dirname(__file__))
-DEST_DIR = r"C:\Users\grego\Desktop\cartes_alertes"
-if not os.path.exists(DEST_DIR):
-    DEST_DIR = os.path.abspath(os.path.join(PROJECT_DIR, "..", "cartes_alertes"))
+REPO_CARTES_DIR = os.path.abspath(os.path.join(PROJECT_DIR, "..", "cartes_alertes"))
+DESKTOP_CARTES_DIR = os.path.join(os.path.expanduser("~"), "Desktop", "cartes_alertes")
+if os.path.exists(REPO_CARTES_DIR):
+    DEST_DIR = REPO_CARTES_DIR
+elif os.path.exists(DESKTOP_CARTES_DIR):
+    DEST_DIR = DESKTOP_CARTES_DIR
+else:
+    DEST_DIR = REPO_CARTES_DIR
 
 # Fallback master cities list for france_pictos (in case of index.html parsing issue)
 FALLBACK_CITIES = [
@@ -120,14 +137,14 @@ def get_zone_cities(zone_key):
             
         cities_str = content[cities_start + len("cities: [") : pos - 1]
         
-        # Regex to parse objects like { name: "...", lat: ..., lon: ... }
-        pattern = r'\{\s*name:\s*["\']([^"\']+)["\']\s*,\s*lat:\s*([0-9.-]+)\s*,\s*lon:\s*([0-9.-]+)'
+        # Regex to parse objects like { name: "...", lat: ..., lon: ... } (supports apostrophes in double-quoted names)
+        pattern = r'\{\s*name:\s*(?:"([^"]+)"|\'([^\']+)\')\s*,\s*lat:\s*([0-9.-]+)\s*,\s*lon:\s*([0-9.-]+)'
         matches = re.findall(pattern, cities_str)
         
         cities = []
-        for name, lat, lon in matches:
+        for dq_name, sq_name, lat, lon in matches:
             cities.append({
-                "name": name,
+                "name": dq_name or sq_name,
                 "lat": float(lat),
                 "lon": float(lon)
             })
@@ -247,7 +264,7 @@ def fetch_openmeteo_gusts(lat, lon, start_tomorrow=False):
     Falls back to None on any error so the caller can keep the MF value.
     """
     import time
-    now = datetime.now()
+    now = paris_now()
     start_dt = datetime(now.year, now.month, now.day) + timedelta(days=(1 if start_tomorrow else 0))
     end_dt = start_dt + timedelta(hours=191)
     start_str = start_dt.strftime("%Y-%m-%d")
@@ -283,7 +300,7 @@ def fetch_all_openmeteo_gusts(cities_list, start_tomorrow=False):
     import urllib.request
     from datetime import datetime, timedelta
     
-    now = datetime.now()
+    now = paris_now()
     start_dt = datetime(now.year, now.month, now.day) + timedelta(days=(1 if start_tomorrow else 0))
     end_dt = start_dt + timedelta(hours=191)
     start_str = start_dt.strftime("%Y-%m-%d")
@@ -336,7 +353,7 @@ def build_openmeteo_mock(mf_data, start_tomorrow=False, om_gusts=None):
     forecasts = prop.get('forecast', [])
     daily_forecasts = prop.get('daily_forecast', [])
     
-    now = datetime.now()
+    now = paris_now()
     start_of_today = datetime(now.year, now.month, now.day, 0, 0, 0)
     if start_tomorrow:
         start_of_today += timedelta(days=1)
@@ -357,10 +374,13 @@ def build_openmeteo_mock(mf_data, start_tomorrow=False, om_gusts=None):
         match_item = None
         min_diff = timedelta(hours=2)
         for item in forecasts:
-            item_time_str = item['time'].replace('Z', '')
+            raw_time = item['time']
+            is_utc = raw_time.endswith('Z')
+            item_time_str = raw_time.replace('Z', '').split('.')[0]
             try:
-                item_time_str = item_time_str.split('.')[0]
                 item_dt = datetime.fromisoformat(item_time_str)
+                if is_utc and UTC_TZ and PARIS_TZ:
+                    item_dt = item_dt.replace(tzinfo=UTC_TZ).astimezone(PARIS_TZ).replace(tzinfo=None)
                 diff = abs(target_dt - item_dt)
                 if diff < min_diff:
                     min_diff = diff
@@ -377,13 +397,13 @@ def build_openmeteo_mock(mf_data, start_tomorrow=False, om_gusts=None):
             hourly_precip.append(match_item.get('rain_1h', 0) or 0)
             hourly_clouds.append(match_item.get('total_cloud_cover', 0) or 0)
         else:
-            day_idx = h // 24
             hour_of_day = h % 24
-            
-            lookup_idx = day_idx + (1 if start_tomorrow else 0)
+            target_date_str = target_dt.strftime("%Y-%m-%d")
             daily_item = None
-            if lookup_idx < len(daily_forecasts):
-                daily_item = daily_forecasts[lookup_idx]
+            for d_item in daily_forecasts:
+                if d_item.get('time', '').split('T')[0] == target_date_str:
+                    daily_item = d_item
+                    break
                 
             t_min = daily_item.get('T_min', 12) if daily_item else 12
             t_max = daily_item.get('T_max', 22) if daily_item else 22
@@ -538,9 +558,10 @@ def main():
     parser.add_argument("--days", type=int, default=None, help="Nombre de jours à générer (ex: 3 pour J+2, 8 pour J+7)")
     parser.add_argument("--orientation", type=str, default="landscape", choices=["landscape", "portrait", "square"], help="Orientation de capture de la carte (landscape, portrait ou square)")
     
-    now = datetime.now()
+    now = paris_now()
     default_start_tomorrow = True
     parser.add_argument("--start-tomorrow", action="store_true", default=default_start_tomorrow, help="Commencer les prévisions à partir de demain au lieu d'aujourd'hui")
+    parser.add_argument("--today", dest="start_tomorrow", action="store_false", help="Commencer les prévisions à partir d'aujourd'hui (J0)")
     parser.add_argument("--temp-highlight", action="store_true", help="Mise en avant min/max des températures (bleu min, rouge max, noir pour le reste)")
     parser.add_argument("--patrick", action="store_true", help="Générer les cartes spécifiques pour le Bulletin Patrick")
     args = parser.parse_args()
@@ -585,7 +606,7 @@ def main():
     token = get_session_token()
     if not token:
         print("Aborting: Could not fetch active Météo-France session token.")
-        return
+        sys.exit(1)
 
     # Ephemeris city: national = Paris, regional = chef-lieu of the region
     ZONE_EPHEMERIS_CITY = {
@@ -593,7 +614,9 @@ def main():
         "hdf":           {"name": "Lille",       "lat": 50.6292, "lon":  3.0573},
         "normandie":     {"name": "Rouen",       "lat": 49.4432, "lon":  1.0993},
         "idf":           {"name": "Paris",       "lat": 48.8566, "lon":  2.3522},
+        "ile-de-france": {"name": "Paris",       "lat": 48.8566, "lon":  2.3522},
         "grandest":      {"name": "Strasbourg",  "lat": 48.5734, "lon":  7.7521},
+        "grand-est":     {"name": "Strasbourg",  "lat": 48.5734, "lon":  7.7521},
         "ara":           {"name": "Lyon",        "lat": 45.7640, "lon":  4.8357},
         "naq":           {"name": "Bordeaux",    "lat": 44.8378, "lon": -0.5792},
         "occitanie":     {"name": "Toulouse",    "lat": 43.6047, "lon":  1.4442},
@@ -646,13 +669,13 @@ def main():
         eph_mock = build_openmeteo_mock(eph_mf, start_tomorrow=start_tomorrow, om_gusts=eph_gusts) if eph_mf else None
         if eph_mock:
             eph_mock['ephemeris_city'] = eph_city['name']
-            weather_data_list.insert(0, eph_mock)
+            # Append at end so indices 0..len(cities_list)-1 stay strictly aligned with cities_list
+            weather_data_list.append(eph_mock)
     else:
-        # City already in list — move it to position 0 and tag it
-        for idx, w in enumerate(weather_data_list):
+        # City already in list — tag it in-place without reordering weather_data_list
+        for w in weather_data_list:
             if w and abs(w.get('latitude', 0) - eph_city['lat']) < 0.05 and abs(w.get('longitude', 0) - eph_city['lon']) < 0.05:
                 w['ephemeris_city'] = eph_city['name']
-                weather_data_list.insert(0, weather_data_list.pop(idx))
                 break
 
     # Write to local file for index.html to read

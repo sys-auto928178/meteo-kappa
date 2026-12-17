@@ -6190,7 +6190,7 @@
                 document.getElementById('auto-title-container').style.display = 'none';
                 
                 if (globalWeatherData && globalWeatherData.length > 0) {
-                    const mainLoc = globalWeatherData[0];
+                    const mainLoc = globalWeatherData.find(w => w && w.ephemeris_city) || globalWeatherData[0];
                     let dateObj = new Date();
                     if (mainLoc.hourly && mainLoc.hourly.time && mainLoc.hourly.time[0]) {
                         const baseTimeStr = mainLoc.hourly.time[0].split('T')[0];

@@ -16,6 +16,13 @@ on:
 permissions:
   contents: write
 
+env:
+  TZ: Europe/Paris
+
+concurrency:
+  group: meteo-kappa-pipeline
+  cancel-in-progress: false
+
 jobs:
   run-envoi-kappa:
     runs-on: ubuntu-latest
@@ -36,16 +43,21 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Lancer la compression ZIP et l'envoi de l'e-mail Kappa
+      - name: Lancer la compression ZIP, le push Git et l'envoi de l'e-mail Kappa
         env:
           PYTHONUNBUFFERED: "1"
           GMAIL_EMAIL: "langlet.gregory@gmail.com"
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          EVENT_NAME: ${{ github.event_name }}
+          INPUT_TEST_MODE: ${{ inputs.test_mode }}
         run: |
           # Lire le mode de déclenchement propagé par l'étape 1
           TRIGGERED_BY="gregory"
           if [ -f cnews/triggered_by.txt ]; then
             TRIGGERED_BY=$(cat cnews/triggered_by.txt | tr -d '\r\n[:space:]')
+          fi
+          if [ "$EVENT_NAME" = "workflow_dispatch" ] && [ "$INPUT_TEST_MODE" = "true" ]; then
+            TRIGGERED_BY="gregory"
           fi
           echo "Triggered by détecté : $TRIGGERED_BY"
 
@@ -59,16 +71,19 @@ jobs:
             export RECIPIENT_EMAILS="gregory.langlet@sfr.fr, langlet.gregory@gmail.com"
             echo "Envoi restreint à Grégory uniquement (mode test)."
           fi
-          
-          python cnews/scripts/send_kappa_email.py --skip-generation
 
-      - name: Commiter et pousser l'archive ZIP (pour le lien de téléchargement)
-        run: |
+          # 1. Créer le ZIP et supprimer les anciens avant de pousser sur main
+          python cnews/scripts/send_kappa_email.py --skip-generation --zip-only
+
+          # 2. Commiter et pousser le ZIP (y compris suppressions des anciens ZIP) AVANT l'envoi du lien
           git config --global user.name "Gregory LANGLET"
           git config --global user.email "langlet.gregory@gmail.com"
-          git add cnews/AUTOMATISATION_*.zip
+          git add -A cnews/AUTOMATISATION_*.zip
           git commit -m "Mise à jour automatique du ZIP Kappa [GHA]" || echo "Aucune modification à commiter"
           git checkout -- .
           git clean -fd
           git pull --rebase origin main
           git push origin main
+
+          # 3. Envoyer l'e-mail uniquement une fois le ZIP disponible sur GitHub
+          python cnews/scripts/send_kappa_email.py --skip-generation --send-only

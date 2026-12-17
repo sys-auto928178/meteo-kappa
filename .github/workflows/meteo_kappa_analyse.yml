@@ -16,6 +16,13 @@ on:
 permissions:
   contents: write
 
+env:
+  TZ: Europe/Paris
+
+concurrency:
+  group: meteo-kappa-pipeline
+  cancel-in-progress: false
+
 jobs:
   run-analyse-gpt-luna:
     runs-on: ubuntu-latest
@@ -36,10 +43,12 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Lancer l'analyse des cartes par DeepSeek V4 Flash 0731 (Vision)
+      - name: Lancer l'analyse des cartes par Vision + Terra (OpenRouter)
         env:
           PYTHONUNBUFFERED: "1"
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_VISION_MODEL: "google/gemini-3.8-flash"
+          OPENROUTER_MODEL: "openai/gpt-6.1-terra"
         run: |
           python cnews/scripts/export_all_bulletins.py --day-offset 1
 

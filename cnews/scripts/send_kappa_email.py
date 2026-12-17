@@ -8,6 +8,14 @@ import datetime
 from email.utils import formatdate
 import unicodedata
 
+def paris_today():
+    try:
+        from zoneinfo import ZoneInfo
+        return datetime.datetime.now(ZoneInfo("Europe/Paris")).date()
+    except Exception:
+        return datetime.date.today()
+
+
 def get_french_date_string(date_obj):
     months = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
     weekdays = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
@@ -73,6 +81,8 @@ def main():
     parser = argparse.ArgumentParser(description="Send Kappa weather email")
     parser.add_argument("--skip-generation", action="store_true", help="Skip map generation and AI call, send email directly using existing files")
     parser.add_argument("--day-offset", type=int, default=1, help="Day offset (default 1 for tomorrow)")
+    parser.add_argument("--zip-only", action="store_true", help="Only build the weekday ZIP archive")
+    parser.add_argument("--send-only", action="store_true", help="Only send the email (assumes ZIP was already created/pushed)")
     args = parser.parse_args()
 
     scripts_dir = os.path.dirname(os.path.abspath(__file__))
@@ -81,9 +91,9 @@ def main():
     
     day_offset = args.day_offset
     
-    if not args.skip_generation:
+    if not args.skip_generation and not args.send_only:
         print("=== ÉTAPE 1 : Génération des cartes et des bulletins Kappa ===")
-        cmd = ["python", export_script, "--day-offset", str(day_offset), "--generate-maps"]
+        cmd = [sys.executable, export_script, "--day-offset", str(day_offset), "--generate-maps"]
         print(f"Exécution : {' '.join(cmd)}")
         
         try:
@@ -94,8 +104,8 @@ def main():
     else:
         print("=== ÉTAPE 1 (Sautée) : Utilisation des bulletins existants ===")
         
-    print("\n=== ÉTAPE 2 : Lecture du rapport textuel ===")
-    suffix = "demain" if day_offset == 1 else "aujourdhui"
+    print("\n=== ÉTAPE 2 : Vérification du rapport textuel ===")
+    suffix = "aujourdhui" if day_offset == 0 else ("demain" if day_offset == 1 else f"j{day_offset}")
     report_filename = f"BULLETINS_AUTOMATIQUES_{suffix.upper()}.txt"
     report_path = os.path.join(project_root, report_filename)
     
@@ -103,19 +113,19 @@ def main():
         print(f"Erreur : Le fichier de rapport {report_path} n'a pas été trouvé.")
         sys.exit(1)
         
-    with open(report_path, "r", encoding="utf-8") as f:
-        report_text = f.read()
-        
     print("\n=== ÉTAPE 2.5 : Compression ZIP de AUTOMATISATION.json ===")
     json_path = os.path.join(project_root, "AUTOMATISATION.json")
     
     FRENCH_WEEKDAYS = ["LUNDI", "MARDI", "MERCREDI", "JEUDI", "VENDREDI", "SAMEDI", "DIMANCHE"]
-    tomorrow = datetime.date.today() + datetime.timedelta(days=day_offset)
-    day_name = FRENCH_WEEKDAYS[tomorrow.weekday()]
+    target_date = paris_today() + datetime.timedelta(days=day_offset)
+    day_name = FRENCH_WEEKDAYS[target_date.weekday()]
     zip_name = f"AUTOMATISATION_{day_name}.zip"
     zip_path = os.path.join(project_root, zip_name)
     
-    if os.path.exists(json_path):
+    if not args.send_only:
+        if not os.path.exists(json_path):
+            print(f"Erreur : {json_path} introuvable. Impossible de créer le ZIP.")
+            sys.exit(1)
         import zipfile
         print(f"Compression de {json_path} vers {zip_path}...")
         try:
@@ -133,17 +143,21 @@ def main():
             print(f"Fichier ZIP créé avec succès : {zip_name}")
         except Exception as e:
             print(f"Erreur lors de la compression ZIP : {e}")
-    else:
-        print(f"Erreur : {json_path} introuvable. Impossible de créer le ZIP.")
+            sys.exit(1)
+
+    if args.zip_only:
+        print("=== Mode --zip-only : arrêt avant l'envoi SMTP ===")
+        return
 
     # Génération du lien de téléchargement
-    download_url = f"https://github.com/gregorylanglet59264-byte/meteo-kappa/raw/main/cnews/{zip_name}"
+    download_url = f"https://github.com/sys-auto928178/meteo-kappa/raw/main/cnews/{zip_name}"
+    day_label = "aujourd'hui" if day_offset == 0 else "demain"
     
     # Corps HTML de l'e-mail avec style épuré et bouton/lien masqué
     email_body = (
         f"<html><body style='font-family: \"Segoe UI\", Tahoma, Geneva, Verdana, sans-serif; font-size: 15px; color: #333; line-height: 1.6;'>"
         f"Bonjour,<br><br>"
-        f"Le bulletin météo automatique pour demain (<strong>{get_french_date_string(tomorrow)}</strong>) a été généré avec succès.<br><br>"
+        f"Le bulletin météo automatique pour {day_label} (<strong>{get_french_date_string(target_date)}</strong>) a été généré avec succès.<br><br>"
         f"👉 <a href='{download_url}' style='color: #1a73e8; font-weight: bold; text-decoration: underline;'>Cliquer sur le lien pour télécharger vos fichiers</a><br><br>"
         f"Cordialement,<br>"
         f"L'automatisation Météo Kappa"
@@ -151,10 +165,12 @@ def main():
     )
         
     print("\n=== ÉTAPE 3 : Envoi de l'e-mail ===")
-    subject = f"Notes du {get_french_date_string(tomorrow)}"
+    subject = f"Notes du {get_french_date_string(target_date)}"
     
-    recipients = os.environ.get("RECIPIENT_EMAILS", "gregory.langlet@sfr.fr, langlet.gregory@gmail.com, patrick.marliere@wanadoo.fr")
-    send_email(email_body, subject, recipients)
+    recipients = os.environ.get("RECIPIENT_EMAILS", "gregory.langlet@sfr.fr, langlet.gregory@gmail.com")
+    if not send_email(email_body, subject, recipients):
+        print("[SMTP] ERREUR CRITIQUE : L'envoi du mail Kappa a échoué.")
+        sys.exit(1)
 
 if __name__ == "__main__":
     main()

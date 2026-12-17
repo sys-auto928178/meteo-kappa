@@ -34,9 +34,8 @@ def run_map_generator(region, day_offset):
         return False
         
     print(f"Launching map generator for zone '{zone}' ({days} days)...")
-    cmd = ["python", script_path, "--zone", zone, "--days", str(days), "--orientation", "landscape"]
-    if day_offset >= 1:
-        cmd.append("--start-tomorrow")
+    cmd = [sys.executable, script_path, "--zone", zone, "--days", str(days), "--orientation", "landscape"]
+    cmd.append("--start-tomorrow" if day_offset >= 1 else "--today")
         
     try:
         subprocess.run(cmd, check=True)
@@ -60,7 +59,7 @@ def get_french_date_string(date_obj, include_year=True):
     else:
         return f"{weekday} {day} {month}"
 
-def update_form_dates_locally(form, day_offset):
+def paris_today():
     try:
         from zoneinfo import ZoneInfo
     except ImportError:
@@ -70,10 +69,15 @@ def update_form_dates_locally(form, day_offset):
             ZoneInfo = None
 
     if ZoneInfo:
-        PARIS_TZ = ZoneInfo("Europe/Paris")
-        today = datetime.datetime.now(PARIS_TZ).date()
-    else:
-        today = datetime.date.today()
+        try:
+            return datetime.datetime.now(ZoneInfo("Europe/Paris")).date()
+        except Exception:
+            pass
+    return datetime.date.today()
+
+
+def update_form_dates_locally(form, day_offset):
+    today = paris_today()
 
     date_j1 = today + datetime.timedelta(days=day_offset)
     date_j2 = today + datetime.timedelta(days=day_offset + 1)
@@ -91,22 +95,10 @@ def update_form_dates_locally(form, day_offset):
     form.setdefault("summaryLancement2", f"Pour votre journée de ce {wd2}, voici ce que réservent les prévisions :")
     form.setdefault("forecastLancement", "Voyons maintenant ce qui nous attend pour la suite de la semaine :")
 
-def save_vision_forecast_report(clients, output_filename, day_offset):
+def save_vision_forecast_report(clients, output_filename, day_offset, region_mapping=None):
     """Sauvegarde dans un fichier texte structuré l'intégralité des prévisions et commentaires visuels par carte pour chaque client."""
     report_lines = []
-    try:
-        from zoneinfo import ZoneInfo
-    except ImportError:
-        try:
-            from backports.zoneinfo import ZoneInfo
-        except ImportError:
-            ZoneInfo = None
-
-    if ZoneInfo:
-        PARIS_TZ = ZoneInfo("Europe/Paris")
-        today = datetime.datetime.now(PARIS_TZ).date()
-    else:
-        today = datetime.date.today()
+    today = paris_today()
 
     d1 = today + datetime.timedelta(days=day_offset)
     date_str = get_french_date_string(d1, include_year=True)
@@ -118,7 +110,7 @@ def save_vision_forecast_report(clients, output_filename, day_offset):
     for c in clients:
         name = c.get("name", "Client inconnu")
         form = c.get("form", {})
-        region = c.get("region", "")
+        region = (region_mapping.get(name) if region_mapping else None) or c.get("region") or ""
         zone_carte = region if region else "france_pictos (National)"
         
         report_lines.append("--------------------------------------------------------------------------------")
@@ -126,6 +118,10 @@ def save_vision_forecast_report(clients, output_filename, day_offset):
         report_lines.append(f"🗺️ ZONE CARTE MÉTÉO-FRANCE : {zone_carte} (Cartes Matin & Après-midi)")
         report_lines.append("--------------------------------------------------------------------------------\n")
         
+        if form.get("summaryLancement"):
+            report_lines.append("📣 ACCROCHE JOUR 1 (summaryLancement) :")
+            report_lines.append(form.get("summaryLancement", "").strip() + "\n")
+
         report_lines.append("☀️ [1/6] RÉSUMÉ SYNOPTIQUE DU JOUR (todaySummary) :")
         report_lines.append(form.get("todaySummary", "(Non renseigné)").strip() + "\n")
         
@@ -134,6 +130,18 @@ def save_vision_forecast_report(clients, output_filename, day_offset):
         
         report_lines.append(f"🌞 [3/6] COMMENTAIRE CARTE APRÈS-MIDI (summaryAfternoon) -> Carte J{day_offset} Après-midi :")
         report_lines.append(form.get("summaryAfternoon", "(Non renseigné)").strip() + "\n")
+
+        if form.get("summaryLancement2"):
+            report_lines.append("📣 ACCROCHE JOUR 2 (summaryLancement2) :")
+            report_lines.append(form.get("summaryLancement2", "").strip() + "\n")
+
+        if form.get("summaryMorning2"):
+            report_lines.append(f"🌅 COMMENTAIRE CARTE MATIN J2 (summaryMorning2) -> Carte J{day_offset+1} Matin :")
+            report_lines.append(form.get("summaryMorning2", "").strip() + "\n")
+
+        if form.get("summaryAfternoon2"):
+            report_lines.append(f"🌞 COMMENTAIRE CARTE APRÈS-MIDI J2 (summaryAfternoon2) -> Carte J{day_offset+1} Après-midi :")
+            report_lines.append(form.get("summaryAfternoon2", "").strip() + "\n")
         
         if form.get("beach"):
             report_lines.append(f"🏖️ [4/6] MÉTÉO DES PLAGES (beach) -> Littoral J{day_offset} :")
@@ -151,6 +159,10 @@ def save_vision_forecast_report(clients, output_filename, day_offset):
             if has_mountain:
                 report_lines.append(form.get("mountain", "").strip())
             report_lines.append("")
+
+        if form.get("forecastLancement"):
+            report_lines.append("📣 ACCROCHE TENDANCE (forecastLancement) :")
+            report_lines.append(form.get("forecastLancement", "").strip() + "\n")
             
         report_lines.append("📉 TENDANCE PROCHAINS JOURS (forecastRaw) :\n" + form.get("forecastRaw", "(Non renseigné)").strip() + "\n\n")
         
@@ -161,13 +173,15 @@ def save_vision_forecast_report(clients, output_filename, day_offset):
         f.write(report_content)
     print(f"\n📋 Rapport texte complet des prévisions par carte sauvegardé sous : {report_path}")
     
-    desktop_path = os.path.expanduser(r"~\Desktop\RAPPORT_PREVISIONS_VISIO_DERNIER_RUN.txt")
-    try:
-        with open(desktop_path, "w", encoding="utf-8") as f:
-            f.write(report_content)
-        print(f"📋 Copie du rapport sur le Bureau : {desktop_path}")
-    except Exception as e:
-        print(f"Warning: Could not write report copy to desktop: {e}")
+    desktop_dir = os.path.join(os.path.expanduser("~"), "Desktop")
+    if os.name == "nt" and os.path.isdir(desktop_dir):
+        desktop_path = os.path.join(desktop_dir, "RAPPORT_PREVISIONS_VISIO_DERNIER_RUN.txt")
+        try:
+            with open(desktop_path, "w", encoding="utf-8") as f:
+                f.write(report_content)
+            print(f"📋 Copie du rapport sur le Bureau : {desktop_path}")
+        except Exception as e:
+            print(f"Warning: Could not write report copy to desktop: {e}")
 
 
 def main():
@@ -209,13 +223,13 @@ def main():
     
     maps_dir = os.path.abspath(os.path.join(project_root, "..", "cartes_alertes"))
     if not os.path.exists(maps_dir):
-        maps_dir = r"C:\Users\grego\Desktop\cartes_alertes"
+        maps_dir = os.path.join(os.path.expanduser("~"), "Desktop", "cartes_alertes")
         
     offset1 = args.day_offset
     offset2 = args.day_offset + 1
     
     # 2. Load the original JSON and update ALL maps for ALL clients
-    temp_json_path = "AUTOMATISATION_TEMP_EXPORT.json"
+    temp_json_path = os.path.join(project_root, "AUTOMATISATION_TEMP_EXPORT.json")
     try:
         with open(args.file, "r", encoding="utf-8") as f:
             data = json.load(f)
@@ -231,15 +245,26 @@ def main():
                 active_zones.add(reg)
             print(f"\n⚡ [Mode Turbo] Génération ciblée pour {len(active_zones)} zones actives uniquement : {sorted(list(active_zones))}")
             for reg in sorted(active_zones):
-                run_map_generator(reg, args.day_offset)
+                if not run_map_generator(reg, args.day_offset):
+                    print(f"❌ CRITICAL: Map generation failed for zone '{reg or 'france_pictos'}'.")
+                    sys.exit(1)
         
-        # Import AI helper
+        # Import AI helper & fetch shared vigilance once before client loop
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         try:
             from ai_helper import generate_bulletin_texts
         except ImportError:
             print("Warning: Could not import ai_helper. Skipping AI texts.")
-            generate_bulletin_texts = lambda *args: None
+            generate_bulletin_texts = lambda *args, **kwargs: None
+
+        vig_summary = None
+        try:
+            from fetch_vigilance import get_vigilance_summary
+            vig_summary = get_vigilance_summary(min(args.day_offset, 1))
+        except Exception as e:
+            print(f"Warning: Could not fetch vigilance: {e}")
+
+        cache_bust = int(time.time())
 
         for c in clients:
             name = c.get("name")
@@ -262,48 +287,45 @@ def main():
             # Update form dates locally to avoid inconsistencies
             update_form_dates_locally(form, args.day_offset)
             
-            # Inject live vigilance data from Météo-France (compétence vigilance)
-            try:
-                from fetch_vigilance import get_vigilance_summary
-                vi_index = min(args.day_offset, 1)
-                v = get_vigilance_summary(vi_index)
-                if v["formatted"]:
-                    form["alert"] = v["formatted"]
-                    form["alertSource"] = "Météo-France — vigilance.meteofrance.fr"
-            except Exception as e:
-                print(f"Warning: Could not fetch vigilance: {e}")
+            # Inject live vigilance data from Météo-France (fetched once above)
+            if vig_summary and vig_summary.get("formatted"):
+                form["alert"] = vig_summary["formatted"]
+                form["alertSource"] = "Météo-France — vigilance.meteofrance.fr"
 
             # Configuration stricte de la météo marine (display & données)
             disp = c.setdefault("display", {})
-            if any(k in name.upper() for k in ["NORD", "RADIO 6", "MONA", "ROCHELLE", "NORMANDIE"]):
+            coastal_keys = ["NORD", "RADIO 6", "MONA", "ROCHELLE", "NORMANDIE", "BRETAGNE", "PAYS DE LA LOIRE", "OCCITANIE", "PROVENCE", "AZUR", "CORSE"]
+            if any(k in name.upper() for k in coastal_keys):
                 disp["marine"] = True
-                try:
-                    from fetch_marine import get_marine_text_for_client
-                    mf_marine = get_marine_text_for_client(name, args.day_offset)
-                    if mf_marine:
-                        form["marine"] = mf_marine
-                        print(f" - Injected official live marine bulletin for coastal client '{name}'")
-                except Exception as e:
-                    print(f"Warning: Could not fetch marine for '{name}': {e}")
-            elif "EUROPE" in name.upper():
+                if args.skip_ai:
+                    try:
+                        from fetch_marine import get_marine_text_for_client
+                        mf_marine = get_marine_text_for_client(name, args.day_offset)
+                        if mf_marine:
+                            form["marine"] = mf_marine
+                            print(f" - Injected official live marine bulletin for coastal client '{name}'")
+                    except Exception as e:
+                        print(f"Warning: Could not fetch marine for '{name}': {e}")
+            else:
                 disp["marine"] = False
                 form["marine"] = ""
-                # Activer explicitement la montagne pour Europe 1 National
-                disp["mountain"] = True
+                if "EUROPE" in name.upper():
+                    # Activer explicitement la montagne pour Europe 1 National
+                    disp["mountain"] = True
 
             # Synchronisation automatique de la carte de vigilance (alertImageUrl)
             try:
                 opts = c.get("options", {})
                 scope = opts.get("vigilanceScope", "national")
                 region_id = opts.get("vigilanceRegionId", "")
-                day_key = "tomorrow" if args.day_offset == 1 else "today"
+                day_key = "today" if args.day_offset == 0 else "tomorrow"
                 
                 if scope == "regional" and region_id:
                     fileName = f"vigilance_region_{region_id}_{day_key}.png"
                 else:
                     fileName = f"vigilance_france_{day_key}.png"
                 
-                form["alertImageUrl"] = f"https://ubdevaemtwbzxksjlhjg.supabase.co/storage/v1/object/public/vigilance-captures/{fileName}?t={int(time.time())}"
+                form["alertImageUrl"] = f"https://ubdevaemtwbzxksjlhjg.supabase.co/storage/v1/object/public/vigilance-captures/{fileName}?t={cache_bust}"
                 print(f" - Synchronized vigilance map for '{name}': {fileName}")
             except Exception as e:
                 print(f"Warning: Could not synchronize vigilance map for '{name}': {e}")
@@ -314,7 +336,7 @@ def main():
                 ai_texts = generate_bulletin_texts(name, c.get("cities", []), args.day_offset, images=img_list)
                 if ai_texts:
                     print(f" - Injected AI-generated forecast texts for '{name}'")
-                    print(f"   --> DEBUG INJECTING todaySummary FOR '{name}': {ai_texts.get('todaySummary')[:80]}")
+                    print(f"   --> DEBUG INJECTING todaySummary FOR '{name}': {(ai_texts.get('todaySummary') or '')[:80]}")
                     for key, val in ai_texts.items():
                         form[key] = val
                     
@@ -329,8 +351,8 @@ def main():
             else:
                 # Mode skip-ai : synchroniser tout de même recordsRaw et surveillanceItems avec le calcul physique dynamique
                 try:
-                    from ai_helper import generate_local_fallback_texts
-                    fb = generate_local_fallback_texts(name, c.get("cities", []), args.day_offset)
+                    from ai_helper import generate_local_fallback_texts, get_client_region_key
+                    fb = generate_local_fallback_texts(name, c.get("cities", []), args.day_offset, region_key=get_client_region_key(name))
                     if fb and fb.get("recordsRaw"):
                         form["recordsRaw"] = fb["recordsRaw"]
                         form["surveillanceItems"] = [{"id": "auto_records", "type": "text", "content": fb["recordsRaw"]}]
@@ -338,26 +360,26 @@ def main():
                     print(f"Warning: could not update fallback records for '{name}': {e_fb}")
             
             # Store public raw GitHub URL instead of heavy Base64 to keep JSON size under 100KB
-            base_url = "https://raw.githubusercontent.com/gregorylanglet59264-byte/meteo-kappa/main/cartes_alertes"
+            base_url = "https://raw.githubusercontent.com/sys-auto928178/meteo-kappa/main/cartes_alertes"
             if img_m1:
-                c["form"]["summaryMapMorningUrl1"] = f"{base_url}/{os.path.basename(map_morning_1)}"
+                c["form"]["summaryMapMorningUrl1"] = f"{base_url}/{os.path.basename(map_morning_1)}?t={cache_bust}"
             if img_a1:
-                c["form"]["summaryMapAfternoonUrl1"] = f"{base_url}/{os.path.basename(map_afternoon_1)}"
+                c["form"]["summaryMapAfternoonUrl1"] = f"{base_url}/{os.path.basename(map_afternoon_1)}?t={cache_bust}"
             if img_m2:
-                c["form"]["summaryMapMorningUrl2"] = f"{base_url}/{os.path.basename(map_morning_2)}"
+                c["form"]["summaryMapMorningUrl2"] = f"{base_url}/{os.path.basename(map_morning_2)}?t={cache_bust}"
             if img_a2:
-                c["form"]["summaryMapAfternoonUrl2"] = f"{base_url}/{os.path.basename(map_afternoon_2)}"
+                c["form"]["summaryMapAfternoonUrl2"] = f"{base_url}/{os.path.basename(map_afternoon_2)}?t={cache_bust}"
             
             # Injecter également les cartes Météo-France de tendances J3, J4, J5
             map_j3 = os.path.join(maps_dir, f"carte_{region_prefix}J{offset1+2}_apresmidi.jpg")
             map_j4 = os.path.join(maps_dir, f"carte_{region_prefix}J{offset1+3}_apresmidi.jpg")
             map_j5 = os.path.join(maps_dir, f"carte_{region_prefix}J{offset1+4}_apresmidi.jpg")
             if os.path.exists(map_j3):
-                c["form"]["forecastMapUrl1"] = f"{base_url}/{os.path.basename(map_j3)}"
+                c["form"]["forecastMapUrl1"] = f"{base_url}/{os.path.basename(map_j3)}?t={cache_bust}"
             if os.path.exists(map_j4):
-                c["form"]["forecastMapUrl2"] = f"{base_url}/{os.path.basename(map_j4)}"
+                c["form"]["forecastMapUrl2"] = f"{base_url}/{os.path.basename(map_j4)}?t={cache_bust}"
             if os.path.exists(map_j5):
-                c["form"]["forecastMapUrl3"] = f"{base_url}/{os.path.basename(map_j5)}"
+                c["form"]["forecastMapUrl3"] = f"{base_url}/{os.path.basename(map_j5)}?t={cache_bust}"
 
             # Inject forest fire risk map (regional map if available, fallback to national)
             zone_key = region if (region and region.strip()) else "france_pictos"
@@ -370,20 +392,10 @@ def main():
                 
             img_forets = get_base64_image(forets_path)
             if img_forets:
-                try:
-                    from zoneinfo import ZoneInfo
-                except ImportError:
-                    try:
-                        from backports.zoneinfo import ZoneInfo
-                    except ImportError:
-                        ZoneInfo = None
-                if ZoneInfo:
-                    today_paris = datetime.datetime.now(ZoneInfo("Europe/Paris")).date()
-                else:
-                    today_paris = datetime.date.today()
+                today_paris = paris_today()
                 date_j1 = today_paris + datetime.timedelta(days=args.day_offset)
                 day1_str = get_french_date_string(date_j1, include_year=True)
-                c["form"]["forestAlertImageUrl"] = f"https://raw.githubusercontent.com/gregorylanglet59264-byte/meteo-kappa/main/cartes_alertes/{os.path.basename(forets_path)}"
+                c["form"]["forestAlertImageUrl"] = f"https://raw.githubusercontent.com/sys-auto928178/meteo-kappa/main/cartes_alertes/{os.path.basename(forets_path)}?t={cache_bust}"
                 c["form"]["forestAlertTitle"] = f"🌲 MÉTÉO DES FORÊTS DU {day1_str.upper()}"
                 c["form"].setdefault("forestAlertSource", "Météo-Climat PRO — minisite-douai.vercel.app")
                 c["form"]["showForestMap"] = True
@@ -418,7 +430,7 @@ def main():
         sys.exit(1)
         
     # Define output filename
-    suffix = "demain" if args.day_offset == 1 else "aujourdhui"
+    suffix = "aujourdhui" if args.day_offset == 0 else ("demain" if args.day_offset == 1 else f"j{args.day_offset}")
     output_filename = args.output if args.output else f"BULLETINS_AUTOMATIQUES_{suffix.upper()}.json"
     if not os.path.isabs(output_filename):
         output_filename = os.path.join(project_root, output_filename)
@@ -438,85 +450,79 @@ def main():
         pass
 
     # If Playwright is not installed or the local server is offline, just save the prepared JSON directly
-    if sync_playwright is None or not server_running:
-        if not server_running and sync_playwright is not None:
-            print(f"\n⚠️ Local dev server at {args.url} is offline. Saving JSON directly without Playwright UI sync.")
-        import shutil
-        shutil.copy(temp_json_path, output_filename)
-        shutil.copy(temp_json_path, os.path.join(project_root, "AUTOMATISATION.json"))
-        print(f"\n🎉 SUCCESS! Fully updated JSON saved directly as: {output_filename} and {os.path.join(project_root, 'AUTOMATISATION.json')}")
-        save_vision_forecast_report(clients, output_filename, args.day_offset)
+    try:
+        if sync_playwright is None or not server_running:
+            if not server_running and sync_playwright is not None:
+                print(f"\n⚠️ Local dev server at {args.url} is offline. Saving JSON directly without Playwright UI sync.")
+            import shutil
+            shutil.copy(temp_json_path, output_filename)
+            shutil.copy(temp_json_path, os.path.join(project_root, "AUTOMATISATION.json"))
+            print(f"\n🎉 SUCCESS! Fully updated JSON saved directly as: {output_filename} and {os.path.join(project_root, 'AUTOMATISATION.json')}")
+            save_vision_forecast_report(clients, output_filename, args.day_offset, region_mapping=region_mapping)
+            return
+
+        # 3. Process all clients sequentially using Playwright
+        client_names = [c.get("name") for c in clients if c.get("name")]
+        
+        with sync_playwright() as p:
+            browser = p.chromium.launch(headless=True)
+            page = browser.new_page()
+            
+            # Accept dialogs
+            page.on("dialog", lambda dialog: dialog.accept())
+            
+            page.goto(args.url)
+            page.wait_for_load_state("networkidle")
+            
+            # Upload data
+            print("\nUploading prepared data file...")
+            try:
+                page.wait_for_selector('input[type="file"][accept=".json"]', state="attached", timeout=10000)
+                page.evaluate("() => { const el = document.querySelector('input[type=\"file\"][accept=\".json\"]'); if(el) el.className = ''; }")
+                page.set_input_files('input[type="file"][accept=".json"]', temp_json_path)
+            except Exception as e:
+                print(f"Warning: Could not upload using selector: {e}")
+                page.set_input_files('input[type="file"][accept=".json"]', temp_json_path)
+            
+            for name in client_names:
+                print(f"\n---> Updating client: '{name}'")
+                # Select client
+                page.get_by_text(name).first.click()
+                
+                # Select day offset
+                page.select_option('select[title*="date"]', value=str(args.day_offset))
+                
+                # Wait for API forecasts load
+                print("Waiting for API load...")
+                time.sleep(2)
+                page.wait_for_selector('button:has-text("API"):not([disabled])', timeout=15000)
+                
+                # Sync vigilance
+                print("Synchronizing vigilance...")
+                page.locator('button:has-text("SYNCHRONISER")').click()
+                time.sleep(2)
+                page.wait_for_selector('button:has-text("SYNCHRONISER"):not([disabled])', timeout=15000)
+                
+                print(f"Client '{name}' successfully updated.")
+                
+            # 4. Trigger JSON Export
+            print("\nExporting final JSON...")
+            time.sleep(1)
+            
+            with page.expect_download() as download_info:
+                page.locator('button:has-text("Sauvegarder")').click()
+                
+            download = download_info.value
+            download.save_as(output_filename)
+            import shutil
+            shutil.copy(output_filename, os.path.join(project_root, "AUTOMATISATION.json"))
+            
+            print(f"\n🎉 SUCCESS! Fully updated JSON saved as: {output_filename}")
+            browser.close()
+            save_vision_forecast_report(clients, output_filename, args.day_offset, region_mapping=region_mapping)
+    finally:
         if os.path.exists(temp_json_path):
             os.remove(temp_json_path)
-        return
-
-    # 3. Process all clients sequentially using Playwright
-    client_names = [c.get("name") for c in clients if c.get("name")]
-    
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        page = browser.new_page()
-        
-        # Accept dialogs
-        page.on("dialog", lambda dialog: dialog.accept())
-        
-        page.goto(args.url)
-        page.wait_for_load_state("networkidle")
-        
-        # Upload data
-        print("\nUploading prepared data file...")
-        try:
-            page.wait_for_selector('input[type="file"][accept=".json"]', state="attached", timeout=10000)
-            page.evaluate("() => { const el = document.querySelector('input[type=\"file\"][accept=\".json\"]'); if(el) el.className = ''; }")
-            page.set_input_files('input[type="file"][accept=".json"]', temp_json_path)
-        except Exception as e:
-            print(f"Warning: Could not upload using selector: {e}")
-            page.set_input_files('input[type="file"][accept=".json"]', temp_json_path)
-        
-        for name in client_names:
-            print(f"\n---> Updating client: '{name}'")
-            # Select client
-            page.get_by_text(name).first.click()
-            
-            # Select day offset
-            page.select_option('select[title*="date"]', value=str(args.day_offset))
-            
-            # Wait for API forecasts load
-            print("Waiting for API load...")
-            time.sleep(2)
-            page.wait_for_selector('button:has-text("API"):not([disabled])', timeout=15000)
-            
-            # Sync vigilance
-            print("Synchronizing vigilance...")
-            page.locator('button:has-text("SYNCHRONISER")').click()
-            time.sleep(2)
-            page.wait_for_selector('button:has-text("SYNCHRONISER"):not([disabled])', timeout=15000)
-            
-            print(f"Client '{name}' successfully updated.")
-            
-        # 4. Trigger JSON Export
-        print("\nExporting final JSON...")
-        time.sleep(1)
-        
-        # Define output filename
-        suffix = "demain" if args.day_offset == 1 else "aujourdhui"
-        output_filename = args.output if args.output else f"BULLETINS_AUTOMATIQUES_{suffix.upper()}.json"
-        if not os.path.isabs(output_filename):
-            output_filename = os.path.join(project_root, output_filename)
-        
-        with page.expect_download() as download_info:
-            page.locator('button:has-text("Sauvegarder")').click()
-            
-        download = download_info.value
-        download.save_as(output_filename)
-        
-        print(f"\n🎉 SUCCESS! Fully updated JSON saved as: {output_filename}")
-        browser.close()
-        save_vision_forecast_report(clients, output_filename, args.day_offset)
-        
-    # Clean up temp file
-    if os.path.exists(temp_json_path):
-        os.remove(temp_json_path)
 
 if __name__ == "__main__":
     main()

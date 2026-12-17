@@ -60,7 +60,7 @@ def get_national_forecast_text():
         html = _fetch_html("https://meteofrance.com/")
         bulletins = re.findall(r'<bulletin.*?</bulletin>', html, re.DOTALL)
         if not bulletins:
-            return None
+            return None, None
         b = bulletins[0]
         titre = re.search(r'<titre>(.*?)</titre>', b, re.DOTALL)
         temps = re.search(r'<temps>(.*?)</temps>', b, re.DOTALL)
@@ -79,8 +79,10 @@ def get_vigilance_summary(day_index=0):
     """
     result = {
         "day_title": "",
+        "rouge_count": 0,
         "orange_count": 0,
         "jaune_count": 0,
+        "rouge_text": "",
         "orange_text": "",
         "jaune_text": "",
         "formatted": "",
@@ -89,7 +91,7 @@ def get_vigilance_summary(day_index=0):
         html = _fetch_html("https://vigilance.meteofrance.fr/fr/vigilance-accessible")
         parser = TextExtractor()
         parser.feed(html)
-        lines = [l.strip() for l in parser.text_content]
+        lines = [l.replace("\xa0", " ").strip() for l in parser.text_content]
 
         headers = [i for i, l in enumerate(lines) if "Vigilance météo et crues pour" in l]
         if day_index >= len(headers):
@@ -101,17 +103,20 @@ def get_vigilance_summary(day_index=0):
 
         result["day_title"] = day_lines[0]
 
-        colors = {"Orange": [], "Jaune": []}
+        colors = {"Rouge": [], "Orange": [], "Jaune": []}
         current_color = None
+        stop_tokens = ("Nom des", "Définition", "outre-mer", "Vigilance Accessible", "Accueil", "Plan du site", "Mentions", "Contact")
 
         j = 0
         while j < len(day_lines):
             line = day_lines[j]
-            if "Nom des départements en vigilance orange" in line:
+            if "Nom des départements en vigilance rouge" in line:
+                current_color = "Rouge"
+            elif "Nom des départements en vigilance orange" in line:
                 current_color = "Orange"
             elif "Nom des départements en vigilance jaune" in line:
                 current_color = "Jaune"
-            elif any(t in line for t in ["Nom des", "Définition", "outre-mer", "Vigilance Accessible"]):
+            elif any(t in line for t in stop_tokens):
                 current_color = None
             elif current_color and '(' in line and ')' in line:
                 phenoms = []
@@ -120,7 +125,7 @@ def get_vigilance_summary(day_index=0):
                     nl = day_lines[k]
                     if '(' in nl and ')' in nl:
                         break
-                    if any(t in nl for t in ["Nom des", "Définition", "outre-mer"]):
+                    if any(t in nl for t in stop_tokens):
                         break
                     phenoms.append(nl)
                     k += 1
@@ -136,11 +141,16 @@ def get_vigilance_summary(day_index=0):
                 phenom_map.setdefault(key, []).append(dept)
             return phenom_map
 
+        rouge_map = group_by_phenom(colors["Rouge"])
         orange_map = group_by_phenom(colors["Orange"])
         jaune_map = group_by_phenom(colors["Jaune"])
 
+        result["rouge_count"] = len(colors["Rouge"])
         result["orange_count"] = len(colors["Orange"])
         result["jaune_count"] = len(colors["Jaune"])
+
+        rouge_lines = [f"🔴 {phenom} : {', '.join(depts)}" for phenom, depts in rouge_map.items()]
+        result["rouge_text"] = "\n".join(rouge_lines)
 
         orange_lines = []
         for phenom, depts in orange_map.items():
@@ -154,12 +164,14 @@ def get_vigilance_summary(day_index=0):
 
         # Build formatted alert string for bulletin injection
         parts = []
+        if result["rouge_count"]:
+            parts.append(f"🔴 Vigilance ROUGE ({result['rouge_count']} dép.) :\n{result['rouge_text']}")
         if result["orange_count"]:
             parts.append(f"🟠 Vigilance ORANGE ({result['orange_count']} dép.) :\n{result['orange_text']}")
         if result["jaune_count"]:
             parts.append(f"🟡 Vigilance JAUNE ({result['jaune_count']} dép.) :\n{result['jaune_text']}")
         if not parts:
-            parts.append("🟢 Aucune vigilance orange ou rouge en cours sur le pays.")
+            parts.append("🟢 Aucune vigilance rouge, orange ou jaune en cours sur le pays.")
 
         result["formatted"] = "\n\n".join(parts)
 

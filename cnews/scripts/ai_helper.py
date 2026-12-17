@@ -32,8 +32,46 @@ def normalize_city(name):
     return ''.join(c for c in unicodedata.normalize('NFD', s) if unicodedata.category(c) != 'Mn')
 
 OPENROUTER_MODEL = os.environ.get("OPENROUTER_MODEL", "openai/gpt-6.1-terra")
-OPENROUTER_VISION_MODEL = os.environ.get("OPENROUTER_VISION_MODEL", "google/gemini-2.5-flash")
+OPENROUTER_VISION_MODEL = os.environ.get("OPENROUTER_VISION_MODEL", "google/gemini-3.8-flash")
+OPENROUTER_VISION_FALLBACKS = [
+    "google/gemini-3-flash-preview",
+    "google/gemini-2.5-flash-lite",
+    "openai/gpt-6.1-terra",
+]
 OPENROUTER_API_URL = "https://openrouter.ai/api/v1/chat/completions"
+
+MF_CAT_LABELS = {
+    0: 'SOLEIL', 1: 'PEU NUAGEUX', 2: 'NUAGEUX', 3: 'TRÈS NUAGEUX',
+    4: 'COUVERT', 5: 'SOLEIL VOILÉ', 6: 'AVERSES', 7: 'PLUIE FAIBLE',
+    8: 'PLUIE FORTE', 9: 'NEIGE', 10: 'ORAGEUX', 11: 'ORAGES & GRÊLE', 12: 'BROUILLARD'
+}
+
+try:
+    from zoneinfo import ZoneInfo
+except ImportError:
+    try:
+        from backports.zoneinfo import ZoneInfo
+    except ImportError:
+        ZoneInfo = None
+
+
+def paris_today():
+    """Return current date in Europe/Paris timezone."""
+    if ZoneInfo:
+        try:
+            return datetime.datetime.now(ZoneInfo("Europe/Paris")).date()
+        except Exception:
+            pass
+    return datetime.date.today()
+
+
+def get_cartes_dir():
+    """Return path to cartes_alertes directory (repo-local first, then Desktop fallback)."""
+    project_root = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+    repo_cartes = os.path.abspath(os.path.join(project_root, "..", "cartes_alertes"))
+    if os.path.exists(repo_cartes):
+        return repo_cartes
+    return os.path.join(os.path.expanduser("~"), "Desktop", "cartes_alertes")
 
 
 def french_date(date_obj, include_year=True):
@@ -45,77 +83,237 @@ def french_date(date_obj, include_year=True):
 
 
 def get_api_key():
-    return os.environ.get("OPENROUTER_API_KEY") or os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
+    return os.environ.get("OPENROUTER_API_KEY")
 
 
-def read_meteofrance_local_data():
-    """Reads local Météo-France CSV files from Cartes Alerte to prefer exact Météo-France temperatures."""
+def _compute_window_mf_code(codes):
+    """Align period sky picto with index.html Option 3 (3-hour window severity/mode)."""
+    valid = [c for c in codes if c is not None]
+    if not valid:
+        return None
+    severe = [c for c in valid if c >= 6]
+    if severe:
+        priority = [11, 10, 9, 8, 7, 6, 12]
+        severe.sort(key=lambda c: priority.index(c) if c in priority else 99)
+        return severe[0]
+    counts = {}
+    for c in valid:
+        counts[c] = counts.get(c, 0) + 1
+    tie_priority = [4, 3, 2, 1, 5, 0]
+    best_code = valid[0]
+    best_count = -1
+    for c, cnt in counts.items():
+        if cnt > best_count:
+            best_count = cnt
+            best_code = c
+        elif cnt == best_count:
+            c_idx = tie_priority.index(c) if c in tie_priority else 99
+            b_idx = tie_priority.index(best_code) if best_code in tie_priority else 99
+            if c_idx < b_idx:
+                best_code = c
+    return best_code
+
+
+def _load_hourly_windows(csv_dir, hourly_files):
+    """Compute morning (08-10h) and afternoon (14-16h) MF sky codes per city/coord & date."""
+    import csv
+    hourly_buckets = {}  # (key, date_str) -> {"morning": [], "afternoon": []}
+    for fname in hourly_files:
+        fpath = os.path.join(csv_dir, fname)
+        if not os.path.exists(fpath):
+            continue
+        try:
+            with open(fpath, "r", encoding="utf-8-sig") as f:
+                reader = csv.DictReader(f, delimiter=";")
+                for row in reader:
+                    date_str = (row.get("Date") or "").strip()
+                    heure = (row.get("Heure") or "").strip()
+                    if not date_str or not heure:
+                        continue
+                    try:
+                        hour = int(heure.split(":")[0])
+                        code = int(row.get("weathercode", 0))
+                    except (ValueError, TypeError):
+                        continue
+                    if hour in (8, 9, 10):
+                        period = "morning"
+                    elif hour in (14, 15, 16):
+                        period = "afternoon"
+                    else:
+                        continue
+                    cname = normalize_city(row.get("Ville", ""))
+                    try:
+                        lat_val = float(row.get("Latitude", 0))
+                        lon_val = float(row.get("Longitude", 0))
+                        coord_key = f"{round(lat_val, 2)}_{round(lon_val, 2)}"
+                    except (ValueError, TypeError):
+                        coord_key = None
+                    for k in (coord_key, cname):
+                        if k:
+                            b = hourly_buckets.setdefault((k, date_str), {"morning": [], "afternoon": []})
+                            b[period].append(code)
+        except Exception:
+            pass
+    windows = {}
+    for key_pair, buckets in hourly_buckets.items():
+        m_code = _compute_window_mf_code(buckets["morning"])
+        a_code = _compute_window_mf_code(buckets["afternoon"])
+        windows[key_pair] = (m_code, a_code)
+    return windows
+
+
+def read_meteofrance_local_data(region_key=None):
+    """Reads local Météo-France CSV files from cartes_alertes, prioritizing the client's zone & newest files."""
     mf_data = {}
-    project_root = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-    csv_dir = os.path.abspath(os.path.join(project_root, "..", "cartes_alertes"))
+    csv_dir = get_cartes_dir()
     if not os.path.exists(csv_dir):
-        csv_dir = os.path.expanduser(r"~\Desktop\cartes_alertes")
-        
-    if os.path.exists(csv_dir):
-        for fname in os.listdir(csv_dir):
-            if fname.startswith("meteofrance_daily_forecast") and fname.endswith(".csv"):
-                try:
-                    import csv
-                    with open(os.path.join(csv_dir, fname), "r", encoding="utf-8-sig") as f:
-                        reader = csv.DictReader(f, delimiter=";")
-                        for row in reader:
-                            cname = normalize_city(row.get("Ville", ""))
-                            try:
-                                lat_val = float(row.get("Latitude", 0))
-                                lon_val = float(row.get("Longitude", 0))
-                            except ValueError:
-                                lat_val, lon_val = 0, 0
-                            coord_key = f"{round(lat_val, 2)}_{round(lon_val, 2)}"
-                            
-                            date_str = row.get("Date", "").strip()
-                            if not date_str:
-                                continue
-                            try:
-                                import math
-                                tmin = int(math.floor(float(row.get("temperature_2m_min", 0)) + 0.5))
-                                tmax = int(math.floor(float(row.get("temperature_2m_max", 0)) + 0.5))
-                                code = int(row.get("weathercode", 0))
-                                label = row.get("Temps_Label", "").strip().upper()
-                            except (ValueError, TypeError):
-                                continue
-                                
-                            if coord_key not in mf_data:
-                                mf_data[coord_key] = {}
-                            mf_data[coord_key][date_str] = {"tmin": tmin, "tmax": tmax, "code": code, "label": label, "wind": 15, "rain": 0.0}
-                            
-                            if cname:
-                                if cname not in mf_data:
-                                    mf_data[cname] = {}
-                                mf_data[cname][date_str] = {"tmin": tmin, "tmax": tmax, "code": code, "label": label, "wind": 15, "rain": 0.0}
-                except Exception:
-                    pass
+        return mf_data
+
+    import csv
+    import math
+
+    all_daily = [
+        f for f in os.listdir(csv_dir)
+        if f.startswith("meteofrance_daily_forecast") and f.endswith(".csv") and not f.endswith("_NEW.csv")
+    ]
+    if not all_daily:
+        return mf_data
+
+    # Order oldest->newest so freshest CSV wins; if region_key given, prioritize national base + target zone
+    all_daily.sort(key=lambda fn: os.path.getmtime(os.path.join(csv_dir, fn)))
+    if region_key is not None:
+        ordered_daily = []
+        if "meteofrance_daily_forecast.csv" in all_daily:
+            ordered_daily.append("meteofrance_daily_forecast.csv")
+        if region_key:
+            reg_csv = f"meteofrance_daily_forecast_{region_key}.csv"
+            if reg_csv in all_daily:
+                ordered_daily.append(reg_csv)
+        if not ordered_daily:
+            ordered_daily = all_daily
+    else:
+        ordered_daily = all_daily
+
+    hourly_files = [f.replace("meteofrance_daily_forecast", "meteofrance_hourly_forecast") for f in ordered_daily]
+    hourly_windows = _load_hourly_windows(csv_dir, hourly_files)
+
+    for fname in ordered_daily:
+        try:
+            with open(os.path.join(csv_dir, fname), "r", encoding="utf-8-sig") as f:
+                reader = csv.DictReader(f, delimiter=";")
+                for row in reader:
+                    cname = normalize_city(row.get("Ville", ""))
+                    try:
+                        lat_val = float(row.get("Latitude", 0))
+                        lon_val = float(row.get("Longitude", 0))
+                    except (ValueError, TypeError):
+                        lat_val, lon_val = 0, 0
+                    coord_key = f"{round(lat_val, 2)}_{round(lon_val, 2)}"
+
+                    date_str = (row.get("Date") or "").strip()
+                    if not date_str:
+                        continue
+                    try:
+                        tmin = int(math.floor(float(row.get("temperature_2m_min", 0)) + 0.5))
+                        tmax = int(math.floor(float(row.get("temperature_2m_max", 0)) + 0.5))
+                        code = int(row.get("weathercode", 0))
+                        label = (row.get("Temps_Label") or "").strip().upper()
+                    except (ValueError, TypeError):
+                        continue
+
+                    m_code, a_code = hourly_windows.get((coord_key, date_str)) or hourly_windows.get((cname, date_str)) or (None, None)
+                    entry = {
+                        "tmin": tmin,
+                        "tmax": tmax,
+                        "code": code,
+                        "label": label,
+                        "morning_code": m_code,
+                        "morning_label": MF_CAT_LABELS.get(m_code, "") if m_code is not None else "",
+                        "afternoon_code": a_code,
+                        "afternoon_label": MF_CAT_LABELS.get(a_code, "") if a_code is not None else "",
+                    }
+                    mf_data.setdefault(coord_key, {})[date_str] = entry
+                    if cname:
+                        mf_data.setdefault(cname, {})[date_str] = entry
+        except Exception:
+            pass
     return mf_data
 
 
-def fetch_weather_struct(cities, day_offset):
+def _classify_code(code, source="wmo"):
+    """Normalize MF internal codes (0..12) and Open-Meteo WMO codes (0..99) into sky categories."""
+    if code is None:
+        return "sunny"
+    if source == "mf":
+        if code in (10, 11):
+            return "storm"
+        if code == 9:
+            return "snow"
+        if code in (6, 7, 8):
+            return "rain"
+        if code == 12:
+            return "fog"
+        if code in (2, 3, 4):
+            return "cloudy"
+        return "sunny"
+    # WMO codes
+    if code >= 95:
+        return "storm"
+    if code in (71, 73, 75, 77, 85, 86):
+        return "snow"
+    if code in (51, 53, 55, 56, 57, 61, 63, 65, 66, 67, 80, 81, 82):
+        return "rain"
+    if code in (45, 48):
+        return "fog"
+    if code in (2, 3):
+        return "cloudy"
+    return "sunny"
+
+
+def classify_weather(s):
+    """Classify a weather struct dict into ('storm'|'snow'|'rain'|'fog'|'cloudy'|'sunny')."""
+    src = s.get("code_source", "wmo")
+    cats = [_classify_code(s.get("code", 0), src)]
+    if src == "mf":
+        if s.get("morning_code") is not None:
+            cats.append(_classify_code(s["morning_code"], "mf"))
+        if s.get("afternoon_code") is not None:
+            cats.append(_classify_code(s["afternoon_code"], "mf"))
+    for prio in ("storm", "snow", "rain", "fog", "cloudy", "sunny"):
+        if prio in cats:
+            return prio
+    return "sunny"
+
+
+def fetch_weather_struct(cities, day_offset, region_key=None):
     """Fetch real weather struct, prioritizing official Météo-France CSV data with fallback to Open-Meteo."""
     if not cities:
         return []
-    selected = [c for c in cities if isinstance(c, dict) and "lat" in c and "lon" in c][:10]
+    selected = []
+    for c in cities:
+        if not isinstance(c, dict) or "lat" not in c or "lon" not in c:
+            continue
+        try:
+            lat_f, lon_f = float(c["lat"]), float(c["lon"])
+        except (ValueError, TypeError):
+            continue
+        if 40.5 <= lat_f <= 52.0 and -6.0 <= lon_f <= 10.5:
+            selected.append(c)
     if not selected:
         return []
-    mf_data = read_meteofrance_local_data()
-    
+    mf_data = read_meteofrance_local_data(region_key=region_key)
+
     lats = ",".join(str(c["lat"]) for c in selected)
     lons = ",".join(str(c["lon"]) for c in selected)
     url = (
         f"https://api.open-meteo.com/v1/forecast"
         f"?latitude={lats}&longitude={lons}"
-        f"&daily=temperature_2m_max,temperature_2m_min,wind_speed_10m_max,wind_gusts_10m_max,weather_code,precipitation_sum"
+        f"&daily=temperature_2m_max,temperature_2m_min,wind_speed_10m_max,wind_gusts_10m_max,wind_direction_10m_dominant,weather_code,precipitation_sum"
         f"&timezone=Europe/Paris&forecast_days=10"
     )
     results_list = []
     import time
+    import math
     data = None
     for attempt in range(3):
         try:
@@ -125,105 +323,138 @@ def fetch_weather_struct(cities, day_offset):
             break
         except Exception as e:
             if attempt == 2:
-                print(f"Warning: Could not fetch weather struct: {e}")
-                return []
-            print(f"  [open-meteo struct] Retry {attempt+1}/3 due to: {e}")
-            time.sleep(3)
-            
-    if data:
-        results = data if isinstance(data, list) else [data]
-        for i, r in enumerate(results):
-                city = selected[i]
-                cname = normalize_city(city["name"])
-                try:
-                    lat_val = float(city["lat"])
-                    lon_val = float(city["lon"])
-                except ValueError:
-                    lat_val, lon_val = 0, 0
-                coord_key = f"{round(lat_val, 2)}_{round(lon_val, 2)}"
-                
-                d = r.get("daily", {})
-                if not d:
+                print(f"Warning: Could not fetch Open-Meteo struct: {e}")
+            else:
+                print(f"  [open-meteo struct] Retry {attempt+1}/3 due to: {e}")
+                time.sleep(3)
+
+    target_date = paris_today() + datetime.timedelta(days=day_offset)
+    target_date_str = target_date.strftime("%d/%m/%Y")
+    om_results = (data if isinstance(data, list) else [data]) if data else []
+
+    for i, city in enumerate(selected):
+        cname = normalize_city(city["name"])
+        try:
+            lat_val = float(city["lat"])
+            lon_val = float(city["lon"])
+        except (ValueError, TypeError):
+            lat_val, lon_val = 0.0, 0.0
+        coord_key = f"{round(lat_val, 2)}_{round(lon_val, 2)}"
+
+        d = om_results[i].get("daily", {}) if i < len(om_results) and isinstance(om_results[i], dict) else {}
+
+        # Reset per-city fields so nothing leaks across iterations
+        label = ""
+        morning_code = None
+        morning_label = ""
+        afternoon_code = None
+        afternoon_label = ""
+        code_source = "wmo"
+        mf_item = None
+
+        if coord_key in mf_data and target_date_str in mf_data[coord_key]:
+            mf_item = mf_data[coord_key][target_date_str]
+        elif cname in mf_data and target_date_str in mf_data[cname]:
+            mf_item = mf_data[cname][target_date_str]
+        else:
+            closest_mf = None
+            min_dist = 0.15  # ~15km radius tolerance
+            for mf_key, dates in mf_data.items():
+                if "_" in mf_key and target_date_str in dates:
+                    try:
+                        mlat, mlon = map(float, mf_key.split("_"))
+                        dist = ((lat_val - mlat) ** 2 + (lon_val - mlon) ** 2) ** 0.5
+                        if dist < min_dist:
+                            min_dist = dist
+                            closest_mf = mf_key
+                    except ValueError:
+                        pass
+            if closest_mf:
+                mf_item = mf_data[closest_mf][target_date_str]
+
+        try:
+            if mf_item:
+                tmin = mf_item["tmin"]
+                tmax = mf_item["tmax"]
+                code = mf_item["code"]
+                label = mf_item.get("label", "")
+                morning_code = mf_item.get("morning_code")
+                morning_label = mf_item.get("morning_label", "")
+                afternoon_code = mf_item.get("afternoon_code")
+                afternoon_label = mf_item.get("afternoon_label", "")
+                code_source = "mf"
+            elif d:
+                tmin_raw = d.get("temperature_2m_min", [None] * 10)[day_offset]
+                tmax_raw = d.get("temperature_2m_max", [None] * 10)[day_offset]
+                if tmin_raw is None or tmax_raw is None:
                     continue
-                try:
-                    target_date = datetime.date.today() + datetime.timedelta(days=day_offset)
-                    target_date_str = target_date.strftime("%d/%m/%Y")
-                    
-                    # Prefer exact Météo-France CSV data if available for this coordinate or city name
-                    if coord_key in mf_data and target_date_str in mf_data[coord_key]:
-                        mf_item = mf_data[coord_key][target_date_str]
-                        tmin = mf_item["tmin"]
-                        tmax = mf_item["tmax"]
-                        code = mf_item["code"]
-                        label = mf_item.get("label", "")
-                    elif cname in mf_data and target_date_str in mf_data[cname]:
-                        mf_item = mf_data[cname][target_date_str]
-                        tmin = mf_item["tmin"]
-                        tmax = mf_item["tmax"]
-                        code = mf_item["code"]
-                        label = mf_item.get("label", "")
-                    else:
-                        closest_mf = None
-                        min_dist = 0.15 # ~15km radius tolerance
-                        for mf_key, dates in mf_data.items():
-                            if "_" in mf_key:
-                                try:
-                                    mlat, mlon = map(float, mf_key.split("_"))
-                                    dist = ((lat_val - mlat)**2 + (lon_val - mlon)**2)**0.5
-                                    if dist < min_dist and target_date_str in dates:
-                                        min_dist = dist
-                                        closest_mf = mf_key
-                                except ValueError:
-                                    pass
-                        if closest_mf:
-                            mf_item = mf_data[closest_mf][target_date_str]
-                            tmin = mf_item["tmin"]
-                            tmax = mf_item["tmax"]
-                            code = mf_item["code"]
-                            label = mf_item.get("label", "")
-                        else:
-                            import math
-                            tmin = int(math.floor(d.get("temperature_2m_min", [0]*8)[day_offset] + 0.5))
-                            tmax = int(math.floor(d.get("temperature_2m_max", [0]*8)[day_offset] + 0.5))
-                            code = int(d.get("weathercode", [0]*8)[day_offset])
-                    wind_raw = float(d["wind_speed_10m_max"][day_offset])
-                    wind = int(round(wind_raw / 5.0) * 5)
-                    gust_list = d.get("wind_gusts_10m_max", [])
-                    if gust_list and len(gust_list) > day_offset and gust_list[day_offset] is not None:
-                        gust_raw = float(gust_list[day_offset])
-                    else:
-                        gust_raw = wind_raw * 1.3
-                    gust = int(round(gust_raw / 5.0) * 5)
-                    rain = round(d["precipitation_sum"][day_offset], 1)
-                    label_val = label if 'label' in locals() and label else ""
-                    results_list.append({
-                        "city": city["name"],
-                        "tmin": tmin,
-                        "tmax": tmax,
-                        "wind": wind,
-                        "gust": gust,
-                        "code": code,
-                        "label": label_val,
-                        "rain": rain
-                    })
-                except (IndexError, KeyError):
-                    pass
+                tmin = int(math.floor(float(tmin_raw) + 0.5))
+                tmax = int(math.floor(float(tmax_raw) + 0.5))
+                wc_arr = d.get("weather_code") or d.get("weathercode") or [0] * 10
+                code = int(wc_arr[day_offset]) if len(wc_arr) > day_offset and wc_arr[day_offset] is not None else 0
+            else:
+                continue
+
+            if d:
+                ws_arr = d.get("wind_speed_10m_max", [])
+                wind_raw = float(ws_arr[day_offset]) if len(ws_arr) > day_offset and ws_arr[day_offset] is not None else 15.0
+                wind = int(round(wind_raw / 5.0) * 5)
+                gust_arr = d.get("wind_gusts_10m_max", [])
+                if len(gust_arr) > day_offset and gust_arr[day_offset] is not None:
+                    gust_raw = float(gust_arr[day_offset])
+                else:
+                    gust_raw = wind_raw * 1.3
+                gust = int(round(gust_raw / 5.0) * 5)
+                dir_arr = d.get("wind_direction_10m_dominant", [])
+                wind_deg = dir_arr[day_offset] if len(dir_arr) > day_offset else None
+                rain_arr = d.get("precipitation_sum", [])
+                rain = round(float(rain_arr[day_offset] or 0.0), 1) if len(rain_arr) > day_offset else 0.0
+            else:
+                wind, gust, wind_deg, rain = 15, 20, None, 0.0
+
+            results_list.append({
+                "city": city["name"],
+                "tmin": tmin,
+                "tmax": tmax,
+                "wind": wind,
+                "gust": gust,
+                "wind_deg": wind_deg,
+                "code": code,
+                "code_source": code_source,
+                "label": label,
+                "morning_code": morning_code,
+                "morning_label": morning_label,
+                "afternoon_code": afternoon_code,
+                "afternoon_label": afternoon_label,
+                "rain": rain,
+            })
+        except (IndexError, KeyError, TypeError, ValueError):
+            pass
     return results_list
 
 
-def fetch_raw_weather(cities, day_offset):
-    """Fetch real weather data formatted as string from Open-Meteo."""
-    struct = fetch_weather_struct(cities, day_offset)
+def format_raw_weather_from_struct(struct):
+    """Format weather struct list into prompt-ready lines."""
     lines = []
     for s in struct:
         gust_str = f", Rafales {s.get('gust', s['wind'])} km/h" if s.get('gust', 0) >= 40 else ""
-        lbl_str = f"Temps officiel Météo-France : {s['label']}, " if s.get('label') else ""
-        wind_dir = deg_to_compass(s.get('wind_deg', 230))
+        if s.get("morning_label") and s.get("afternoon_label"):
+            lbl_str = f"Matin MF : {s['morning_label']}, Après-midi MF : {s['afternoon_label']}, "
+        elif s.get("label"):
+            lbl_str = f"Temps officiel Météo-France : {s['label']}, "
+        else:
+            lbl_str = ""
+        wind_dir = deg_to_compass(s.get('wind_deg'))
         lines.append(
             f"- {s['city']} : {lbl_str}Min {s['tmin']}°C, Max {s['tmax']}°C, "
             f"Vent {s['wind']} km/h ({wind_dir}){gust_str}"
         )
     return "\n".join(lines)
+
+
+def fetch_raw_weather(cities, day_offset, region_key=None):
+    """Fetch real weather data formatted as string from Météo-France / Open-Meteo."""
+    return format_raw_weather_from_struct(fetch_weather_struct(cities, day_offset, region_key=region_key))
 
 
 def extract_xml_tag(text, tag):
@@ -233,37 +464,50 @@ def extract_xml_tag(text, tag):
     clean_text = re.sub(r'```[a-zA-Z]*\n', '', text)
     clean_text = clean_text.replace('```', '')
     match = re.search(rf"<{tag}[^>]*>(.*?)</{tag}>", clean_text, re.DOTALL | re.IGNORECASE)
-    return match.group(1).strip() if match else ""
+    if match:
+        return match.group(1).strip()
+    # Second chance if closing tag was truncated
+    match_open = re.search(rf"<{tag}[^>]*>(.*)$", clean_text, re.DOTALL | re.IGNORECASE)
+    return match_open.group(1).strip() if match_open else ""
+
+
+def _run_vision_call(api_key, client_name, period_label, prompt, imgs, recon_tag, text_tag, fallback_text, header_label, recon_lines):
+    """Run one Vision AI call with 1 retry on short/missing tag, falling back cleanly if needed."""
+    last_err = None
+    for attempt in range(2):
+        try:
+            print(f"[{client_name}] Calling Vision AI ({OPENROUTER_VISION_MODEL}) for {period_label}" + (" (retry)..." if attempt else "..."))
+            res = call_openrouter(api_key, prompt, images=imgs)
+            recon = extract_xml_tag(res, recon_tag)
+            txt = extract_xml_tag(res, text_tag)
+            if len(txt.strip().split()) >= 20:
+                recon_lines.append(f"{header_label} :\n{recon}")
+                return txt
+            snippet = (res or "").replace("\n", " ")[:200]
+            last_err = ValueError(f"Balise <{text_tag}> absente ou trop courte (raw={snippet!r})")
+            print(f"Warning [{period_label}]: {last_err}")
+        except Exception as e:
+            last_err = e
+            print(f"Error calling AI for {period_label}: {e}")
+    print(f"Fallback [{period_label}] utilisé après échec : {last_err}")
+    recon_lines.append(f"{header_label} :\n(Échec analyse IA)")
+    return fallback_text
 
 
 def call_openrouter(api_key, prompt, images=None):
-    """Call OpenRouter API with the given prompt and optional multimodal images. Returns the response text."""
-    if images and any(images):
+    """Call OpenRouter API with the given prompt and optional multimodal images (with Vision fallback chain)."""
+    has_images = bool(images and any(images))
+    if has_images:
         valid_images = [img for img in images if img]
-        model = OPENROUTER_VISION_MODEL
+        models_to_try = [OPENROUTER_VISION_MODEL] + [m for m in OPENROUTER_VISION_FALLBACKS if m != OPENROUTER_VISION_MODEL]
         content_list = [{"type": "text", "text": prompt}]
         for img_url in valid_images:
             content_list.append({"type": "image_url", "image_url": {"url": img_url}})
         messages = [{"role": "user", "content": content_list}]
-        print(f"   [Mode Visio Actif 👁️] Envoi de {len(valid_images)} cartes HD Météo-France au modèle Vision : {model}")
+        print(f"   [Mode Visio Actif 👁️] Envoi de {len(valid_images)} cartes HD Météo-France au modèle Vision : {models_to_try[0]}")
     else:
-        model = OPENROUTER_MODEL
+        models_to_try = [OPENROUTER_MODEL]
         messages = [{"role": "user", "content": prompt}]
-
-    payload_dict = {
-        "model": model,
-        "messages": messages,
-        "max_tokens": 4000,
-    }
-    # Si modèle de raisonnement OpenAI (Terra / GPT / o1 / o3)
-    if not (images and any(images)) and any(k in model.lower() for k in ["terra", "o1", "o3", "gpt-5", "gpt-6"]):
-        effort = os.environ.get("REASONING_EFFORT", "medium")
-        payload_dict["reasoning"] = {"effort": effort}
-        print(f"   [Terra Rédaction 🧠] Raisonnement activé au niveau medium : effort = {effort}")
-    else:
-        payload_dict["temperature"] = 0.5
-
-    payload = json.dumps(payload_dict).encode("utf-8")
 
     headers = {
         "Authorization": f"Bearer {api_key}",
@@ -271,26 +515,71 @@ def call_openrouter(api_key, prompt, images=None):
         "HTTP-Referer": "https://cnews.weather.local",
         "X-Title": "CNews Bulletin Météo",
     }
-    req = urllib.request.Request(OPENROUTER_API_URL, data=payload, headers=headers, method="POST")
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        result = json.loads(resp.read().decode("utf-8"))
-        return result["choices"][0]["message"]["content"]
+
+    last_err = None
+    for idx, model in enumerate(models_to_try):
+        payload_dict = {
+            "model": model,
+            "messages": messages,
+            "max_tokens": 6000 if has_images else 4000,
+        }
+        # Si modèle de raisonnement OpenAI (Terra / GPT / o1 / o3) en texte seul
+        if not has_images and any(k in model.lower() for k in ["terra", "o1", "o3", "gpt-5", "gpt-6"]):
+            effort = os.environ.get("REASONING_EFFORT", "medium")
+            payload_dict["reasoning"] = {"effort": effort}
+            print(f"   [Terra Rédaction 🧠] Raisonnement activé : effort = {effort}")
+        else:
+            if has_images and "gemini-3" in model.lower():
+                payload_dict["reasoning"] = {"effort": "low"}
+            payload_dict["temperature"] = 0.5
+
+        payload = json.dumps(payload_dict).encode("utf-8")
+        req = urllib.request.Request(OPENROUTER_API_URL, data=payload, headers=headers, method="POST")
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                result = json.loads(resp.read().decode("utf-8"))
+                return result["choices"][0]["message"]["content"]
+        except urllib.error.HTTPError as e:
+            err_body = ""
+            try:
+                err_body = e.read().decode("utf-8", errors="ignore")[:300]
+            except Exception:
+                pass
+            last_err = RuntimeError(f"HTTP {e.code} ({model}): {err_body or e.reason}")
+            if idx + 1 < len(models_to_try) and e.code in (400, 404, 429, 500, 502, 503, 504):
+                print(f"   [Vision Fallback] {model} échoué ({e.code}), essai avec {models_to_try[idx + 1]}...")
+                continue
+            raise last_err
+        except Exception as e:
+            last_err = e
+            if idx + 1 < len(models_to_try):
+                print(f"   [Vision Fallback] {model} échoué ({e}), essai avec {models_to_try[idx + 1]}...")
+                continue
+            raise
+    raise last_err
 
 
-def generate_local_fallback_texts(client_name, cities, day_offset):
-    """Générateur de secours local et déterministe basé 100% sur Open-Meteo et les dates exactes."""
-    today = datetime.date.today()
+def generate_local_fallback_texts(client_name, cities, day_offset, region_key=None, structs_by_day=None):
+    """Générateur de secours local et déterministe basé sur Météo-France / Open-Meteo et les dates exactes."""
+    today = paris_today()
     d1 = today + datetime.timedelta(days=day_offset)
     d2 = today + datetime.timedelta(days=day_offset + 1)
     d3 = today + datetime.timedelta(days=day_offset + 2)
     d4 = today + datetime.timedelta(days=day_offset + 3)
     d5 = today + datetime.timedelta(days=day_offset + 4)
 
-    j1_struct = fetch_weather_struct(cities, day_offset)
-    j2_struct = fetch_weather_struct(cities, day_offset + 1)
-    j3_struct = fetch_weather_struct(cities, day_offset + 2)
-    j4_struct = fetch_weather_struct(cities, day_offset + 3)
-    j5_struct = fetch_weather_struct(cities, day_offset + 4)
+    if structs_by_day is not None:
+        j1_struct = structs_by_day.get(0, [])
+        j2_struct = structs_by_day.get(1, [])
+        j3_struct = structs_by_day.get(2, [])
+        j4_struct = structs_by_day.get(3, [])
+        j5_struct = structs_by_day.get(4, [])
+    else:
+        j1_struct = fetch_weather_struct(cities, day_offset, region_key=region_key)
+        j2_struct = fetch_weather_struct(cities, day_offset + 1, region_key=region_key)
+        j3_struct = fetch_weather_struct(cities, day_offset + 2, region_key=region_key)
+        j4_struct = fetch_weather_struct(cities, day_offset + 3, region_key=region_key)
+        j5_struct = fetch_weather_struct(cities, day_offset + 4, region_key=region_key)
 
     wd1 = FRENCH_WEEKDAYS[d1.weekday()]
     wd2 = FRENCH_WEEKDAYS[d2.weekday()]
@@ -314,38 +603,51 @@ def generate_local_fallback_texts(client_name, cities, day_offset):
         sampled = random.sample(struct, min(5, len(struct)))
         return ", ".join(f"{s['tmax']}°C à {s['city']}" for s in sampled)
 
-    # Déterminer la situation synoptique générale depuis les codes météo J1
-    avg_max_j1 = sum(s['tmax'] for s in j1_struct) / len(j1_struct) if j1_struct else 25
-    has_rain_j1 = any(s['rain'] > 1.0 or s['code'] >= 50 for s in j1_struct)
-    has_storm_j1 = any(s['code'] >= 90 for s in j1_struct)
+    # Déterminer la situation synoptique générale depuis les codes météo J1 (MF & WMO unifiés)
+    avg_max_j1 = sum(s['tmax'] for s in j1_struct) / len(j1_struct) if j1_struct else 15
+    cats_j1 = [classify_weather(s) for s in j1_struct]
+    has_storm_j1 = "storm" in cats_j1
+    has_snow_j1 = "snow" in cats_j1 or any(s.get('rain', 0.0) > 0 and s.get('tmax', 10) <= 1 for s in j1_struct)
+    has_rain_j1 = "rain" in cats_j1 or any(s.get('rain', 0.0) > 1.0 for s in j1_struct)
+    has_fog_j1 = "fog" in cats_j1
+    is_cloudy_j1 = cats_j1.count("cloudy") > len(cats_j1) / 2 if cats_j1 else False
 
     if has_storm_j1:
-        synop = "déstabilisation d'une masse d'air sous l'effet d'une hausse de l'instabilité diurne"
-        ambiance_matin = "déjà lourde au lever du jour, avec des cumulus bourgeonnant rapidement"
+        synop = "déstabilisation d'une masse d'air sous l'effet d'une hausse de l'instabilité"
+        ambiance_matin = "lourde et instable au lever du jour, avec des nuages bourgeonnants"
         ambiance_aprem = "un ciel chaotique devenant menaçant avec le déclenchement d'averses orageuses localement fortes"
-    elif avg_max_j1 >= 30:
-        synop = "poussée d'une dorsale anticyclonique d'altitude advectant une masse d'air très chaude"
-        ambiance_matin = "très douce au lever du jour sous un soleil prédominant"
-        ambiance_aprem = "un ensoleillement généreux sous une chaleur estivale bien marquée"
-    elif avg_max_j1 >= 24:
-        synop = "installation d'un marais barométrique estival assurant un temps sec et lumineux"
-        ambiance_matin = "douce et agréable au lever du jour"
-        ambiance_aprem = "un soleil généreux avec des températures de saison sans excès de chaleur"
+    elif has_snow_j1:
+        synop = "descente d'air froid accompagnée de précipitations hivernales"
+        ambiance_matin = "froide et hivernale au lever du jour, avec des chaussées localement glissantes"
+        ambiance_aprem = "un ciel très nuageux à couvert accompagné de giboulées ou de flocons"
     elif has_rain_j1:
-        synop = "circulation d'un flux océanique d'ouest perturbé et humide"
-        ambiance_matin = "grise et humide, caractérisée par des bancs de stratus bas et des passages de pluies"
+        synop = "circulation d'un flux océanique perturbé et humide"
+        ambiance_matin = "grise et humide, marquée par des nuages bas et des passages pluvieux"
         ambiance_aprem = "un ciel dominé par des passages nuageux denses accompagnés d'averses éparses"
+    elif has_fog_j1:
+        synop = "conditions anticycloniques calmes favorisant les grisailles matinales"
+        ambiance_matin = "brumeuse au lever du jour avec des bancs de brouillard locaux"
+        ambiance_aprem = "un ciel progressivement plus lumineux après la dissipation des brumes"
+    elif avg_max_j1 >= 30:
+        synop = "poussée d'une dorsale anticyclonique advectant une masse d'air très chaude"
+        ambiance_matin = "déjà douce au lever du jour sous un soleil prédominant"
+        ambiance_aprem = "un ensoleillement généreux sous une forte chaleur"
+    elif avg_max_j1 >= 24:
+        synop = "installation de conditions anticycloniques assurant un temps sec et lumineux"
+        ambiance_matin = "douce et agréable au lever du jour"
+        ambiance_aprem = "un soleil généreux avec des températures chaudes mais sans excès"
+    elif is_cloudy_j1:
+        synop = "maintien d'une couverture nuageuse dominante dans une masse d'air calme"
+        ambiance_matin = "nuageuse dès le lever du jour, dans une atmosphère fraîche"
+        ambiance_aprem = "un ciel partagé entre nuages nombreux et quelques timides éclaircies"
+    elif avg_max_j1 <= 8:
+        synop = "maintien d'une masse d'air froide et sèche sous influence anticyclonique"
+        ambiance_matin = "froide et piquante au lever du jour avec des gelées locales"
+        ambiance_aprem = "un temps sec et frais malgré quelques éclaircies"
     else:
-        synop = "influence anticyclonique calme assurant un temps sec et modérément doux"
-        ambiance_matin = "lumineuse et vivifiante après la dissipation des rares brumes matinales"
-        ambiance_aprem = "un ensoleillement agréable avec des températures de saison particulièrement douces"
-
-    if avg_max_j1 >= 28:
-        evolution_temp = "un réchauffement diurne nettement marqué"
-    elif avg_max_j1 >= 23:
-        evolution_temp = "une hausse progressive des températures jusqu'à des valeurs agréables"
-    else:
-        evolution_temp = "des températures très douces et de saison, sans aucun excès"
+        synop = "influence anticyclonique calme assurant un temps sec et de saison"
+        ambiance_matin = "calme et fraîche après la dissipation des rares brumes matinales"
+        ambiance_aprem = "un ciel lumineux partagé entre éclaircies et passages nuageux inoffensifs"
 
     def get_clean_region_name(cname):
         c = cname.strip().upper()
@@ -378,72 +680,133 @@ def generate_local_fallback_texts(client_name, cities, day_offset):
         return "sur la région"
 
     region_label = get_clean_region_name(client_name)
-    min_val_str = f"{int(round(min(s['tmin'] for s in j1_struct)))}°C" if j1_struct else "18°C"
-    max_val_str = f"{int(round(max(s['tmax'] for s in j1_struct)))}°C" if j1_struct else "28°C"
+    min_val_str = f"{int(round(min(s['tmin'] for s in j1_struct)))}°C" if j1_struct else "6°C"
+    max_val_str = f"{int(round(max(s['tmax'] for s in j1_struct)))}°C" if j1_struct else "14°C"
+    max_wind_j1 = max((s.get('wind', 15) for s in j1_struct), default=15)
+    max_gust_j1 = max((s.get('gust', 20) for s in j1_struct), default=20)
+    wind_dir_j1 = deg_to_compass(next((s.get('wind_deg') for s in j1_struct if s.get('wind_deg') is not None), None))
 
     if has_storm_j1:
         essential_sky = "Un temps lourd et instable domine avec un risque d'orages localement forts"
         summary_lancement = f"⚡ TEMPS LOURD ET INSTABLE : Des averses orageuses parfois fortes sont attendues ce {wd1} sur la région, avec des températures évoluant de {min_val_str} le matin jusqu'à {max_val_str} l'après-midi."
         last_sentence_morning = "L'atmosphère devient rapidement instable avec des nuages menaçants et des averses orageuses."
+    elif has_snow_j1:
+        essential_sky = "Un temps froid accompagné de précipitations hivernales concerne la région"
+        summary_lancement = f"❄️ TEMPS FROID ET HIVERNAL : Des précipitations parfois neigeuses sont attendues ce {wd1} sur la région, avec des températures comprises entre {min_val_str} et {max_val_str}."
+        last_sentence_morning = "La prudence reste de mise sur les chaussées avec un risque local de flocons ou de verglas."
     elif has_rain_j1:
         essential_sky = "Un passage pluvieux et nuageux traverse le secteur au fil de la journée"
         summary_lancement = f"🌧️ PASSAGE PLUVIEUX ET NUAGEUX : Des précipitations et des averses traversent la région ce {wd1}, avec des températures évoluant de {min_val_str} le matin jusqu'à {max_val_str} l'après-midi."
         last_sentence_morning = "Des passages nuageux denses et des averses régulières arrosent le secteur au fil de la matinée."
     elif avg_max_j1 >= 30:
-        essential_sky = "Un grand soleil et une forte chaleur estivale s'imposent"
-        summary_lancement = f"☀️ SOLEIL ET CHALEUR ESTIVALE : Un ciel très ensoleillé s'impose ce {wd1} sur la région, avec des maximales grimpant jusqu'à {max_val_str}."
+        essential_sky = "Un grand soleil et une forte chaleur s'imposent"
+        summary_lancement = f"☀️ SOLEIL ET FORTE CHALEUR : Un ciel très ensoleillé s'impose ce {wd1} sur la région, avec des maximales grimpant jusqu'à {max_val_str}."
         last_sentence_morning = "La matinée se poursuit sous un ensoleillement en progression constante."
+    elif is_cloudy_j1:
+        essential_sky = "Un ciel souvent chargé domine avec de courtes éclaircies"
+        summary_lancement = f"☁️ CIEL NUAGEUX : Les nuages dominent ce {wd1} sur la région, avec des températures évoluant de {min_val_str} le matin à {max_val_str} l'après-midi."
+        last_sentence_morning = "Les nuages restent nombreux jusqu'à la mi-journée malgré de discrètes trouées."
     else:
-        essential_sky = "Un temps calme, lumineux et ensoleillé s'impose"
-        summary_lancement = f"🌤️ TEMPS CALME ET LUMINEUX : Un ciel agréablement dégagé s'impose ce {wd1} sur la région, avec des températures évoluant de {min_val_str} le matin jusqu'à {max_val_str} l'après-midi."
-        last_sentence_morning = "La matinée se poursuit sous un ensoleillement en progression constante."
+        essential_sky = "Un temps calme et partagé entre nuages et éclaircies prédomine"
+        summary_lancement = f"🌤️ TEMPS CALME : Un temps calme et sec prédomine ce {wd1} sur la région, avec des températures évoluant de {min_val_str} le matin jusqu'à {max_val_str} l'après-midi."
+        last_sentence_morning = "La matinée se poursuit dans une atmosphère calme avec de belles éclaircies."
+
+    wind_sentence_j1 = (
+        f"Le vent de {wind_dir_j1.replace('secteur ', '')} souffle fort avec des rafales atteignant {max_gust_j1} km/h."
+        if max_gust_j1 >= 50
+        else f"Le vent de {wind_dir_j1.replace('secteur ', '')} reste modéré autour de {max_wind_j1} km/h."
+    )
+    evening_sentence_j1 = (
+        "En soirée, les averses ou nuages restent encore présents avec un vent sensible."
+        if (has_rain_j1 or has_storm_j1 or has_snow_j1)
+        else "En soirée, le temps demeure calme et sec avec des températures en baisse progressive."
+    )
 
     today_summary = (
         f"🌤️ L'ESSENTIEL DE CE {wd1.upper()} : {essential_sky} {region_label}. "
-        f"Au lever du jour, les températures minimales affichent {min_val_str}, "
-        f"avant de grimper jusqu'à {max_val_str} sous abri au cours de l'après-midi. "
-        f"Le vent souffle de manière modérée, assurant une agréable ventilation."
+        f"Au lever du jour, les températures minimales descendent jusqu'à {min_val_str}, "
+        f"avant d'atteindre {max_val_str} sous abri au cours de l'après-midi. "
+        f"{wind_sentence_j1}"
     )
 
     summary_morning = (
         f"Ce {wd1} matin, le réveil se fait dans une ambiance {ambiance_matin}. "
         f"Les températures au lever du jour s'échelonnent avec {format_min_list(j1_struct)}. "
-        f"Le vent souffle discrètement, maintenant un ressenti très doux sur l'ensemble du secteur. "
+        f"{wind_sentence_j1} "
         f"{last_sentence_morning}"
     )
 
     summary_afternoon = (
         f"L'après-midi, le temps est marqué par {ambiance_aprem}. "
         f"Le thermomètre affiche des maximales atteignant {format_max_list(j1_struct)}. "
-        f"Les zones littorales profitent d'une brise marine rafraîchissante qui modère les ardeurs du mercure. "
-        f"En soirée, l'atmosphère conserve une grande douceur idéale pour les sorties et activités de plein air."
+        f"{wind_sentence_j1} "
+        f"{evening_sentence_j1}"
     )
 
+    cats_j2 = [classify_weather(s) for s in j2_struct]
+    has_storm_j2 = "storm" in cats_j2
+    has_snow_j2 = "snow" in cats_j2 or any(s.get('rain', 0.0) > 0 and s.get('tmax', 10) <= 1 for s in j2_struct)
+    has_rain_j2 = "rain" in cats_j2 or any(s.get('rain', 0.0) > 1.0 for s in j2_struct)
+    is_cloudy_j2 = cats_j2.count("cloudy") > len(cats_j2) / 2 if cats_j2 else False
+    max_gust_j2 = max((s.get('gust', 20) for s in j2_struct), default=20)
+    wind_dir_j2 = deg_to_compass(next((s.get('wind_deg') for s in j2_struct if s.get('wind_deg') is not None), None))
+    wind_j2_txt = (
+        f"Le vent de {wind_dir_j2.replace('secteur ', '')} reste soutenu avec des rafales jusqu'à {max_gust_j2} km/h."
+        if max_gust_j2 >= 45
+        else f"Les vents restent faibles à modérés ({wind_dir_j2})."
+    )
+
+    if has_storm_j2:
+        j2_sky_am = "un ciel instable et menaçant avec un risque d'averses orageuses"
+        j2_sky_pm = "des averses parfois orageuses dominent dans une ambiance lourde"
+        j2_lancement_desc = "un temps instable et orageux"
+    elif has_snow_j2:
+        j2_sky_am = "un ciel couvert et froid avec un risque de flocons"
+        j2_sky_pm = "les précipitations hivernales et les nuages persistent"
+        j2_lancement_desc = "un temps froid avec un risque neigeux"
+    elif has_rain_j2:
+        j2_sky_am = "un ciel très nuageux accompagné de pluies ou d'averses"
+        j2_sky_pm = "des passages nuageux denses et des averses éparses persistent"
+        j2_lancement_desc = "un temps humide et perturbé avec des averses"
+    elif is_cloudy_j2:
+        j2_sky_am = "un ciel majoritairement nuageux avec de rares trouées"
+        j2_sky_pm = "les nuages restent nombreux malgré quelques éclaircies"
+        j2_lancement_desc = "un ciel nuageux mais globalement sec"
+    else:
+        j2_sky_am = "un ciel calme et lumineux après dissipation des brumes"
+        j2_sky_pm = "de belles éclaircies s'imposent malgré quelques passages nuageux"
+        j2_lancement_desc = "un temps calme et lumineux"
+
     summary_morning2 = (
-        f"Ce {wd2} matin ({date_j2}), la journée débute sous un ciel généralement lumineux et peu nuageux. "
-        f"Les températures matinales sont douces et affichent {format_min_list(j2_struct)}. "
-        f"Les vents matinaux restent faibles à modérés, assurant une excellente visibilité. "
-        f"La matinée s'annonce agréable et propice aux activités extérieures."
+        f"Ce {wd2} matin ({date_j2}), la journée débute sous {j2_sky_am}. "
+        f"Les températures matinales affichent {format_min_list(j2_struct)}. "
+        f"{wind_j2_txt}"
     )
 
     summary_afternoon2 = (
-        f"L'après-midi du {date_j2}, le soleil s'impose malgré quelques passages nuageux inoffensifs. "
+        f"L'après-midi du {date_j2}, {j2_sky_pm}. "
         f"Les températures maximales évoluent vers {format_max_list(j2_struct)}. "
-        f"L'ambiance reste estivale et lumineuse avec un vent faible à modéré."
+        f"{wind_j2_txt}"
     )
 
     def get_trend_line(date_str, struct):
         if not struct:
-            return f"▶ {date_str} : Temps ensoleillé et agréable. Minimales vers 15°C. Maximales atteignant 25°C. Vent modéré."
-        tmin = min(s['tmin'] for s in struct) if struct else 15
-        tmax = max(s['tmax'] for s in struct) if struct else 25
-        code = max((s['code'] for s in struct), default=0)
+            return f"▶ {date_str} : Temps calme et de saison. Minimales vers 6°C. Maximales atteignant 12°C. Vent modéré."
+        tmin = min(s['tmin'] for s in struct)
+        tmax = max(s['tmax'] for s in struct)
+        cats = [classify_weather(s) for s in struct]
         max_gust = max((s.get('gust', 0) for s in struct), default=0)
         gust_info = f" Attention aux rafales de vent atteignant {max_gust} km/h." if max_gust >= 40 else " Le vent souffle de manière modérée."
-        if code >= 80:
+        if "storm" in cats:
             desc = "Temps instable avec des passages d'averses orageuses."
-        elif code >= 50:
-            desc = "Ciel nuageux à couvert avec des pluies éparses."
+        elif "snow" in cats:
+            desc = "Temps froid avec un risque d'averses neigeuses ou de flocons."
+        elif "rain" in cats or any(s.get('rain', 0.0) > 1.0 for s in struct):
+            desc = "Ciel nuageux à couvert avec des pluies ou averses éparses."
+        elif "fog" in cats:
+            desc = "Brumes ou brouillards matinaux suivis d'éclaircies."
+        elif "cloudy" in cats and cats.count("cloudy") > len(cats) / 2:
+            desc = "Ciel souvent nuageux avec quelques éclaircies."
         elif tmax >= 32:
             desc = "Poursuite d'une forte chaleur sous un soleil généreux."
         else:
@@ -462,14 +825,14 @@ def generate_local_fallback_texts(client_name, cities, day_offset):
     )
 
     max_rain = max((s.get('rain', 0.0) for s in j1_struct), default=0.0)
-    max_gust = max((s.get('gust', s['wind']) for s in j1_struct), default=20)
+    max_gust = max_gust_j1
     min_wind = min((s['wind'] for s in j1_struct), default=10)
     max_wind = max((s['wind'] for s in j1_struct), default=20)
     min_tmin = min((s['tmin'] for s in j1_struct), default=10)
-    has_snow = any(s.get('code') in [71, 73, 75, 77, 85, 86] or (s.get('rain', 0.0) > 0 and s.get('tmax', 10) <= 1) for s in j1_struct)
-    has_storm = any(s.get('code', 0) >= 90 for s in j1_struct)
-    has_fog = any(s.get('code') in [45, 48] for s in j1_struct)
-    rainy_cities = [s['city'] for s in j1_struct if s.get('rain', 0.0) >= 1.0]
+    has_snow = has_snow_j1
+    has_storm = has_storm_j1
+    has_fog = has_fog_j1
+    rainy_cities = [s['city'] for s in j1_struct if s.get('rain', 0.0) >= 1.0 or classify_weather(s) == "rain"]
 
     if avg_max_j1 >= 32 or any(s['tmax'] >= 35 for s in j1_struct):
         vig_warning = f"⚠️ Forte Chaleur : Épisode de forte chaleur marqué sur la région ce {wd1}.\n"
@@ -489,6 +852,8 @@ def generate_local_fallback_texts(client_name, cities, day_offset):
         pluie_line = f"🌧️ Pluies & Humidité : Passages pluvieux ou averses intermittentes ce {wd1}{cities_txt} (cumuls de {max_rain:.1f} mm).\n"
     elif max_rain > 0.0:
         pluie_line = f"🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce {wd1} (moins de {max_rain:.1f} mm).\n"
+    elif has_rain_j1:
+        pluie_line = f"🌧️ Pluies & Humidité : Risque d'averses ou de faibles pluies passagères ce {wd1}.\n"
     else:
         if avg_max_j1 >= 28:
             pluie_line = f"🌧️ Pluies & Humidité : Temps parfaitement sec et ensoleillé sur la région ce {wd1}.\n"
@@ -533,13 +898,20 @@ def generate_local_fallback_texts(client_name, cities, day_offset):
             vosges_desc = f"Atmosphère vivifiante et ensoleillée ce {wd1}. Gelées blanches au lever du jour, après-midi sèche et calme."
             jura_desc = f"Temps sec et froid ce {wd1}. Beau soleil sur les plateaux après dissipation des grisailles locales."
             corse_desc = f"Beau temps dominant sur le relief corse ce {wd1}, vent d'altitude modéré sur les cols."
-        elif month in [9, 10, 4]:  # Automne / Printemps
+        elif month in [9, 10]:  # Automne
             alpes_desc = f"Ambiance fraîche en altitude ce {wd1} avec de belles éclaircies après dissipation des bancs de brume matinaux en vallée. Isotherme 0°C autour de 2800 m, vent faible sur les crêtes."
             pyrenees_desc = f"Soleil prédominant en matinée ce {wd1}, voilé par quelques nuages élevés sans intempérie. Températures douces en piémont et fraîches en haute altitude."
             mc_desc = f"Matinée fraîche avec quelques inversions thermiques ce {wd1}, suivie d'un après-midi lumineux et doux sur les plateaux."
             vosges_desc = f"Temps calme et ensoleillé ce {wd1}. Fraîcheur matinale marquée, douceur agréable l'après-midi."
             jura_desc = f"Belles éclaircies automnales ce {wd1} sur les crêtes et combes après quelques brouillards matinaux."
             corse_desc = f"Temps très agréable et lumineux ce {wd1} sur les massifs insulaires, vent faible à modéré sur les crêtes."
+        elif month in [4, 5]:  # Printemps
+            alpes_desc = f"Ambiance fraîche en altitude ce {wd1} avec de belles éclaircies après dissipation des brumes matinales en vallée."
+            pyrenees_desc = f"Temps lumineux ce {wd1} sur les reliefs, douceur printanière en piémont et fraîcheur sur les sommets."
+            mc_desc = f"Matinée fraîche ce {wd1}, suivie d'un après-midi agréable sur les plateaux."
+            vosges_desc = f"Temps calme et printanier ce {wd1} sur les crêtes et vallées."
+            jura_desc = f"Belles éclaircies printanières ce {wd1} sur les plateaux du Jura."
+            corse_desc = f"Temps lumineux et agréable ce {wd1} sur les massifs corses."
         else:  # Été
             alpes_desc = f"Belle luminosité ce {wd1}, ambiance tempérée en altitude avec un faible risque d'ondées isolées en fin de journée sur les reliefs."
             pyrenees_desc = f"Soleil dominant ce {wd1}, cumulus bourgeonnants l'après-midi sur les crêtes frontière."
@@ -558,83 +930,97 @@ def generate_local_fallback_texts(client_name, cities, day_offset):
             f"    Corse : {corse_desc}"
         )
 
-    # Météo Plages et Marine dynamiques calculées à partir des données réelles du jour
-    max_wind_j1 = max((s.get('wind', 15) for s in j1_struct), default=15)
-    max_gust_j1 = max((s.get('gust', 20) for s in j1_struct), default=20)
-    coastal_max_t = max((s['tmax'] for s in j1_struct), default=24)
-    coastal_min_t = min((s['tmin'] for s in j1_struct), default=15)
-    
+    # Météo Plages et Marine dynamiques calculées à partir des données et de la saison réelles
+    coastal_max_t = max((s['tmax'] for s in j1_struct), default=15)
+    coastal_min_t = min((s['tmin'] for s in j1_struct), default=8)
+    month_j1 = d1.month
+
+    def _water_temp(base_winter, base_spring, base_summer):
+        if month_j1 in (12, 1, 2, 3):
+            return base_winter
+        if month_j1 in (4, 5, 10, 11):
+            return base_spring
+        return base_summer
+
     if max_wind_j1 >= 25:
-        sea_state_desc = "Mer peu agitée à agitée au large (vagues 0.8m à 1.3m), prudence pour la baignade"
+        sea_state_desc = "Mer peu agitée à agitée au large (vagues 0.8m à 1.3m), prudence sur le littoral"
     elif max_wind_j1 >= 15:
-        sea_state_desc = "Mer peu agitée (vagues 0.4m à 0.8m), idéale pour les activités nautiques"
+        sea_state_desc = "Mer peu agitée (vagues 0.4m à 0.8m)"
+    elif month_j1 in (6, 7, 8, 9) and coastal_max_t >= 20:
+        sea_state_desc = "Mer belle et calme (vagues < 0.4m), favorable à la baignade"
     else:
-        sea_state_desc = "Mer belle et calme (vagues < 0.4m), excellente pour la baignade"
+        sea_state_desc = "Mer belle et calme (vagues < 0.4m)"
 
     gust_str = f" avec rafales atteignant {max_gust_j1} km/h" if max_gust_j1 >= 35 else ""
+    beach_icon = "🌧️" if has_rain_j1 else ("☁️" if is_cloudy_j1 else "🌤️")
 
     if "NORD" in client_name.upper() or "HDF" in client_name.upper() or "RADIO 6" in client_name.upper() or "MONA" in client_name.upper():
-        water_t_val = min(19, max(16, round(16.5 + (coastal_max_t - 20) * 0.15)))
+        water_t_val = _water_temp(8, 12, min(19, max(16, round(16.5 + (coastal_max_t - 20) * 0.15))))
         beach_text = (
             f"🏖️ MÉTÉO DES PLAGES – CÔTE D’OPALE & CÔTE PICARDE ({date_j1})\n\n"
             f"🌴 Dunkerque / Malo-les-Bains / Bray-Dunes\n"
-            f"☀️ {synop.capitalize()} sur la côte. Températures de {coastal_min_t + 2}°C le matin à {coastal_max_t}°C l'après-midi.\n"
+            f"{beach_icon} {synop.capitalize()} sur la côte. Températures de {coastal_min_t}°C le matin à {coastal_max_t}°C l'après-midi.\n"
             f"🌊 Température de l’eau : {water_t_val}°C à {water_t_val + 1}°C\n\n"
             f"🌴 Le Touquet / Berck / Baie de Somme\n"
-            f"☀️ Ambiance agréable sur le littoral ce {wd1}. Maximales atteignant {coastal_max_t + 1}°C sur le sable.\n"
+            f"{beach_icon} {ambiance_aprem.capitalize()} ce {wd1}. Maximales autour de {coastal_max_t}°C.\n"
             f"🌊 Température de l’eau : {water_t_val + 1}°C"
         )
         marine_text = (
             f"🌊 MÉTÉO MARINE – CÔTE D’OPALE & MER DU NORD ({date_j1})\n\n"
             f"📍 Zones : Dunkerque • Calais • Boulogne-sur-Mer • Le Touquet\n\n"
-            f"☀️ Situation générale : {synop.capitalize()}.\n"
-            f"🌬️ Vent : Vent de Nord-Est modéré ({max_wind_j1} km/h{gust_str}) ce {wd1}.\n"
-            f"🌊 État de la mer : {sea_state_desc}.\n"
-            f"⚠️ Visibilité : Bonne sur l'ensemble du littoral."
+            f"🌤️ Situation générale : {synop.capitalize()}.\n"
+            f"🌬️ Vent : Vent de {wind_dir_j1.replace('secteur ', '')} ({max_wind_j1} km/h{gust_str}) ce {wd1}.\n"
+            f"🌊 État de la mer : {sea_state_desc}."
         )
     elif "ROCHELLE" in client_name.upper() or "NAQ" in client_name.upper():
-        water_t_val = min(24, max(20, round(20.5 + (coastal_max_t - 22) * 0.2)))
+        water_t_val = _water_temp(11, 15, min(24, max(20, round(20.5 + (coastal_max_t - 22) * 0.2))))
         beach_text = (
             f"🏖️ MÉTÉO DES PLAGES – LITTORAL CHARENTAIS ({date_j1})\n\n"
             f"🌴 La Rochelle / Île de Ré / Île d’Oléron\n"
-            f"☀️ {synop.capitalize()} sur l'ensemble des plages charentaises ce {wd1}.\n"
-            f"🌡️ Température sur le littoral : {coastal_min_t + 3}°C à {coastal_max_t}°C\n"
+            f"{beach_icon} {synop.capitalize()} sur le littoral charentais ce {wd1}.\n"
+            f"🌡️ Températures sur la côte : {coastal_min_t}°C à {coastal_max_t}°C\n"
             f"🌊 Température de l’eau : {water_t_val}°C à {water_t_val + 1}°C\n\n"
             f"🌴 Royan / Côte de Beauté / Rochefort\n"
-            f"☀️ Ensoleillement généreux ce {wd1}, maximales de {coastal_max_t + 1}°C tempérées par la brise marine.\n"
+            f"{beach_icon} {ambiance_aprem.capitalize()} ce {wd1}, maximales autour de {coastal_max_t}°C.\n"
             f"🌊 Température de l’eau : {water_t_val + 1}°C"
         )
         marine_text = (
             f"🌊 MÉTÉO LITTORALE & MARINE – CHARENTE-MARITIME ({date_j1})\n\n"
             f"📍 Zones : La Rochelle • Rochefort • Royan • Pertuis Breton & d'Antioche\n\n"
-            f"☀️ Situation synoptique : {synop.capitalize()}.\n"
-            f"🌬️ Vent : Régime de brises thermiques ({max_wind_j1} km/h{gust_str}).\n"
+            f"🌤️ Situation synoptique : {synop.capitalize()}.\n"
+            f"🌬️ Vent : Vent de {wind_dir_j1.replace('secteur ', '')} ({max_wind_j1} km/h{gust_str}).\n"
             f"🌊 État de la mer : {sea_state_desc}."
         )
     elif "NORMANDIE" in client_name.upper() or "NOR" in client_name.upper():
-        water_t_val = min(20, max(17, round(17.0 + (coastal_max_t - 20) * 0.18)))
+        water_t_val = _water_temp(9, 13, min(20, max(16, round(17.0 + (coastal_max_t - 20) * 0.18))))
         beach_text = (
             f"🏖️ MÉTÉO DES PLAGES – CÔTE D’ALBÂTRE & MANCHE ({date_j1})\n\n"
             f"🌴 Le Havre / Deauville / Cabourg\n"
-            f"☀️ Temps agréable ce {wd1}. Températures sur les plages : {coastal_min_t + 2}°C à {coastal_max_t}°C.\n"
+            f"{beach_icon} {synop.capitalize()} ce {wd1}. Températures sur les plages : {coastal_min_t}°C à {coastal_max_t}°C.\n"
             f"🌊 Température de l’eau : {water_t_val}°C à {water_t_val + 1}°C\n\n"
             f"🌴 Dieppe / Fécamp / Cherbourg\n"
-            f"☀️ Belle luminosité ce {wd1}, brise littorale rafraîchissante avec maximales de {coastal_max_t}°C.\n"
+            f"{beach_icon} {ambiance_aprem.capitalize()} ce {wd1}, avec des maximales de {coastal_max_t}°C.\n"
             f"🌊 Température de l’eau : {water_t_val}°C"
         )
         marine_text = (
             f"🌊 MÉTÉO MARINE – MANCHE & LITTORAL NORMAND ({date_j1})\n\n"
             f"📍 Zones : Baie de Seine • Le Havre • Fécamp • Dieppe • Cherbourg\n\n"
-            f"☀️ Situation générale : {synop.capitalize()}.\n"
-            f"🌬️ Vent : Vent modéré de Nord-Est ({max_wind_j1} km/h{gust_str}) ce {wd1}.\n"
+            f"🌤️ Situation générale : {synop.capitalize()}.\n"
+            f"🌬️ Vent : Vent de {wind_dir_j1.replace('secteur ', '')} ({max_wind_j1} km/h{gust_str}) ce {wd1}.\n"
             f"🌊 État de la mer : {sea_state_desc}."
         )
     else:
         beach_text = ""
         marine_text = ""
 
-    summary_lancement2 = f"🌤️ PREVISIONS DU {wd2.upper()} : Poursuite d'un temps calme et ensoleillé sur la région avec des températures de saison."
-    forecast_lancement = f"📉 EVOLUTION DE LA TENDANCE : Un temps sec et lumineux prédomine pour la suite de la semaine avec une douceur estivale durable."
+    trend_cats = [classify_weather(s) for st in (j3_struct, j4_struct, j5_struct) for s in st]
+    trend_desc = (
+        "un temps souvent perturbé et humide" if ("rain" in trend_cats or "storm" in trend_cats)
+        else ("un temps froid et calme" if (j3_struct and max(s['tmax'] for s in j3_struct) <= 10)
+              else "un temps calme et globalement lumineux")
+    )
+    summary_lancement2 = f"🌤️ PRÉVISIONS DU {wd2.upper()} : Poursuite de {j2_lancement_desc} sur la région."
+    forecast_lancement = f"📉 ÉVOLUTION DE LA TENDANCE : {trend_desc.capitalize()} pour la suite de la semaine."
 
     return {
         "todaySummary": today_summary,
@@ -649,86 +1035,107 @@ def generate_local_fallback_texts(client_name, cities, day_offset):
         "forecastLancement": forecast_lancement,
         "recordsRaw": records_raw,
         "mountain": mountain_text,
-        "mountainTitle": f"🏔️ MÉTÉO DES MONTAGNES DU {date_j1.upper()}",
+        "mountainTitle": mountain_title,
         "beach": beach_text,
         "marine": marine_text
     }
 
 
 def fetch_vigilance_and_national_context(day_offset=1):
-    """Runs vigilance skill summary, prioritizing J+2 to J+7 trends and vigilance alerts, skipping Section 2 if day_offset >= 1."""
+    """Runs vigilance skill summary, falling back to fetch_vigilance on GHA/Linux."""
     try:
         import subprocess
-        import re
-        script_path = os.path.expanduser(r"~\.gemini\config\skills\vigilance\scripts\get_vigilance_data.py")
+        script_path = os.path.join(os.path.expanduser("~"), ".gemini", "config", "skills", "vigilance", "scripts", "get_vigilance_data.py")
         if os.path.exists(script_path):
             res = subprocess.run([sys.executable, script_path], capture_output=True, text=True, timeout=15)
             if res.returncode == 0 and res.stdout:
                 out = res.stdout.strip()
                 parts = out.split("==================================================")
                 if len(parts) >= 3:
-                    p1_trend = parts[0].strip()[:1400] # Résumé PDF J+2 à J+7
-                    p2_bulletin = parts[1].strip()[:1200] # Bulletin national meteofrance.com
-                    
+                    p1_trend = parts[0].strip()[:1400]
+                    p2_bulletin = parts[1].strip()[:1200]
                     p3_raw_vigilance = parts[2].strip()
-                    # Découpage par jour pour ne garder que le jour ciblé et éviter la troncature
                     vig_blocks = re.split(r'###\s*Vigilance\s+météo\s+et\s+crues\s+pour', p3_raw_vigilance, flags=re.IGNORECASE)
-                    
-                    target_block = ""
                     if len(vig_blocks) > 1:
                         target_idx = min(day_offset, 1) + 1
-                        if target_idx < len(vig_blocks):
-                            target_block = "### Vigilance météo et crues pour" + vig_blocks[target_idx]
-                        else:
-                            target_block = "### Vigilance météo et crues pour" + vig_blocks[-1]
+                        target_block = "### Vigilance météo et crues pour" + (vig_blocks[target_idx] if target_idx < len(vig_blocks) else vig_blocks[-1])
                     else:
                         target_block = p3_raw_vigilance[:1800]
-                    
                     p3_vigilance = target_block.strip()
-
                     if day_offset >= 1:
-                        # Si on vise le prochain jour (J+1 / Demain ou plus), on ignore le bulletin meteofrance.com (souvent en retard sur J+0)
-                        # et on met en avant le PDF J+2/J+7 + la liste complète de la Vigilance Orange/Jaune
                         return f"=== TENDANCE PROCHAINS JOURS (J+2 à J+7) ===\n{p1_trend}\n\n=== VIGILANCE DÉPARTEMENTALE OFFICIELLE ===\n{p3_vigilance}"
-                    else:
-                        return f"=== BULLETIN NATIONAL DU JOUR ===\n{p2_bulletin}\n\n=== VIGILANCE DÉPARTEMENTALE OFFICIELLE ===\n{p3_vigilance}\n\n=== TENDANCE PROCHAINS JOURS (J+2 à J+7) ===\n{p1_trend[:800]}"
+                    return f"=== BULLETIN NATIONAL DU JOUR ===\n{p2_bulletin}\n\n=== VIGILANCE DÉPARTEMENTALE OFFICIELLE ===\n{p3_vigilance}\n\n=== TENDANCE PROCHAINS JOURS (J+2 à J+7) ===\n{p1_trend[:800]}"
                 return out[:2800]
+        from fetch_vigilance import get_vigilance_summary
+        vig = get_vigilance_summary(min(day_offset, 1))
+        if vig and vig.get("formatted"):
+            return f"=== VIGILANCE DÉPARTEMENTALE OFFICIELLE ===\n{vig.get('day_title', '')}\n{vig['formatted']}"
     except Exception:
         pass
-    return "Vigilance verte ou jaune sur la majorité du territoire national. Chaleur de saison sur la moitié nord et plus marquée sur les régions du sud."
+    return "Aucune donnée de vigilance particulière disponible."
+
+
+def get_client_region_key(client_name):
+    """Return canonical region key ('' for national) for CSV/map lookup based on client name."""
+    c_clean = (client_name or "").strip().upper()
+    if "EUROPE" in c_clean or "NATIONAL" in c_clean:
+        return ""
+    if any(k in c_clean for k in ["NORD", "RADIO 6", "MONA", "HDF"]):
+        return "hdf"
+    if "ROCHELLE" in c_clean or "NAQ" in c_clean:
+        return "naq"
+    if "NORMANDIE" in c_clean:
+        return "normandie"
+    if "AUVERGNE" in c_clean or "RHONE" in c_clean or "ARA" in c_clean:
+        return "ara"
+    if "BOURGOGNE" in c_clean or "FRANCHE" in c_clean:
+        return "bfc"
+    if "BRETAGNE" in c_clean:
+        return "bretagne"
+    if "CENTRE" in c_clean:
+        return "cvl"
+    if "CORSE" in c_clean:
+        return "corse"
+    if "GRAND EST" in c_clean:
+        return "grand-est"
+    if "ILE-DE-FRANCE" in c_clean or "ÎLE-DE-FRANCE" in c_clean:
+        return "ile-de-france"
+    if "OCCITANIE" in c_clean:
+        return "occitanie"
+    if "PAYS DE LA LOIRE" in c_clean:
+        return "pdl"
+    if "PROVENCE" in c_clean or "AZUR" in c_clean or "PACA" in c_clean:
+        return "paca"
+    return ""
 
 
 def get_client_region_prefix(client_name):
     """Determine region prefix for map image lookup based on client name."""
-    c_clean = client_name.strip().upper()
-    if "EUROPE" in c_clean:
-        return ""
-    elif any(k in c_clean for k in ["NORD", "RADIO 6", "MONA"]):
-        return "hdf_"
-    elif "ROCHELLE" in c_clean:
-        return "naq_"
-    elif "NORMANDIE" in c_clean:
-        return "normandie_"
-    return ""
+    rk = get_client_region_key(client_name)
+    return f"{rk}_" if rk else ""
 
 
 def generate_bulletin_texts(client_name, cities, day_offset, images=None):
-    """Generate rich AI forecast texts using OpenRouter / Vision multimodal models, with bulletproof deterministic fallback."""
-    local_fallback = generate_local_fallback_texts(client_name, cities, day_offset)
+    """Generate rich AI forecast texts using OpenRouter / Vision multimodal models, with deterministic fallback."""
+    region_key = get_client_region_key(client_name)
+    print(f"Fetching weather data for AI generation ({client_name}, zone={region_key or 'france_pictos'}, offset={day_offset})...")
+    structs_by_day = {
+        k: fetch_weather_struct(cities, day_offset + k, region_key=region_key)
+        for k in range(5)
+    }
+    local_fallback = generate_local_fallback_texts(
+        client_name, cities, day_offset, region_key=region_key, structs_by_day=structs_by_day
+    )
 
     api_key = get_api_key()
     if not api_key:
-        print("Notice: No OPENROUTER_API_KEY found — using bulletproof local deterministic fallback.")
+        print("Notice: No OPENROUTER_API_KEY found — using local deterministic fallback.")
         return local_fallback
 
     # Automatic Vision Mode image discovery if not passed directly
     vision_images = images
     if not vision_images and os.environ.get("VISION_MODE", "true").lower() in ["true", "1", "yes"]:
-        project_root = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-        maps_dir = os.path.abspath(os.path.join(project_root, "..", "cartes_alertes"))
-        if not os.path.exists(maps_dir):
-            maps_dir = os.path.expanduser(r"~\Desktop\cartes_alertes")
-            
+        maps_dir = get_cartes_dir()
         reg_prefix = get_client_region_prefix(client_name)
         img_m_path = os.path.join(maps_dir, f"carte_{reg_prefix}J{day_offset}_matin.jpg")
         img_a_path = os.path.join(maps_dir, f"carte_{reg_prefix}J{day_offset}_apresmidi.jpg")
@@ -758,7 +1165,7 @@ def generate_bulletin_texts(client_name, cities, day_offset, images=None):
     candidate_ref_paths = [
         os.path.join(project_root, "meteo_cnews_2", "pictogramme", "planche_reference_pictos.jpg"),
         os.path.join(project_root, "..", "meteo_cnews_2", "pictogramme", "planche_reference_pictos.jpg"),
-        os.path.expanduser(r"~\Documents\METEO_CLIMAT\meteo-kappa\meteo_cnews_2\pictogramme\planche_reference_pictos.jpg")
+        os.path.join(os.path.expanduser("~"), "Documents", "METEO_CLIMAT", "meteo-kappa", "meteo_cnews_2", "pictogramme", "planche_reference_pictos.jpg"),
     ]
     for p_ref in candidate_ref_paths:
         if os.path.exists(p_ref):
@@ -771,45 +1178,25 @@ def generate_bulletin_texts(client_name, cities, day_offset, images=None):
             except Exception as e_ref:
                 print(f"Warning: Could not read picto reference board: {e_ref}")
 
-    try:
-        from zoneinfo import ZoneInfo
-    except ImportError:
-        try:
-            from backports.zoneinfo import ZoneInfo
-        except ImportError:
-            ZoneInfo = None
-
-    if ZoneInfo:
-        PARIS_TZ = ZoneInfo("Europe/Paris")
-        today = datetime.datetime.now(PARIS_TZ).date()
-    else:
-        today = datetime.date.today()
-
+    today = paris_today()
     d1 = today + datetime.timedelta(days=day_offset)
     d2 = today + datetime.timedelta(days=day_offset + 1)
     d3 = today + datetime.timedelta(days=day_offset + 2)
     d4 = today + datetime.timedelta(days=day_offset + 3)
     d5 = today + datetime.timedelta(days=day_offset + 4)
-    d6 = today + datetime.timedelta(days=day_offset + 5)
-    d7 = today + datetime.timedelta(days=day_offset + 6)
 
     date_j1 = french_date(d1, include_year=True)
     date_j2 = french_date(d2, include_year=False)
     date_j3 = french_date(d3, include_year=False)
     date_j4 = french_date(d4, include_year=False)
     date_j5 = french_date(d5, include_year=False)
-    date_j6 = french_date(d6, include_year=False)
-    date_j7 = french_date(d7, include_year=False)
 
-    print(f"Fetching weather data for AI generation ({client_name}, offset={day_offset})...")
-    j1_data = fetch_raw_weather(cities, day_offset)
-    j2_data = fetch_raw_weather(cities, day_offset + 1)
-    j3_data = fetch_raw_weather(cities, day_offset + 2)
-    j4_data = fetch_raw_weather(cities, day_offset + 3)
-    j5_data = fetch_raw_weather(cities, day_offset + 4)
+    j1_data = format_raw_weather_from_struct(structs_by_day[0])
+    j2_data = format_raw_weather_from_struct(structs_by_day[1])
+    j3_data = format_raw_weather_from_struct(structs_by_day[2])
+    j4_data = format_raw_weather_from_struct(structs_by_day[3])
+    j5_data = format_raw_weather_from_struct(structs_by_day[4])
     vig_context = fetch_vigilance_and_national_context(day_offset)
-
-    local_fallback = generate_local_fallback_texts(client_name, cities, day_offset)
 
     picto_guide = """RÉFÉRENTIEL OFFICIEL DES 13 PICTOGRAMMES (BANQUE OFFICIELLE METEO-KAPPA) :
   1. "P1 (soleil).png" : Grand soleil éclatant jaune d'or sur fond bleu, sans aucun nuage. -> Temps ensoleillé franc, ciel bleu.
@@ -979,17 +1366,12 @@ Liste des villes visibles, accompagnées de leur code pictogramme et de sa signi
 <texte_matin>
 Commentaire météorologique complet de la matinée, entre 150 et 180 mots, dans un style de présentateur météo professionnel.
 </texte_matin>"""
-        try:
-            print(f"[{client_name}] Calling Gemini Flash for J1 Morning map...")
-            imgs_m1 = [ref_board_b64, img_m1] if ref_board_b64 else [img_m1]
-            res_m1 = call_openrouter(api_key, prompt_m1, images=imgs_m1)
-            recon_m1 = extract_xml_tag(res_m1, "reconnaissance_matin")
-            summaryMorning = extract_xml_tag(res_m1, "texte_matin")
-            recon_lines.append(f"CARTE 1 — {FRENCH_WEEKDAYS[d1.weekday()].upper()} MATIN ({date_j1}) :\n{recon_m1}")
-        except Exception as e:
-            print(f"Error calling AI for Morning 1: {e}")
-            summaryMorning = local_fallback["summaryMorning"]
-            recon_lines.append(f"CARTE 1 — {FRENCH_WEEKDAYS[d1.weekday()].upper()} MATIN ({date_j1}) :\n(Échec analyse IA)")
+        imgs_m1 = [ref_board_b64, img_m1] if ref_board_b64 else [img_m1]
+        summaryMorning = _run_vision_call(
+            api_key, client_name, "J1 Morning map", prompt_m1, imgs_m1,
+            "reconnaissance_matin", "texte_matin", local_fallback["summaryMorning"],
+            f"CARTE 1 — {FRENCH_WEEKDAYS[d1.weekday()].upper()} MATIN ({date_j1})", recon_lines,
+        )
     else:
         summaryMorning = local_fallback["summaryMorning"]
         recon_lines.append(f"CARTE 1 — {FRENCH_WEEKDAYS[d1.weekday()].upper()} MATIN ({date_j1}) :\n(Carte absente)")
@@ -1103,17 +1485,12 @@ Liste des villes visibles, accompagnées de leur code pictogramme et de sa signi
 <texte_apresmidi>
 Commentaire météorologique complet de l'après-midi, entre 150 et 180 mots, dans un style de présentateur météo professionnel.
 </texte_apresmidi>"""
-        try:
-            print(f"[{client_name}] Calling Gemini Flash for J1 Afternoon map...")
-            imgs_a1 = [ref_board_b64, img_a1] if ref_board_b64 else [img_a1]
-            res_a1 = call_openrouter(api_key, prompt_a1, images=imgs_a1)
-            recon_a1 = extract_xml_tag(res_a1, "reconnaissance_apresmidi")
-            summaryAfternoon = extract_xml_tag(res_a1, "texte_apresmidi")
-            recon_lines.append(f"CARTE 2 — {FRENCH_WEEKDAYS[d1.weekday()].upper()} APRÈS-MIDI ({date_j1}) :\n{recon_a1}")
-        except Exception as e:
-            print(f"Error calling AI for Afternoon 1: {e}")
-            summaryAfternoon = local_fallback["summaryAfternoon"]
-            recon_lines.append(f"CARTE 2 — {FRENCH_WEEKDAYS[d1.weekday()].upper()} APRÈS-MIDI ({date_j1}) :\n(Échec analyse IA)")
+        imgs_a1 = [ref_board_b64, img_a1] if ref_board_b64 else [img_a1]
+        summaryAfternoon = _run_vision_call(
+            api_key, client_name, "J1 Afternoon map", prompt_a1, imgs_a1,
+            "reconnaissance_apresmidi", "texte_apresmidi", local_fallback["summaryAfternoon"],
+            f"CARTE 2 — {FRENCH_WEEKDAYS[d1.weekday()].upper()} APRÈS-MIDI ({date_j1})", recon_lines,
+        )
     else:
         summaryAfternoon = local_fallback["summaryAfternoon"]
         recon_lines.append(f"CARTE 2 — {FRENCH_WEEKDAYS[d1.weekday()].upper()} APRÈS-MIDI ({date_j1}) :\n(Carte absente)")
@@ -1155,6 +1532,7 @@ La carte météo (Image 2), interprétée exclusivement à l'aide du référenti
 
 - Entre 120 et 150 mots pour le commentaire.
 - Ton naturel, fluide et professionnel.
+- Aucune salutation, aucune adresse directe au public (pas de "vous"), aucun conseil et aucune mention de nom de radio.
 
 ## FORMAT DE SORTIE OBLIGATOIRE
 
@@ -1165,17 +1543,12 @@ Liste des villes visibles et leurs pictogrammes.
 <texte_matin2>
 Commentaire météorologique complet de la matinée J2 (120 à 150 mots).
 </texte_matin2>"""
-        try:
-            print(f"[{client_name}] Calling Gemini Flash for J2 Morning map...")
-            imgs_m2 = [ref_board_b64, img_m2] if ref_board_b64 else [img_m2]
-            res_m2 = call_openrouter(api_key, prompt_m2, images=imgs_m2)
-            recon_m2 = extract_xml_tag(res_m2, "reconnaissance_matin2")
-            summaryMorning2 = extract_xml_tag(res_m2, "texte_matin2")
-            recon_lines.append(f"CARTE 3 — {FRENCH_WEEKDAYS[d2.weekday()].upper()} MATIN ({date_j2}) :\n{recon_m2}")
-        except Exception as e:
-            print(f"Error calling AI for Morning 2: {e}")
-            summaryMorning2 = local_fallback["summaryMorning2"]
-            recon_lines.append(f"CARTE 3 — {FRENCH_WEEKDAYS[d2.weekday()].upper()} MATIN ({date_j2}) :\n(Échec analyse IA)")
+        imgs_m2 = [ref_board_b64, img_m2] if ref_board_b64 else [img_m2]
+        summaryMorning2 = _run_vision_call(
+            api_key, client_name, "J2 Morning map", prompt_m2, imgs_m2,
+            "reconnaissance_matin2", "texte_matin2", local_fallback["summaryMorning2"],
+            f"CARTE 3 — {FRENCH_WEEKDAYS[d2.weekday()].upper()} MATIN ({date_j2})", recon_lines,
+        )
     else:
         summaryMorning2 = local_fallback["summaryMorning2"]
         recon_lines.append(f"CARTE 3 — {FRENCH_WEEKDAYS[d2.weekday()].upper()} MATIN ({date_j2}) :\n(Carte absente)")
@@ -1211,6 +1584,7 @@ Référentiel :
 
 - Entre 120 et 150 mots pour le commentaire.
 - Ton naturel, fluide et professionnel.
+- Aucune salutation, aucune adresse directe au public (pas de "vous"), aucun conseil et aucune mention de nom de radio.
 
 ## FORMAT DE SORTIE OBLIGATOIRE
 
@@ -1221,17 +1595,12 @@ Liste des villes visibles et leurs pictogrammes.
 <texte_apresmidi2>
 Commentaire météorologique complet de l'après-midi J2 (120 à 150 mots).
 </texte_apresmidi2>"""
-        try:
-            print(f"[{client_name}] Calling Gemini Flash for J2 Afternoon map...")
-            imgs_a2 = [ref_board_b64, img_a2] if ref_board_b64 else [img_a2]
-            res_a2 = call_openrouter(api_key, prompt_a2, images=imgs_a2)
-            recon_a2 = extract_xml_tag(res_a2, "reconnaissance_apresmidi2")
-            summaryAfternoon2 = extract_xml_tag(res_a2, "texte_apresmidi2")
-            recon_lines.append(f"CARTE 4 — {FRENCH_WEEKDAYS[d2.weekday()].upper()} APRÈS-MIDI ({date_j2}) :\n{recon_a2}")
-        except Exception as e:
-            print(f"Error calling AI for Afternoon 2: {e}")
-            summaryAfternoon2 = local_fallback["summaryAfternoon2"]
-            recon_lines.append(f"CARTE 4 — {FRENCH_WEEKDAYS[d2.weekday()].upper()} APRÈS-MIDI ({date_j2}) :\n(Échec analyse IA)")
+        imgs_a2 = [ref_board_b64, img_a2] if ref_board_b64 else [img_a2]
+        summaryAfternoon2 = _run_vision_call(
+            api_key, client_name, "J2 Afternoon map", prompt_a2, imgs_a2,
+            "reconnaissance_apresmidi2", "texte_apresmidi2", local_fallback["summaryAfternoon2"],
+            f"CARTE 4 — {FRENCH_WEEKDAYS[d2.weekday()].upper()} APRÈS-MIDI ({date_j2})", recon_lines,
+        )
     else:
         summaryAfternoon2 = local_fallback["summaryAfternoon2"]
         recon_lines.append(f"CARTE 4 — {FRENCH_WEEKDAYS[d2.weekday()].upper()} APRÈS-MIDI ({date_j2}) :\n(Carte absente)")
@@ -1275,6 +1644,9 @@ Période de tendance : {date_j3} au {date_j5}
 Matinée : {summaryMorning}
 
 Après-midi : {summaryAfternoon}
+
+Données prévisionnelles officielles J1 :
+{j1_data}
 
 ### Prévisions du Jour 2
 
@@ -1550,7 +1922,7 @@ TITRE EN MAJUSCULES
 Accroche courte de la tendance à trois jours.
 </forecastLancement>"""
     try:
-        print(f"[{client_name}] Calling Gemini Flash for final synthesis...")
+        print(f"[{client_name}] Calling Synthesis AI ({OPENROUTER_MODEL}) for final synthesis...")
         res_syn = call_openrouter(api_key, prompt_syn)
         todaySummary = extract_xml_tag(res_syn, "todaySummary")
         forecastRaw = extract_xml_tag(res_syn, "forecastRaw")
@@ -1604,13 +1976,18 @@ Accroche courte de la tendance à trois jours.
         r"RADIO\s*ICI\s+GRAND\s+EST", r"RADIO\s*ICI\s+ÎLE-DE-FRANCE",
         r"RADIO\s*ICI\s+OCCITANIE", r"RADIO\s*ICI\s+PAYS\s+DE\s+LA\s+LOIRE",
         r"RADIO\s*ICI\s+PROVENCE-ALPES-CÔTE\s+D'AZUR",
-        r"BULLETIN\s+EUROPE1\s+à\s+6h", r"BULLETIN\s+EUROPE1",
         r"RADIO\s+6", r"MONA\s+FM",
     ]
+    national_patterns = [
+        r"BULLETIN\s+EUROPE1\s+à\s+6h", r"BULLETIN\s+EUROPE1",
+    ]
+    station_patterns = [p for p in station_patterns if p not in national_patterns]
     for k in result.keys():
         if result[k] and isinstance(result[k], str):
             text = result[k]
             # Purge des noms de stations/clients administratifs
+            for npat in national_patterns:
+                text = re.sub(npat, "le pays", text, flags=re.IGNORECASE)
             for spat in station_patterns:
                 text = re.sub(spat, "la région", text, flags=re.IGNORECASE)
             text = re.sub(r"sur\s+l'ensemble\s+de\s+la\s+zone\s+la\s+région", "sur la région", text, flags=re.IGNORECASE)

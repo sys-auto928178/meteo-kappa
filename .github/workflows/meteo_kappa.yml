@@ -11,6 +11,13 @@ on:
 permissions:
   contents: write
 
+env:
+  TZ: Europe/Paris
+
+concurrency:
+  group: meteo-kappa-pipeline
+  cancel-in-progress: false
+
 jobs:
   run-cartes-kappa:
     runs-on: ubuntu-latest
@@ -35,9 +42,15 @@ jobs:
           playwright install chromium
 
       - name: Enregistrer le mode de test
+        env:
+          TRIGGERED_BY_INPUT: ${{ github.event.inputs.triggered_by || 'gregory' }}
         run: |
-          echo "${{ github.event.inputs.triggered_by }}" > cnews/triggered_by.txt
-          echo "${{ github.event.inputs.triggered_by == 'patrick' && 'false' || 'true' }}" > cnews/test_mode.txt
+          printf '%s\n' "$TRIGGERED_BY_INPUT" > cnews/triggered_by.txt
+          if [ "$TRIGGERED_BY_INPUT" = "patrick" ]; then
+            echo "false" > cnews/test_mode.txt
+          else
+            echo "true" > cnews/test_mode.txt
+          fi
 
       - name: Lancer la génération des cartes et de la structure du programme
         env:
@@ -55,5 +68,7 @@ jobs:
           git add -f cartes_alertes/*.jpg || echo "Aucune carte jpg à ajouter"
           git add -f cartes_alertes/*.csv || echo "Aucun CSV MF à ajouter"
           git commit -m "Mise à jour automatique des cartes et données Kappa [GHA]" || echo "Aucune modification à commiter"
-          git pull --rebase -X ours origin main || git push origin main --force
+          git checkout -- .
+          git clean -fd
+          git pull --rebase origin main
           git push origin main
