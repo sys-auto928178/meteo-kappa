@@ -363,6 +363,7 @@ def build_openmeteo_mock(mf_data, start_tomorrow=False, om_gusts=None):
     hourly_wc = []
     hourly_ws = []
     hourly_wg = []
+    hourly_wdir = []
     hourly_precip = []
     hourly_clouds = []
     
@@ -391,9 +392,12 @@ def build_openmeteo_mock(mf_data, start_tomorrow=False, om_gusts=None):
         if match_item:
             hourly_temp.append(match_item.get('T', 15))
             hourly_wc.append(map_mf_icon(match_item.get('weather_icon', 'p1j')))
-            hourly_ws.append(match_item.get('wind_speed', 0))
-            # ponytail: gust overridden by Open-Meteo below if available
-            hourly_wg.append(match_item.get('wind_speed_gust', 0))
+            ws_ms = float(match_item.get('wind_speed') or 0)
+            wg_ms = float(match_item.get('wind_speed_gust') or 0)
+            hourly_ws.append(round(ws_ms * 3.6, 1))
+            hourly_wg.append(round(wg_ms * 3.6, 1))
+            wdir_raw = match_item.get('wind_direction')
+            hourly_wdir.append(int(round(float(wdir_raw))) if wdir_raw is not None else 180)
             hourly_precip.append(match_item.get('rain_1h', 0) or 0)
             hourly_clouds.append(match_item.get('total_cloud_cover', 0) or 0)
         else:
@@ -420,8 +424,9 @@ def build_openmeteo_mock(mf_data, start_tomorrow=False, om_gusts=None):
                 
             hourly_temp.append(round(est_temp, 1))
             hourly_wc.append(map_mf_icon(daily_icon))
-            hourly_ws.append(5)
-            hourly_wg.append(0)  # will be replaced by Open-Meteo below
+            hourly_ws.append(10.0)
+            hourly_wg.append(0.0)
+            hourly_wdir.append(180)
             hourly_precip.append(0)
             hourly_clouds.append(0)
             
@@ -475,11 +480,11 @@ def build_openmeteo_mock(mf_data, start_tomorrow=False, om_gusts=None):
             "temperature_2m": hourly_temp,
             "weathercode": hourly_wc,
             "windspeed_10m": hourly_ws,
-            "wind_gusts_10m": om_gusts if om_gusts else hourly_wg,
+            "wind_gusts_10m": hourly_wg,
             "precipitation": hourly_precip,
             "relativehumidity_2m": [50] * 192,
             "pressure_msl": [1013] * 192,
-            "winddirection_10m": [180] * 192,
+            "winddirection_10m": hourly_wdir,
             "cloud_cover": hourly_clouds,
             "cloud_cover_low": [0] * 192,
             "cloud_cover_mid": [0] * 192,
@@ -630,13 +635,7 @@ def main():
     eph_city = ZONE_EPHEMERIS_CITY.get(zone_key, {"name": "Paris", "lat": 48.8566, "lon": 2.3522})
     eph_in_list = any(abs(c.get('lat', 0) - eph_city['lat']) < 0.05 and abs(c.get('lon', 0) - eph_city['lon']) < 0.05 for c in cities_list)
 
-    # Pre-fetch all gusts in a single batch request
-    all_cities_for_gusts = list(cities_list)
-    if not eph_in_list:
-        all_cities_for_gusts.append(eph_city)
-    all_gusts = fetch_all_openmeteo_gusts(all_cities_for_gusts, start_tomorrow=start_tomorrow)
-
-    # Fetch forecasts for all zone cities
+    # Fetch forecasts for all zone cities (100% Météo-France Token 0)
     print(f"Fetching Météo-France forecasts for {len(cities_list)} cities...")
     weather_data_list = []
     
@@ -644,12 +643,8 @@ def main():
         print(f" [{i+1}/{len(cities_list)}] {city['name']}...")
         mf_json = fetch_city_forecast(token, city['lat'], city['lon'])
         
-        # Read pre-fetched gusts from batch map
-        key = f"{round(float(city['lat']), 2)}_{round(float(city['lon']), 2)}"
-        om_gusts = all_gusts.get(key)
-        
         if mf_json:
-            mock = build_openmeteo_mock(mf_json, start_tomorrow=start_tomorrow, om_gusts=om_gusts)
+            mock = build_openmeteo_mock(mf_json, start_tomorrow=start_tomorrow, om_gusts=None)
             if mock:
                 weather_data_list.append(mock)
             else:
@@ -663,10 +658,7 @@ def main():
         print(f" [0/{len(cities_list)}] {eph_city['name']} (éphéméride)...")
         eph_mf = fetch_city_forecast(token, eph_city['lat'], eph_city['lon'])
         
-        key = f"{round(float(eph_city['lat']), 2)}_{round(float(eph_city['lon']), 2)}"
-        eph_gusts = all_gusts.get(key)
-        
-        eph_mock = build_openmeteo_mock(eph_mf, start_tomorrow=start_tomorrow, om_gusts=eph_gusts) if eph_mf else None
+        eph_mock = build_openmeteo_mock(eph_mf, start_tomorrow=start_tomorrow, om_gusts=None) if eph_mf else None
         if eph_mock:
             eph_mock['ephemeris_city'] = eph_city['name']
             # Append at end so indices 0..len(cities_list)-1 stay strictly aligned with cities_list
@@ -734,7 +726,7 @@ def main():
     try:
         with open(hourly_csv_path, "w", newline="", encoding="utf-8-sig") as f_csv:
             writer = csv.writer(f_csv, delimiter=";")
-            writer.writerow(["Ville", "Latitude", "Longitude", "Date", "Heure", "temperature_2m", "weathercode", "Temps_Label", "windspeed_10m", "wind_gusts_10m", "precipitation"])
+            writer.writerow(["Ville", "Latitude", "Longitude", "Date", "Heure", "temperature_2m", "weathercode", "Temps_Label", "windspeed_10m", "wind_gusts_10m", "precipitation", "winddirection_10m"])
             for idx, city in enumerate(cities_list):
                 mock = weather_data_list[idx]
                 if not mock:
@@ -745,6 +737,7 @@ def main():
                     date_fmt = dt_obj.strftime("%d/%m/%Y")
                     time_fmt = dt_obj.strftime("%H:%M")
                     code = mock["hourly"]["weathercode"][h]
+                    wdir = mock["hourly"].get("winddirection_10m", [180]*192)[h]
                     writer.writerow([
                         city["name"],
                         city["lat"],
@@ -756,7 +749,8 @@ def main():
                         cat_labels.get(code, "SOLEIL"),
                         mock["hourly"]["windspeed_10m"][h],
                         mock["hourly"]["wind_gusts_10m"][h],
-                        mock["hourly"]["precipitation"][h]
+                        mock["hourly"]["precipitation"][h],
+                        wdir,
                     ])
         try:
             shutil.copy(hourly_csv_path, hourly_csv_dest)

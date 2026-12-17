@@ -349,10 +349,14 @@ def main():
                         form["recordsRaw"] = ai_texts["recordsRaw"]
                         form["surveillanceItems"] = [{"id": "auto_records", "type": "text", "content": ai_texts["recordsRaw"]}]
             else:
-                # Mode skip-ai : synchroniser tout de même recordsRaw et surveillanceItems avec le calcul physique dynamique
+                # Mode skip-ai : synchroniser recordsRaw et surveillanceItems sur J1 uniquement (0 appel J2..J5)
                 try:
-                    from ai_helper import generate_local_fallback_texts, get_client_region_key
-                    fb = generate_local_fallback_texts(name, c.get("cities", []), args.day_offset, region_key=get_client_region_key(name))
+                    from ai_helper import fetch_weather_struct, generate_local_fallback_texts, get_client_region_key
+                    rk = get_client_region_key(name)
+                    j1_st = fetch_weather_struct(c.get("cities", []), args.day_offset, region_key=rk)
+                    fb = generate_local_fallback_texts(
+                        name, c.get("cities", []), args.day_offset, region_key=rk, structs_by_day={0: j1_st}
+                    )
                     if fb and fb.get("recordsRaw"):
                         form["recordsRaw"] = fb["recordsRaw"]
                         form["surveillanceItems"] = [{"id": "auto_records", "type": "text", "content": fb["recordsRaw"]}]

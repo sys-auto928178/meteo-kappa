@@ -40,11 +40,59 @@ OPENROUTER_VISION_FALLBACKS = [
 ]
 OPENROUTER_API_URL = "https://openrouter.ai/api/v1/chat/completions"
 
+_MF_TOKEN = None
+_MF_CITY_CACHE = {}  # coord_key -> {date_str: dict}
+_MF_CSV_CACHE = {}   # (csv_dir, region_key) -> mf_data dict
+
 MF_CAT_LABELS = {
     0: 'SOLEIL', 1: 'PEU NUAGEUX', 2: 'NUAGEUX', 3: 'TRÈS NUAGEUX',
     4: 'COUVERT', 5: 'SOLEIL VOILÉ', 6: 'AVERSES', 7: 'PLUIE FAIBLE',
     8: 'PLUIE FORTE', 9: 'NEIGE', 10: 'ORAGEUX', 11: 'ORAGES & GRÊLE', 12: 'BROUILLARD'
 }
+
+def _rot13(s):
+    return s.translate(str.maketrans(
+        'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz',
+        'NOPQRSTUVWXYZABCDEFGHIJKLMnopqrstuvwxyzabcdefghijklm'
+    ))
+
+
+def _get_mf_token(force_refresh=False):
+    """Retrieve and cache Météo-France Token 0 (mfsession cookie rot13)."""
+    global _MF_TOKEN
+    if _MF_TOKEN and not force_refresh:
+        return _MF_TOKEN
+    import urllib.parse
+    for url in ("https://vigilance.meteofrance.fr/fr", "https://meteofrance.com"):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"})
+            with urllib.request.urlopen(req, timeout=12) as resp:
+                for cookie_hdr in resp.headers.get_all("Set-Cookie") or []:
+                    m = re.search(r"mfsession=([^;]+)", cookie_hdr)
+                    if m:
+                        _MF_TOKEN = _rot13(urllib.parse.unquote(m.group(1)))
+                        return _MF_TOKEN
+        except Exception:
+            pass
+    return None
+
+
+def _map_mf_icon(icon):
+    """Map Météo-France weather_icon code (p1..p30) to internal 0..12 code."""
+    if not icon:
+        return 0
+    icon = str(icon).lower().strip()
+    icon_prefix = icon[:-1] if (icon.endswith("j") or icon.endswith("n")) else icon
+    mapping = {
+        'p1': 0, 'p1bis': 1, 'p2': 2, 'p3': 2, 'p4': 5, 'p5': 3, 'p6': 4, 'p6bis': 12,
+        'p7': 6, 'p8': 7, 'p9': 8, 'p10': 7, 'p11': 6, 'p12': 6, 'p12bis': 6,
+        'p13': 6, 'p14': 7, 'p14bis': 6, 'p15': 12, 'p16': 12, 'p16bis': 10, 'p17': 12,
+        'p18': 9, 'p19': 9, 'p20': 9, 'p21': 9, 'p22': 9, 'p23': 9,
+        'p26': 10, 'p27': 10, 'p28': 10, 'p29': 10, 'p30': 10,
+    }
+    if icon_prefix in mapping:
+        return mapping[icon_prefix]
+    return mapping.get(icon_prefix.replace("bis", ""), 0)
 
 try:
     from zoneinfo import ZoneInfo
@@ -115,9 +163,9 @@ def _compute_window_mf_code(codes):
 
 
 def _load_hourly_windows(csv_dir, hourly_files):
-    """Compute morning (08-10h) and afternoon (14-16h) MF sky codes per city/coord & date."""
+    """Aggregate morning/afternoon MF sky codes plus wind, gusts, direction and rain from hourly CSVs."""
     import csv
-    hourly_buckets = {}  # (key, date_str) -> {"morning": [], "afternoon": []}
+    hourly_buckets = {}  # (key, date_str) -> {"morning": [], "afternoon": [], "winds": [], "gusts": [], "dirs": [], "rains": [], "has_wdir": False}
     for fname in hourly_files:
         fpath = os.path.join(csv_dir, fname)
         if not os.path.exists(fpath):
@@ -125,6 +173,7 @@ def _load_hourly_windows(csv_dir, hourly_files):
         try:
             with open(fpath, "r", encoding="utf-8-sig") as f:
                 reader = csv.DictReader(f, delimiter=";")
+                has_wdir_col = bool(reader.fieldnames and "winddirection_10m" in reader.fieldnames)
                 for row in reader:
                     date_str = (row.get("Date") or "").strip()
                     heure = (row.get("Heure") or "").strip()
@@ -135,12 +184,6 @@ def _load_hourly_windows(csv_dir, hourly_files):
                         code = int(row.get("weathercode", 0))
                     except (ValueError, TypeError):
                         continue
-                    if hour in (8, 9, 10):
-                        period = "morning"
-                    elif hour in (14, 15, 16):
-                        period = "afternoon"
-                    else:
-                        continue
                     cname = normalize_city(row.get("Ville", ""))
                     try:
                         lat_val = float(row.get("Latitude", 0))
@@ -148,24 +191,67 @@ def _load_hourly_windows(csv_dir, hourly_files):
                         coord_key = f"{round(lat_val, 2)}_{round(lon_val, 2)}"
                     except (ValueError, TypeError):
                         coord_key = None
+
+                    ws = row.get("windspeed_10m")
+                    wg = row.get("wind_gusts_10m")
+                    pr = row.get("precipitation")
+                    wd = row.get("winddirection_10m") if has_wdir_col else None
                     for k in (coord_key, cname):
-                        if k:
-                            b = hourly_buckets.setdefault((k, date_str), {"morning": [], "afternoon": []})
-                            b[period].append(code)
+                        if not k:
+                            continue
+                        b = hourly_buckets.setdefault((k, date_str), {
+                            "morning": [], "afternoon": [], "winds": [], "gusts": [], "dirs": [], "rains": [], "has_wdir": False
+                        })
+                        if hour in (8, 9, 10):
+                            b["morning"].append(code)
+                        elif hour in (14, 15, 16):
+                            b["afternoon"].append(code)
+                        if has_wdir_col:
+                            b["has_wdir"] = True
+                        try:
+                            if ws not in (None, ""):
+                                b["winds"].append(float(ws))
+                            if wg not in (None, ""):
+                                b["gusts"].append(float(wg))
+                            if pr not in (None, ""):
+                                b["rains"].append(float(pr))
+                            if wd not in (None, ""):
+                                b["dirs"].append((float(ws or 0), float(wd)))
+                        except (ValueError, TypeError):
+                            pass
         except Exception:
             pass
     windows = {}
     for key_pair, buckets in hourly_buckets.items():
         m_code = _compute_window_mf_code(buckets["morning"])
         a_code = _compute_window_mf_code(buckets["afternoon"])
-        windows[key_pair] = (m_code, a_code)
+        wind_max = int(round(max(buckets["winds"]) / 5.0) * 5) if buckets["winds"] else None
+        gust_max = int(round(max(buckets["gusts"]) / 5.0) * 5) if buckets["gusts"] else None
+        rain_sum = round(sum(buckets["rains"]), 1) if buckets["rains"] else None
+        wind_deg = None
+        if buckets["dirs"]:
+            # Direction at peak wind hour
+            wind_deg = max(buckets["dirs"], key=lambda x: x[0])[1]
+        windows[key_pair] = {
+            "m_code": m_code,
+            "a_code": a_code,
+            "wind": wind_max,
+            "gust": gust_max,
+            "rain": rain_sum,
+            "wind_deg": wind_deg,
+            "has_wdir": buckets["has_wdir"],
+        }
     return windows
 
 
 def read_meteofrance_local_data(region_key=None):
-    """Reads local Météo-France CSV files from cartes_alertes, prioritizing the client's zone & newest files."""
-    mf_data = {}
+    """Reads local Météo-France CSV files from cartes_alertes (cached in memory)."""
     csv_dir = get_cartes_dir()
+    cache_key = (csv_dir, region_key)
+    if cache_key in _MF_CSV_CACHE:
+        return _MF_CSV_CACHE[cache_key]
+
+    mf_data = {}
     if not os.path.exists(csv_dir):
         return mf_data
 
@@ -221,7 +307,9 @@ def read_meteofrance_local_data(region_key=None):
                     except (ValueError, TypeError):
                         continue
 
-                    m_code, a_code = hourly_windows.get((coord_key, date_str)) or hourly_windows.get((cname, date_str)) or (None, None)
+                    hw = hourly_windows.get((coord_key, date_str)) or hourly_windows.get((cname, date_str)) or {}
+                    m_code = hw.get("m_code")
+                    a_code = hw.get("a_code")
                     entry = {
                         "tmin": tmin,
                         "tmax": tmax,
@@ -231,13 +319,149 @@ def read_meteofrance_local_data(region_key=None):
                         "morning_label": MF_CAT_LABELS.get(m_code, "") if m_code is not None else "",
                         "afternoon_code": a_code,
                         "afternoon_label": MF_CAT_LABELS.get(a_code, "") if a_code is not None else "",
+                        "wind": hw.get("wind") if hw.get("has_wdir") else None,
+                        "gust": hw.get("gust") if hw.get("has_wdir") else None,
+                        "wind_deg": hw.get("wind_deg") if hw.get("has_wdir") else None,
+                        "rain": hw.get("rain") if hw.get("has_wdir") else None,
                     }
                     mf_data.setdefault(coord_key, {})[date_str] = entry
                     if cname:
                         mf_data.setdefault(cname, {})[date_str] = entry
         except Exception:
             pass
+    _MF_CSV_CACHE[cache_key] = mf_data
     return mf_data
+
+
+def _parse_mf_forecast_to_days(mf_json):
+    """Convert raw Météo-France Token 0 forecast JSON into {DD/MM/YYYY: day_dict} in Europe/Paris."""
+    import math
+    if not mf_json or "properties" not in mf_json:
+        return {}
+    prop = mf_json["properties"]
+    forecasts = prop.get("forecast", [])
+    daily_forecasts = prop.get("daily_forecast", [])
+    paris_tz = ZoneInfo("Europe/Paris") if ZoneInfo else None
+    utc_tz = ZoneInfo("UTC") if ZoneInfo else None
+
+    hourly_by_date = {}
+    for item in forecasts:
+        raw_time = item.get("time", "")
+        if not raw_time:
+            continue
+        is_utc = raw_time.endswith("Z")
+        try:
+            dt = datetime.datetime.fromisoformat(raw_time.replace("Z", "").split(".")[0])
+            if is_utc and utc_tz and paris_tz:
+                dt = dt.replace(tzinfo=utc_tz).astimezone(paris_tz).replace(tzinfo=None)
+        except Exception:
+            continue
+        date_str = dt.strftime("%d/%m/%Y")
+        bucket = hourly_by_date.setdefault(date_str, {
+            "morning": [], "afternoon": [], "noon_codes": [], "temps": [],
+            "winds": [], "gusts": [], "dirs": [], "rains": []
+        })
+        code = _map_mf_icon(item.get("weather_icon", "p1j"))
+        if dt.hour in (8, 9, 10):
+            bucket["morning"].append(code)
+        elif dt.hour in (14, 15, 16):
+            bucket["afternoon"].append(code)
+        if 11 <= dt.hour <= 13:
+            bucket["noon_codes"].append(code)
+        if item.get("T") is not None:
+            bucket["temps"].append(float(item["T"]))
+        ws_ms = float(item.get("wind_speed") or 0)
+        wg_ms = float(item.get("wind_speed_gust") or 0)
+        ws_kmh = ws_ms * 3.6
+        wg_kmh = wg_ms * 3.6
+        bucket["winds"].append(ws_kmh)
+        bucket["gusts"].append(wg_kmh)
+        if item.get("wind_direction") is not None:
+            bucket["dirs"].append((ws_kmh, float(item["wind_direction"])))
+        bucket["rains"].append(float(item.get("rain_1h") or 0))
+
+    days_map = {}
+    for df in daily_forecasts:
+        raw_d = df.get("time", "").split("T")[0]
+        if not raw_d:
+            continue
+        try:
+            dt_d = datetime.datetime.strptime(raw_d, "%Y-%m-%d")
+        except ValueError:
+            continue
+        date_str = dt_d.strftime("%d/%m/%Y")
+        hb = hourly_by_date.get(date_str, {})
+        tmin_val = df.get("T_min")
+        tmax_val = df.get("T_max")
+        if tmin_val is None and hb.get("temps"):
+            tmin_val = min(hb["temps"])
+        if tmax_val is None and hb.get("temps"):
+            tmax_val = max(hb["temps"])
+        if tmin_val is None or tmax_val is None:
+            continue
+        tmin = int(math.floor(float(tmin_val) + 0.5))
+        tmax = int(math.floor(float(tmax_val) + 0.5))
+        daily_code = _map_mf_icon(df.get("daily_weather_icon", "p1j"))
+        m_code = _compute_window_mf_code(hb.get("morning", []))
+        a_code = _compute_window_mf_code(hb.get("afternoon", []))
+        if m_code is None:
+            m_code = daily_code
+        if a_code is None:
+            a_code = daily_code
+        code = hb["noon_codes"][0] if hb.get("noon_codes") else daily_code
+        winds = hb.get("winds", [])
+        gusts = hb.get("gusts", [])
+        wind = int(round(max(winds) / 5.0) * 5) if winds else 15
+        gust = int(round(max(gusts) / 5.0) * 5) if gusts else 0
+        wind_deg = max(hb["dirs"], key=lambda x: x[0])[1] if hb.get("dirs") else None
+        p24 = df.get("total_precipitation_24h")
+        rain = round(float(p24), 1) if p24 is not None else round(sum(hb.get("rains", [])), 1)
+        t_sea = df.get("T_sea")
+        days_map[date_str] = {
+            "tmin": tmin,
+            "tmax": tmax,
+            "code": code,
+            "label": MF_CAT_LABELS.get(code, "SOLEIL"),
+            "morning_code": m_code,
+            "morning_label": MF_CAT_LABELS.get(m_code, ""),
+            "afternoon_code": a_code,
+            "afternoon_label": MF_CAT_LABELS.get(a_code, ""),
+            "wind": wind,
+            "gust": gust,
+            "wind_deg": wind_deg,
+            "rain": rain,
+            "t_sea": float(t_sea) if t_sea is not None else None,
+        }
+    return days_map
+
+
+def _fetch_mf_city_all_days(lat, lon):
+    """Fetch and cache all days for a location via Météo-France Token 0 API (zero Open-Meteo)."""
+    coord_key = f"{round(float(lat), 2)}_{round(float(lon), 2)}"
+    if coord_key in _MF_CITY_CACHE:
+        return _MF_CITY_CACHE[coord_key]
+    import time
+    for attempt in range(2):
+        token = _get_mf_token(force_refresh=(attempt > 0))
+        if not token:
+            continue
+        cb = int(time.time() * 1000)
+        url = f"https://rwg.meteofrance.com/internet2018client/2.0/forecast?lat={lat}&lon={lon}&token={token}&_={cb}"
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"})
+        try:
+            with urllib.request.urlopen(req, timeout=12) as resp:
+                mf_json = json.loads(resp.read().decode("utf-8"))
+            parsed = _parse_mf_forecast_to_days(mf_json)
+            if parsed:
+                _MF_CITY_CACHE[coord_key] = parsed
+                return parsed
+        except urllib.error.HTTPError as e:
+            if e.code in (401, 403) and attempt == 0:
+                continue
+        except Exception:
+            pass
+    _MF_CITY_CACHE[coord_key] = {}
+    return {}
 
 
 def _classify_code(code, source="wmo"):
@@ -286,7 +510,7 @@ def classify_weather(s):
 
 
 def fetch_weather_struct(cities, day_offset, region_key=None):
-    """Fetch real weather struct, prioritizing official Météo-France CSV data with fallback to Open-Meteo."""
+    """Fetch 100% Météo-France Token 0 weather struct (local CSVs first, cached MF Token 0 API for missing cities/wind)."""
     if not cities:
         return []
     selected = []
@@ -301,64 +525,37 @@ def fetch_weather_struct(cities, day_offset, region_key=None):
             selected.append(c)
     if not selected:
         return []
+
     mf_data = read_meteofrance_local_data(region_key=region_key)
-
-    lats = ",".join(str(c["lat"]) for c in selected)
-    lons = ",".join(str(c["lon"]) for c in selected)
-    url = (
-        f"https://api.open-meteo.com/v1/forecast"
-        f"?latitude={lats}&longitude={lons}"
-        f"&daily=temperature_2m_max,temperature_2m_min,wind_speed_10m_max,wind_gusts_10m_max,wind_direction_10m_dominant,weather_code,precipitation_sum"
-        f"&timezone=Europe/Paris&forecast_days=10"
-    )
-    results_list = []
-    import time
-    import math
-    data = None
-    for attempt in range(3):
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-            with urllib.request.urlopen(req, timeout=12) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
-            break
-        except Exception as e:
-            if attempt == 2:
-                print(f"Warning: Could not fetch Open-Meteo struct: {e}")
-            else:
-                print(f"  [open-meteo struct] Retry {attempt+1}/3 due to: {e}")
-                time.sleep(3)
-
     target_date = paris_today() + datetime.timedelta(days=day_offset)
     target_date_str = target_date.strftime("%d/%m/%Y")
-    om_results = (data if isinstance(data, list) else [data]) if data else []
+    results_list = []
 
-    for i, city in enumerate(selected):
+    for city in selected:
         cname = normalize_city(city["name"])
         try:
             lat_val = float(city["lat"])
             lon_val = float(city["lon"])
         except (ValueError, TypeError):
-            lat_val, lon_val = 0.0, 0.0
+            continue
         coord_key = f"{round(lat_val, 2)}_{round(lon_val, 2)}"
 
-        d = om_results[i].get("daily", {}) if i < len(om_results) and isinstance(om_results[i], dict) else {}
-
-        # Reset per-city fields so nothing leaks across iterations
-        label = ""
-        morning_code = None
-        morning_label = ""
-        afternoon_code = None
-        afternoon_label = ""
-        code_source = "wmo"
-        mf_item = None
-
+        csv_item = None
         if coord_key in mf_data and target_date_str in mf_data[coord_key]:
-            mf_item = mf_data[coord_key][target_date_str]
+            csv_item = mf_data[coord_key][target_date_str]
         elif cname in mf_data and target_date_str in mf_data[cname]:
-            mf_item = mf_data[cname][target_date_str]
-        else:
+            csv_item = mf_data[cname][target_date_str]
+
+        # If not in local CSV or missing wind/direction from CSV, query cached MF Token 0 API (once per city for all days)
+        api_item = None
+        if not csv_item or csv_item.get("wind") is None or csv_item.get("wind_deg") is None:
+            api_days = _fetch_mf_city_all_days(lat_val, lon_val)
+            api_item = api_days.get(target_date_str)
+
+        # Last-resort local CSV proximity match (<= ~15 km) if API unavailable
+        if not csv_item and not api_item:
             closest_mf = None
-            min_dist = 0.15  # ~15km radius tolerance
+            min_dist = 0.15
             for mf_key, dates in mf_data.items():
                 if "_" in mf_key and target_date_str in dates:
                     try:
@@ -370,66 +567,36 @@ def fetch_weather_struct(cities, day_offset, region_key=None):
                     except ValueError:
                         pass
             if closest_mf:
-                mf_item = mf_data[closest_mf][target_date_str]
+                csv_item = mf_data[closest_mf][target_date_str]
 
-        try:
-            if mf_item:
-                tmin = mf_item["tmin"]
-                tmax = mf_item["tmax"]
-                code = mf_item["code"]
-                label = mf_item.get("label", "")
-                morning_code = mf_item.get("morning_code")
-                morning_label = mf_item.get("morning_label", "")
-                afternoon_code = mf_item.get("afternoon_code")
-                afternoon_label = mf_item.get("afternoon_label", "")
-                code_source = "mf"
-            elif d:
-                tmin_raw = d.get("temperature_2m_min", [None] * 10)[day_offset]
-                tmax_raw = d.get("temperature_2m_max", [None] * 10)[day_offset]
-                if tmin_raw is None or tmax_raw is None:
-                    continue
-                tmin = int(math.floor(float(tmin_raw) + 0.5))
-                tmax = int(math.floor(float(tmax_raw) + 0.5))
-                wc_arr = d.get("weather_code") or d.get("weathercode") or [0] * 10
-                code = int(wc_arr[day_offset]) if len(wc_arr) > day_offset and wc_arr[day_offset] is not None else 0
-            else:
-                continue
+        base = csv_item or api_item
+        if not base:
+            continue
 
-            if d:
-                ws_arr = d.get("wind_speed_10m_max", [])
-                wind_raw = float(ws_arr[day_offset]) if len(ws_arr) > day_offset and ws_arr[day_offset] is not None else 15.0
-                wind = int(round(wind_raw / 5.0) * 5)
-                gust_arr = d.get("wind_gusts_10m_max", [])
-                if len(gust_arr) > day_offset and gust_arr[day_offset] is not None:
-                    gust_raw = float(gust_arr[day_offset])
-                else:
-                    gust_raw = wind_raw * 1.3
-                gust = int(round(gust_raw / 5.0) * 5)
-                dir_arr = d.get("wind_direction_10m_dominant", [])
-                wind_deg = dir_arr[day_offset] if len(dir_arr) > day_offset else None
-                rain_arr = d.get("precipitation_sum", [])
-                rain = round(float(rain_arr[day_offset] or 0.0), 1) if len(rain_arr) > day_offset else 0.0
-            else:
-                wind, gust, wind_deg, rain = 15, 20, None, 0.0
+        # Merge: CSV temperatures/pictos (exact map match) + MF Token 0 wind/gust/dir/rain/t_sea
+        wind = base.get("wind") if base.get("wind") is not None else (api_item.get("wind") if api_item else 15)
+        gust = base.get("gust") if base.get("gust") is not None else (api_item.get("gust") if api_item else 0)
+        wind_deg = base.get("wind_deg") if base.get("wind_deg") is not None else (api_item.get("wind_deg") if api_item else None)
+        rain = base.get("rain") if base.get("rain") is not None else (api_item.get("rain") if api_item else 0.0)
+        t_sea = api_item.get("t_sea") if api_item else None
 
-            results_list.append({
-                "city": city["name"],
-                "tmin": tmin,
-                "tmax": tmax,
-                "wind": wind,
-                "gust": gust,
-                "wind_deg": wind_deg,
-                "code": code,
-                "code_source": code_source,
-                "label": label,
-                "morning_code": morning_code,
-                "morning_label": morning_label,
-                "afternoon_code": afternoon_code,
-                "afternoon_label": afternoon_label,
-                "rain": rain,
-            })
-        except (IndexError, KeyError, TypeError, ValueError):
-            pass
+        results_list.append({
+            "city": city["name"],
+            "tmin": base["tmin"],
+            "tmax": base["tmax"],
+            "wind": wind if wind is not None else 15,
+            "gust": gust if gust is not None else 0,
+            "wind_deg": wind_deg,
+            "code": base["code"],
+            "code_source": "mf",
+            "label": base.get("label", ""),
+            "morning_code": base.get("morning_code"),
+            "morning_label": base.get("morning_label", ""),
+            "afternoon_code": base.get("afternoon_code"),
+            "afternoon_label": base.get("afternoon_label", ""),
+            "rain": rain if rain is not None else 0.0,
+            "t_sea": t_sea,
+        })
     return results_list
 
 
@@ -935,7 +1102,12 @@ def generate_local_fallback_texts(client_name, cities, day_offset, region_key=No
     coastal_min_t = min((s['tmin'] for s in j1_struct), default=8)
     month_j1 = d1.month
 
+    real_sea_vals = [s["t_sea"] for s in j1_struct if s.get("t_sea") is not None]
+    real_sea_temp = int(round(sum(real_sea_vals) / len(real_sea_vals))) if real_sea_vals else None
+
     def _water_temp(base_winter, base_spring, base_summer):
+        if real_sea_temp is not None:
+            return real_sea_temp
         if month_j1 in (12, 1, 2, 3):
             return base_winter
         if month_j1 in (4, 5, 10, 11):

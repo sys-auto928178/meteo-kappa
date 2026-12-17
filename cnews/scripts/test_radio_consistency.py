@@ -149,7 +149,37 @@ def test_bulletins_consistency():
         exp_src = f.read()
     assert r'r"~\Desktop' not in exp_src, "Chemin Windows littéral ~\\Desktop encore présent dans export_all_bulletins.py"
 
-    # 5. Vérification fetch_vigilance & fetch_marine (structure et routage)
+    # 5. Vérification 100% Météo-France Token 0 (zéro Open-Meteo dans ai_helper & main() cartes)
+    with open(os.path.join(scripts_dir, "ai_helper.py"), "r", encoding="utf-8") as f:
+        ai_src = f.read()
+    assert "api.open-meteo.com" not in ai_src, "Open-Meteo doit être complètement supprimé de ai_helper.py"
+    main_section = gmm_src.split("def main():", 1)[1]
+    assert "fetch_all_openmeteo_gusts" not in main_section, "main() de generate_meteofrance_maps.py ne doit plus appeler Open-Meteo"
+
+    sample_mf = {
+        "properties": {
+            "daily_forecast": [{
+                "time": "2026-12-18T00:00:00.000Z",
+                "T_min": 5.6,
+                "T_max": 11.4,
+                "T_sea": 10.2,
+                "total_precipitation_24h": 2.4,
+                "daily_weather_icon": "p2j",
+            }],
+            "forecast": [
+                {"time": "2026-12-18T08:00:00.000Z", "T": 6.0, "wind_speed": 5.0, "wind_speed_gust": 0, "wind_direction": 190, "rain_1h": 0, "weather_icon": "p2j"},
+                {"time": "2026-12-18T14:00:00.000Z", "T": 11.0, "wind_speed": 7.0, "wind_speed_gust": 15.0, "wind_direction": 210, "rain_1h": 1.2, "weather_icon": "p7j"},
+            ],
+        }
+    }
+    parsed = ai_helper._parse_mf_forecast_to_days(sample_mf)
+    d_item = parsed["18/12/2026"]
+    assert d_item["tmin"] == 6 and d_item["tmax"] == 11
+    assert d_item["wind"] == 25 and d_item["gust"] == 55  # 7 m/s=25.2 km/h->25, 15 m/s=54 km/h->55
+    assert d_item["wind_deg"] == 210.0 and d_item["t_sea"] == 10.2
+    assert d_item["morning_code"] == 2 and d_item["afternoon_code"] == 6
+
+    # 6. Vérification fetch_vigilance & fetch_marine (structure et routage)
     import fetch_vigilance
     t_res = fetch_vigilance.get_national_forecast_text()
     assert isinstance(t_res, tuple) and len(t_res) == 2, "get_national_forecast_text doit toujours retourner un tuple de 2"
@@ -159,7 +189,7 @@ def test_bulletins_consistency():
         "Europe 1 national ne doit pas recevoir de bulletin marin"
     )
 
-    print("✅ Test de cohérence Météo Kappa : 100% SUCCÈS (syntaxe, coordonnées, indexation, codes météo, fallback, vigilance & marine).")
+    print("✅ Test de cohérence Météo Kappa : 100% SUCCÈS (syntaxe, coordonnées, indexation, 100% MF Token 0, codes météo, fallback, vigilance & marine).")
 
 
 if __name__ == "__main__":
