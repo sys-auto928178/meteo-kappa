@@ -6547,6 +6547,10 @@
                     shouldRender = showAnchors;
                 }
 
+                if (param.startsWith('gusts') && (v === null || v < 40)) {
+                    shouldRender = false;
+                }
+
                 if (shouldRender) {
                     createMarker(city, v, param, wCode, bank, idx, isSmall, values[idx] ? values[idx].wind : null, colorType, minV, maxV);
                 }
