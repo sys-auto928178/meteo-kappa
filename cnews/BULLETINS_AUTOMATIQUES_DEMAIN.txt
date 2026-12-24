@@ -1,6 +1,6 @@
 ================================================================================
 📡 RAPPORT EXHAUSTIF DES PRÉVISIONS VISUELLES (MODE VISIO EN PLATEAU)
-DATE CIBLE : JEUDI 24 DÉCEMBRE 2026
+DATE CIBLE : VENDREDI 25 DÉCEMBRE 2026
 FICHIER SOURCE : /home/runner/work/meteo-kappa/meteo-kappa/cnews/BULLETINS_AUTOMATIQUES_DEMAIN.json
 ================================================================================
 
@@ -55,10 +55,10 @@ Les températures minimales oscillent entre 0 degré à Limoges, 4 degrés à Bo
 Pour cet après-midi de Noël, le pays reste coupé en deux. Sur la moitié nord, les nuages dominent largement du bassin parisien aux côtes de la Manche, laissant filtrer quelques belles éclaircies entre la Bretagne et la Normandie, tandis que la grisaille s'avère plus compacte vers les Hauts-de-France et le Val de Loire. Des brouillards récalcitrants persistent vers la Lorraine et la Charente-Maritime, avec de faibles pluies en Alsace. En descendant vers le sud, les conditions s'annoncent nettement plus agréables, baignées d'un franc soleil du Sud-Ouest à la Méditerranée et en Corse, à peine tamisé par un voile d'altitude sur le Massif central et la Côte d'Azur. Les températures restent particulièrement douces pour la saison, affichant 10 à 13 degrés au nord, 12 degrés à Bordeaux et jusqu'à une douceur exceptionnelle de 24 degrés au pied des Pyrénées orientales.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce jeudi (moins de 1.2 mm).
-🌬️ Vent & Rafales : Vent modéré à assez fort ce jeudi, pointes de 75 km/h possibles sous les averses.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce jeudi.
-🌫️ Brouillards & Visibilité : Bancs de brumes ou brouillards denses à l'aube ce jeudi, se dissipant en cours de matinée.
+🌧️ Pluies & Humidité : Passages pluvieux ou averses intermittentes ce vendredi notamment vers Poitiers, Metz, Strasbourg (cumuls de 8.2 mm).
+🌬️ Vent & Rafales : Vent modéré à assez fort ce vendredi, pointes de 70 km/h possibles sous les averses.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
+❄️ Gelées & Visibilité : Gelées matinales au lever du jour (jusqu'à 0°C) et visibilité localement réduite par des brouillards givrants.
 🏔️ Météo montagne
 
     Alpes : Conditions froides et sèches ce jeudi. Gelées matinales généralisées en altitude, températures maximales fraîches en vallée. Isotherme 0°C oscillant vers 2200m.
@@ -146,32 +146,34 @@ Les températures maximales affichent une douceur remarquable pour la saison, os
 🌊 Température de l’eau : 9°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (jeudi 24 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
 ⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
 • Avis de grand frais.
-• Valable du mercredi 23 décembre à 17H00 UTC au jeudi 24 décembre à 05H00 UTC
+• En cours et valable jusqu'au jeudi 24 décembre à 06H00 UTC
 • VENT : Ouest à Sud-Ouest 7. Rafales.
+• Reprise du jeudi 24 décembre à 12H00 UTC au jeudi 24 décembre à 18H00 UTC
 
-🌐 Situation générale : Flux perturbé sur les îles britanniques et la Manche. Dorsale atlantique se renforçant progressivement sur le golfe de Gascogne, associée à un anticyclone prévu 1035 hPa sur le nord de l'Espagne et le sud-ouest de la France la nuit prochaine, et évoluant peu demain.
+🌐 Situation générale : Flux perturbé sur les îles britanniques et la Manche.
+Anticyclone 1033 hPa sur l'Espagne et le sud de la France, évoluant peu.
 
-📅 Prévisions pour la journée du jeudi 24 décembre :
-🌬️ VENT : Ouest à Sud-Ouest 5 à 6, fraîchissant localement 6 à 7 en mer du Nord l'après-midi. Rafales.
-🌊 MER : agitée, parfois forte en Manche le matin.
-🌊 HOULE : Ouest 0.5 à 1 m en Manche, localement Sud 0.5 à 1 m dans le détroit, mais non significative en mer du Nord.
-⛅ TEMPS : belles éclaircies le matin, devenant très nuageux à couvert l'après-midi avec averses éparses.
-👁️ VISIBILITE : bonne, parfois moyenne sous averses l'après-midi.
+📅 Prévisions pour la journée du vendredi 25 décembre :
+🌬️ VENT : Sud-Ouest 4 à 5, parfois 6
+🌊 MER : peu agitée à agitée.
+🌊 HOULE : Ouest 1 à 1.5 m en Manche, mais non significative en mer du Nord.
+⛅ TEMPS : couvert.
+👁️ VISIBILITE : bonne.
 
-📉 Tendance pour la nuit du 24  au 25, et la journée du vendredi 25 décembre :
-• VENT : Sud-Ouest 5 à 6, mollissant 4 à 5 le matin.
-• MER : agitée, s'atténuant peu agitée à agitée le matin.
+📉 Tendance pour la nuit du 25  au 26, et la journée du samedi 26 décembre :
+• VENT : Sud-Ouest 4 à 5, fraîchissant 5 à 6 en fin de nuit, avec menace de 7 en journée. Rafales.
+• MER : agitée, devenant agitée à forte l'après-midi.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce jeudi (moins de 1.8 mm).
-🌬️ Vent & Rafales : Vent modéré à assez fort ce jeudi, pointes de 65 km/h possibles sous les averses.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce jeudi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce vendredi (moins de 0.1 mm).
+🌬️ Vent & Rafales : Vent modéré à assez fort ce vendredi, pointes de 60 km/h possibles sous les averses.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce vendredi, rares grisailles matinales très vite dissipées.
 
 📣 ACCROCHE TENDANCE (forecastLancement) :
 UNE ÉCLAIRCIE DIMANCHE
@@ -245,30 +247,31 @@ Le vent de secteur sud-est demeure discret, n'excédant pas 10 à 15 km/h. Les t
 🌊 Température de l’eau : 13°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "AIGUILLON - FRONTIÈRE ESPAGNOLE" MIDI (jeudi 24 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "AIGUILLON - FRONTIÈRE ESPAGNOLE" MIDI
 📍 Origine Météo-France. 
-Bulletin côtier pour la bande des 20 milles, de l'anse de l'Aiguillon à la frontière espagnole, du mercredi 23 décembre 2026 à 12H30 légales.
+Bulletin côtier pour la bande des 20 milles, de l'anse de l'Aiguillon à la frontière espagnole, du jeudi 24 décembre 2026 à 12H30 légales.
 
 ⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
 
-🌐 Situation générale : Flux perturbé sur les îles britanniques et la Manche. Dorsale atlantique se renforçant progressivement sur le golfe de Gascogne, associée à un anticyclone prévu 1035 hPa sur le nord de l'Espagne et le sud-ouest de la France la nuit prochaine, et évoluant peu demain.
+🌐 Situation générale : Flux perturbé sur les îles britanniques et la Manche.
+Anticyclone 1033 hPa sur l'Espagne et le sud de la France, évoluant peu.
 
-📅 Prévisions pour la journée du jeudi 24 décembre :
-🌬️ VENT : Variable 1 à 3 au lever du jour, devenant Sud à Sud-Est 3 à 4 en milieu de matinée, puis revenant localement secteur Est au sud de Biscarosse l'après-midi.
-🌊 MER : devenant forte et dominée par la houle, parfois très forte l'après-midi sur côte sud-Landes.
-🌊 HOULE : longue d'Ouest à Nord-Ouest s'amplifiant 2.5 à 3.5 m le matin, puis 3 à 4 m l'après-midi.
-⛅ TEMPS : nuageux, quelques bancs de brume sur le rivage au nord de Lacanau.
-👁️ VISIBILITE : bonne, mais localement mauvaise sous bancs de brume.
+📅 Prévisions pour la journée du vendredi 25 décembre :
+🌬️ VENT : secteur Est dominant 2 à 4.
+🌊 MER : agitée à forte, dominée par la houle, devenant agitée l'après-midi.
+🌊 HOULE : longue d'Ouest à Nord-Ouest 2 à 3 m.2.5 à 3.5 m, s'atténuant 1.5 à 2.5 m l'après-midi.
+⛅ TEMPS : très nuageux avec bancs de brume le matin, belles éclaircies l'après-midi au sud d'Arcachon.
+👁️ VISIBILITE : bonne, localement mauvaise sous brume.
 
-📉 Tendance pour la nuit du 24  au 25, et la journée du vendredi 25 décembre :
-• VENT : Est à Sud-Est 2 à 4, devenant Variable 1 à 3 l'après-midi.
-• MER : forte et dominée par la houle, s'atténuant progressivement agitée à forte en journée.
+📉 Tendance pour la nuit du 25  au 26, et la journée du samedi 26 décembre :
+• VENT : secteur Est 2 à 4 la nuit, s'orientant Ouest en journée.
+• MER : agitée, dominée par la houle.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Risque d'averses ou de faibles pluies passagères ce jeudi.
-🌬️ Vent & Rafales : Vent faible à modéré (5 à 20 km/h) ce jeudi. Aucun coup de vent à craindre.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce jeudi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Risque d'averses ou de faibles pluies passagères ce vendredi.
+🌬️ Vent & Rafales : Vent faible à modéré (5 à 10 km/h) ce vendredi. Aucun coup de vent à craindre.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce vendredi, rares grisailles matinales très vite dissipées.
 
 📣 ACCROCHE TENDANCE (forecastLancement) :
 UN CIEL SOUVENT PARTAGÉ
@@ -341,32 +344,34 @@ Le vent de secteur sud-ouest souffle de manière modérée à soutenue, avec des
 🌊 Température de l’eau : 9°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (jeudi 24 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
 ⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
 • Avis de grand frais.
-• Valable du mercredi 23 décembre à 17H00 UTC au jeudi 24 décembre à 05H00 UTC
+• En cours et valable jusqu'au jeudi 24 décembre à 06H00 UTC
 • VENT : Ouest à Sud-Ouest 7. Rafales.
+• Reprise du jeudi 24 décembre à 12H00 UTC au jeudi 24 décembre à 18H00 UTC
 
-🌐 Situation générale : Flux perturbé sur les îles britanniques et la Manche. Dorsale atlantique se renforçant progressivement sur le golfe de Gascogne, associée à un anticyclone prévu 1035 hPa sur le nord de l'Espagne et le sud-ouest de la France la nuit prochaine, et évoluant peu demain.
+🌐 Situation générale : Flux perturbé sur les îles britanniques et la Manche.
+Anticyclone 1033 hPa sur l'Espagne et le sud de la France, évoluant peu.
 
-📅 Prévisions pour la journée du jeudi 24 décembre :
-🌬️ VENT : Ouest à Sud-Ouest 5 à 6, fraîchissant localement 6 à 7 en mer du Nord l'après-midi. Rafales.
-🌊 MER : agitée, parfois forte en Manche le matin.
-🌊 HOULE : Ouest 0.5 à 1 m en Manche, localement Sud 0.5 à 1 m dans le détroit, mais non significative en mer du Nord.
-⛅ TEMPS : belles éclaircies le matin, devenant très nuageux à couvert l'après-midi avec averses éparses.
-👁️ VISIBILITE : bonne, parfois moyenne sous averses l'après-midi.
+📅 Prévisions pour la journée du vendredi 25 décembre :
+🌬️ VENT : Sud-Ouest 4 à 5, parfois 6
+🌊 MER : peu agitée à agitée.
+🌊 HOULE : Ouest 1 à 1.5 m en Manche, mais non significative en mer du Nord.
+⛅ TEMPS : couvert.
+👁️ VISIBILITE : bonne.
 
-📉 Tendance pour la nuit du 24  au 25, et la journée du vendredi 25 décembre :
-• VENT : Sud-Ouest 5 à 6, mollissant 4 à 5 le matin.
-• MER : agitée, s'atténuant peu agitée à agitée le matin.
+📉 Tendance pour la nuit du 25  au 26, et la journée du samedi 26 décembre :
+• VENT : Sud-Ouest 4 à 5, fraîchissant 5 à 6 en fin de nuit, avec menace de 7 en journée. Rafales.
+• MER : agitée, devenant agitée à forte l'après-midi.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce jeudi (moins de 1.8 mm).
-🌬️ Vent & Rafales : Vent modéré à assez fort ce jeudi, pointes de 65 km/h possibles sous les averses.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce jeudi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce vendredi (moins de 0.1 mm).
+🌬️ Vent & Rafales : Vent modéré à assez fort ce vendredi, pointes de 60 km/h possibles sous les averses.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce vendredi, rares grisailles matinales très vite dissipées.
 
 📣 ACCROCHE TENDANCE (forecastLancement) :
 UN WEEK-END CHANGEANT
@@ -439,32 +444,34 @@ Pour cet après-midi de Noël, la grisaille domine nettement sur l'ensemble de l
 🌊 Température de l’eau : 12°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (jeudi 24 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
 ⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
 • Avis de grand frais.
-• Valable du mercredi 23 décembre à 17H00 UTC au jeudi 24 décembre à 05H00 UTC
+• En cours et valable jusqu'au jeudi 24 décembre à 06H00 UTC
 • VENT : Ouest à Sud-Ouest 7. Rafales.
+• Reprise du jeudi 24 décembre à 12H00 UTC au jeudi 24 décembre à 18H00 UTC
 
-🌐 Situation générale : Flux perturbé sur les îles britanniques et la Manche. Dorsale atlantique se renforçant progressivement sur le golfe de Gascogne, associée à un anticyclone prévu 1035 hPa sur le nord de l'Espagne et le sud-ouest de la France la nuit prochaine, et évoluant peu demain.
+🌐 Situation générale : Flux perturbé sur les îles britanniques et la Manche.
+Anticyclone 1033 hPa sur l'Espagne et le sud de la France, évoluant peu.
 
-📅 Prévisions pour la journée du jeudi 24 décembre :
-🌬️ VENT : Ouest à Sud-Ouest 5 à 6, fraîchissant localement 6 à 7 en mer du Nord l'après-midi. Rafales.
-🌊 MER : agitée, parfois forte en Manche le matin.
-🌊 HOULE : Ouest 0.5 à 1 m en Manche, localement Sud 0.5 à 1 m dans le détroit, mais non significative en mer du Nord.
-⛅ TEMPS : belles éclaircies le matin, devenant très nuageux à couvert l'après-midi avec averses éparses.
-👁️ VISIBILITE : bonne, parfois moyenne sous averses l'après-midi.
+📅 Prévisions pour la journée du vendredi 25 décembre :
+🌬️ VENT : Sud-Ouest 4 à 5, parfois 6
+🌊 MER : peu agitée à agitée.
+🌊 HOULE : Ouest 1 à 1.5 m en Manche, mais non significative en mer du Nord.
+⛅ TEMPS : couvert.
+👁️ VISIBILITE : bonne.
 
-📉 Tendance pour la nuit du 24  au 25, et la journée du vendredi 25 décembre :
-• VENT : Sud-Ouest 5 à 6, mollissant 4 à 5 le matin.
-• MER : agitée, s'atténuant peu agitée à agitée le matin.
+📉 Tendance pour la nuit du 25  au 26, et la journée du samedi 26 décembre :
+• VENT : Sud-Ouest 4 à 5, fraîchissant 5 à 6 en fin de nuit, avec menace de 7 en journée. Rafales.
+• MER : agitée, devenant agitée à forte l'après-midi.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce jeudi (moins de 1.8 mm).
-🌬️ Vent & Rafales : Vent modéré à assez fort ce jeudi, pointes de 65 km/h possibles sous les averses.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce jeudi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce vendredi (moins de 0.3 mm).
+🌬️ Vent & Rafales : Vent modéré à assez fort ce vendredi, pointes de 60 km/h possibles sous les averses.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce vendredi, rares grisailles matinales très vite dissipées.
 
 📣 ACCROCHE TENDANCE (forecastLancement) :
 UN TEMPS CHANGEANT APRÈS NOËL
@@ -533,32 +540,35 @@ Cette circulation océanique maintient une douceur remarquable pour la saison. L
 🌊 Température de l’eau : 9°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "BAIE DE SOMME - LA HAGUE" MIDI (jeudi 24 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "BAIE DE SOMME - LA HAGUE" MIDI
 📍 Origine Météo-France. 
-Bulletin côtier pour la bande des 20 milles, de la baie de Somme au cap de la Hague, du mercredi 23 décembre 2026 à 12H30 légales.
+Bulletin côtier pour la bande des 20 milles, de la baie de Somme au cap de la Hague, du jeudi 24 décembre 2026 à 12H30 légales.
 
 ⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
 
-🌐 Situation générale : Flux perturbé sur les îles britanniques et la Manche. Dorsale atlantique se renforçant progressivement sur le golfe de Gascogne, associée à un anticyclone prévu 1035 hPa sur le nord de l'Espagne et le sud-ouest de la France la nuit prochaine, et évoluant peu demain.
+🌐 Situation générale : Flux perturbé sur les îles britanniques et la Manche.
+Anticyclone 1033 hPa sur l'Espagne et le sud de la France, évoluant peu.
 
-📅 Prévisions pour la journée du jeudi 24 décembre :
-🌬️ VENT : Sud-Ouest 5 à 6. Rafales.
-🌊 MER : agitée, localement forte au large de La Hague, mais peu agitée en baie de Seine.
-🌊 HOULE : Ouest à Nord-Ouest 0.5 à 1.5 m, mais localement longue de Sud-Ouest 1.5 à 2 m au large de La Hague.
-⛅ TEMPS : peu nuageux à nuageux, se couvrant l'après-midi avec bruines éparses.
-👁️ VISIBILITE : bonne, devenant moyenne l'après-midi sous bruine.
-
-📉 Tendance pour la nuit du 24  au 25, et la journée du vendredi 25 décembre :
-• VENT : Sud-Ouest 5 à 6, mollissant 4 à 5 en milieu de nuit.
-• MER : 
+📅 Prévisions pour la journée du vendredi 25 décembre :
+🌬️ VENT : Sud-Ouest 4 à 5, mollissant 3 à 4 en fin de journée.
+🌊 MER : 
 - en baie de Seine : peu agitée, s'atténuant belle à peu agitée l'après-midi.
-- ailleurs : agitée, localement forte au large de La Hague en début de nuit, s'atténuant peu agitée à agitée l'après-midi.
+- ailleurs : peu agitée à agitée.
+🌊 HOULE : longue d'Ouest à Nord-Ouest 1 à 1.5 m, mais non significative en baie de Seine, s'amplifiant jusqu'à 2 m sur nord Cotentin l'après-midi.
+⛅ TEMPS : couvert avec bruines éparses.
+👁️ VISIBILITE : moyenne à mauvaise sous bruines.
+
+📉 Tendance pour la nuit du 25  au 26, et la journée du samedi 26 décembre :
+• VENT : Sud-Ouest 4 à 5, fraîchissant 5 à 6 le matin avec menace de 7 l'après-midi. Rafales.
+• MER : 
+- en baie de Seine : peu agitée à agitée.
+- ailleurs : agitée, devenant agitée à forte en fin de nuit.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Ciel chargé avec faibles ondées ou bruines très localisées ce jeudi (moins de 1.8 mm).
-🌬️ Vent & Rafales : Vent modéré à assez fort ce jeudi, pointes de 55 km/h possibles sous les averses.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce jeudi.
-🌫️ Brouillards & Visibilité : Bancs de brumes ou brouillards denses à l'aube ce jeudi, se dissipant en cours de matinée.
+🌧️ Pluies & Humidité : Temps sec sur l'ensemble du secteur ce vendredi, aucune précipitation mesurable à prévoir.
+🌬️ Vent & Rafales : Vent sensible mais régulier (10 à 20 km/h, pointes à 40 km/h) ce vendredi.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce vendredi, rares grisailles matinales très vite dissipées.
 
 📣 ACCROCHE TENDANCE (forecastLancement) :
 UN TEMPS PLUS CHANGEANT
