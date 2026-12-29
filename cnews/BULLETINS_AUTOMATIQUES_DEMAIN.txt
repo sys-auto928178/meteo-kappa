@@ -10,49 +10,39 @@ FICHIER SOURCE : /home/runner/work/meteo-kappa/meteo-kappa/cnews/BULLETINS_AUTOM
 --------------------------------------------------------------------------------
 
 📣 ACCROCHE JOUR 1 (summaryLancement) :
-LE SOLEIL AU RENDEZ-VOUS EN MÉDITERRANÉE
+DOUCEUR ET PLUIES AU NORD
 
-Une journée contrastée nous attend, entre grand soleil au sud et nuages plus nombreux ailleurs, dans une ambiance toujours douce.
+Une journée souvent grise et humide s’annonce, avec du vent près de l’Atlantique. Quelques éclaircies résisteront plus au sud et à l’est.
 
 ☀️ [1/6] RÉSUMÉ SYNOPTIQUE DU JOUR (todaySummary) :
-SOLEIL AU SUD, GRISAILLE AU NORD
+UN MERCREDI DOUX, GRIS ET HUMIDE
 
-La journée s’annonce très lumineuse autour de la Méditerranée et en Corse, tandis que les nuages dominent ailleurs. Après quelques éclaircies matinales au nord et à l’est, la grisaille s’installe davantage cet après-midi, avec de faibles pluies par endroits ; des éclaircies reviennent toutefois vers l’Aquitaine. Le mistral et la tramontane soufflent en rafales, et les Bouches-du-Rhône ainsi que le Vaucluse sont en vigilance jaune pour vent. La douceur reste marquée, avec 11 degrés à Paris, 13 à Bordeaux et jusqu’à 17 à Montpellier et Ajaccio.
+La perturbation océanique apporte pluies et averses sur le Nord-Ouest, puis les pluies gagnent notamment le bassin parisien et la Lorraine cet après-midi. Plus au sud, la grisaille domine, avec des brouillards denses ce matin vers Toulouse et quelques éclaircies de la Bourgogne aux Alpes, puis près de la Côte d’Azur et en Corse. Le vent de sud-ouest souffle fort vers Brest, avec des rafales à 80 km/h. Le Finistère et la Manche sont en vigilance jaune pour orages, l’Isère et le Rhône pour vent. La douceur domine : cet après-midi, 11 degrés à Paris, 13 à Nantes et jusqu’à 16 à Ajaccio.
 
 🌅 [2/6] COMMENTAIRE CARTE MATIN (summaryMorning) -> Carte J1 Matin :
-Une nette coupure géographique caractérise l'atmosphère de ce début de journée sur le pays.
+Une perturbation océanique dicte le rythme sur le quart nord-ouest, apportant de fréquentes averses entrecoupées de timides éclaircies de la Normandie au bassin parisien, tandis que des pluies faibles continues arrosent la pointe bretonne et les plaines du Nord. Le vent de sud-ouest souffle sensiblement sur ces régions, atteignant notamment de fortes rafales à 80 km/h vers Brest.
 
-Sur l’ensemble du pourtour méditerranéen ainsi qu’en Corse, les conditions se révèlent resplendissantes avec un soleil éclatant de Perpignan jusqu’à Nice. Le vent souffle toutefois sensiblement : la tramontane atteint 60 km/h en rafales sur le Roussillon, et le mistral avoisine les 55 km/h près de Marseille. De belles apparitions du soleil s’observent également vers l'Alsace et la région lyonnaise.
+Plus au sud et vers l'est, l'atmosphère se montre plus calme mais souvent bien grise sous une chape nuageuse compacte, hormis quelques belles trouées de la Bourgogne aux Alpes. Dans le Sud-Ouest, attention aux brouillards denses qui réduisent fortement la visibilité dans le bassin toulousain. Enfin, le pourtour méditerranéen profite d'ambiances plus lumineuses avec un soleil voilé en Provence ou sur la côte basque, malgré une ondée isolée sur le sud de la Corse.
 
-Ailleurs, les nuages dominent les débats. De la Bretagne aux Hauts-de-France jusqu'au bassin parisien, les passages nuageux composent avec de belles éclaircies. Plus au sud et vers l'est, l'ambiance se fait plus humide : de faibles pluies arrosent le Sud-Ouest, de Bordeaux à Toulouse, ainsi que la Franche-Comté, tandis que des averses circulent entre Charente et Limousin.
-
-Les températures matinales témoignent d'une remarquable douceur : on relève 6 degrés à Lille, 7 à Lyon, 8 degrés à Paris et 9 à Bordeaux. Plus tard dans la journée, les maximales grimperont jusqu’à 14 degrés à Rennes et 17 degrés à Montpellier.
+À l'aube, le thermomètre affiche déjà 8°C à Lille, 9°C à Paris et jusqu'à 10°C à Nantes sous la douceur océanique, contre 1°C à Aurillac et 4°C à Toulouse.
 
 🌞 [3/6] COMMENTAIRE CARTE APRÈS-MIDI (summaryAfternoon) -> Carte J1 Après-midi :
-Le pourtour méditerranéen conserve des conditions remarquablement lumineuses, sous un soleil franc qui brille du Roussillon à la Côte d'Azur ainsi que sur la Corse. Mistral et tramontane soufflent sensiblement, avec des pointes atteignant 55 km/h vers Marseille et 60 km/h près de Perpignan.
+L'atmosphère demeure très agitée et humide sur la moitié nord du pays. Des pluies faibles et continues arrosent le bassin parisien, la Lorraine ainsi que les Pays de la Loire, tandis que des averses entrecoupées de timides éclaircies circulent de la Normandie jusqu'à la Bretagne. Sur la pointe finistérienne, le vent de sud-ouest souffle puissamment, avec des rafales atteignant 80 km/h à Brest. 
 
-Sur une grande moitié nord, la grisaille domine largement. Un ciel bas et totalement couvert s'impose du bassin parisien jusqu'aux Pays de la Loire et au Poitou. Quelques pluies faibles ou bruines concernent la pointe bretonne, la région nantaise, mais aussi l'Aisne, le Grand Est, la Bourgogne-Franche-Comté et le bassin toulousain. Le vent de sud-ouest se montre modéré le long de la Manche, avec des rafales proches de 45 km/h. Plus au sud, de belles éclaircies percent entre l'Aquitaine et le Massif central.
+Plus au sud, la grisaille s'impose largement du bassin aquitain au Massif central, débordant jusqu'aux rivages du golfe du Lion. Il faut se diriger vers les Pyrénées, la Côte d'Azur et la Corse pour retrouver des éclaircies bienfaisantes dans un ciel partagé.
 
-Les températures maximales affichent une grande douceur pour la saison. On relève 9°C à Metz, 11°C à Paris et Lille, 13°C à Bordeaux et jusqu'à 16 à 17°C sur les rivages de la Méditerranée et à Ajaccio.
+Côté thermomètre, une grande douceur océanique prédomine sous la couverture nuageuse. Comptez 11 degrés à Paris, 12 à Rouen et jusqu'à 13 degrés à Nantes et La Rochelle. La fraîcheur résiste vers Dijon avec 8 degrés au meilleur de la journée. Les valeurs les plus agréables s'observent sur le pourtour méditerranéen, affichant 15 degrés à Nice et culminant à 16 degrés à Ajaccio.
 
 📣 ACCROCHE JOUR 2 (summaryLancement2) :
-PLUIE ET VENT SUR LA MOITIÉ NORD
+UN RÉVEILLON SOUS LES AVERSES
 
-Mercredi, une perturbation apportera pluies et averses sur la moitié nord, accompagnées d’un vent parfois sensible.
+Jeudi, les averses concerneront une grande partie du pays, avec des rafales marquées près de l’Atlantique. Le soleil s’imposera davantage en Méditerranée l’après-midi.
 
 🌅 COMMENTAIRE CARTE MATIN J2 (summaryMorning2) -> Carte J2 Matin :
-Ce mercredi matin, une perturbation océanique traverse le quart nord-ouest avec un ciel gris et des pluies faibles continues de la Bretagne aux Hauts-de-France, en passant par le bassin parisien et la Lorraine. Près de la Loire-Atlantique, ces précipitations prennent un caractère d’averses sous un vent de sud-ouest sensible, atteignant 50 à 60 km/h en rafales. 
-
-De la Champagne au Centre jusqu’au littoral charentais, la grisaille domine sous un plafond bas, tandis que d'épaisses nappes de brouillard réduisent fortement la visibilité dans le bassin aquitain et le Midi toulousain. Plus à l’est et vers le sud, le temps reste sec avec de belles éclaircies ou un soleil tamisé par un voile d'altitude, le franc soleil régnant sur la Haute-Corse.
-
-Les températures minimales affichent une grande douceur au nord avec 9 degrés à Paris et Rouen, contre 1 petit degré à Limoges et 4 degrés à Lyon.
+Ce jeudi matin, les conditions météo se révèlent très agitées sur une grande majorité du territoire. Une vaste zone d'averses entrecoupées d'éclaircies traverse le pays, s'étendant des côtes atlantiques et de la Bretagne jusqu'au Grand Est, au Massif central et au bassin aquitain. Les précipitations prennent un caractère plus régulier au pied des Pyrénées ainsi que sur les massifs alpins. Seules quelques régions tirent leur épingle du jeu : un ciel simplement voilé s'observe vers l'Ille-et-Vilaine, tandis que de franches éclaircies illuminent le bassin parisien et le Val de Loire. En Méditerranée, le soleil brille généreusement du Roussillon à la Côte d'Azur, malgré quelques passages nuageux en Provence. Les températures minimales affichent 2 degrés à Aurillac, 4 à Dijon, 5 à Paris, 7 à Bordeaux et grimpent jusqu'à 10 degrés à Nice et 11 degrés en Corse.
 
 🌞 COMMENTAIRE CARTE APRÈS-MIDI J2 (summaryAfternoon2) -> Carte J2 Après-midi :
-Ce mercredi après-midi, une perturbation active traverse la moitié nord du pays. De la Bretagne aux frontières de l'Est en passant par le bassin parisien, le ciel reste très maussade, délivrant des pluies faibles continues ou des averses régulières, le tout accompagné de rafales de vent approchant souvent les 50 km/h. Plus au centre, une épaisse grisaille domine entre le Limousin, la Bourgogne et les abords du golfe du Lion. 
-
-En revanche, les conditions sont nettement plus clémentes en direction du Sud-Ouest et des Pyrénées, où de très belles éclaircies et un soleil voilé parviennent à s'imposer. La Corse connaît un contraste marqué, avec des ondées vers Ajaccio mais une ambiance lumineuse sur Bastia. 
-
-Côté températures, la douceur est remarquable pour une fin décembre. Les maximales atteignent 10 à 12 degrés sur le nord, 11 degrés à Lyon, et culminent à 15 degrés à Biarritz ainsi que 17 degrés à Bastia.
+Pour cet après-midi du jeudi 31 décembre, un temps agité et instable domine sur une très large majorité du pays. De la Bretagne au Sud-Ouest en passant par le bassin parisien, le Centre et le Nord-Est, de fréquentes averses ponctuent la journée, entrecoupées de timides éclaircies. Le vent d'ouest souffle d'ailleurs avec vigueur, atteignant jusqu'à 90 km/h en rafales sur la côte basque et 80 km/h sur le littoral charentais. Vers les Alpes du Nord, les précipitations se transforment en chutes de neige dès moyenne altitude. À l'inverse, le pourtour méditerranéen ainsi que la vallée du Rhône et l'extrême Nord profitent d'un généreux soleil, malgré une tramontane sensible. Côté températures, la douceur océanique résiste avec 9 degrés à Paris, 12 à Bordeaux, 13 à Brest, tandis que le thermomètre grimpe jusqu'à 16 degrés à Nice et 17 degrés à Bastia.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
 🌧️ Pluies & Humidité : Passages pluvieux ou averses intermittentes ce mercredi notamment vers Lille, Laon, Rouen (cumuls de 14.2 mm).
@@ -61,31 +51,31 @@ Côté températures, la douceur est remarquable pour une fin décembre. Les max
 🌫️ Brouillards & Visibilité : Bancs de brumes ou brouillards denses à l'aube ce mercredi, se dissipant en cours de matinée.
 🏔️ Météo montagne
 
-    Alpes : Conditions froides et sèches ce mardi. Gelées matinales généralisées en altitude, températures maximales fraîches en vallée. Isotherme 0°C oscillant vers 2200m.
+    Alpes : Conditions froides et sèches ce mercredi. Gelées matinales généralisées en altitude, températures maximales fraîches en vallée. Isotherme 0°C oscillant vers 2200m.
 
-    Pyrénées : Ciel bien dégagé ce mardi. Fraîcheur vive sur les sommets avec un vent de crête modéré. Inversion thermique possible en matinée.
+    Pyrénées : Ciel bien dégagé ce mercredi. Fraîcheur vive sur les sommets avec un vent de crête modéré. Inversion thermique possible en matinée.
 
-    Massif central : Temps lumineux mais piquant ce mardi. Brumes matinales dans les creux, journée fraîche et dégagée sur les crêtes.
+    Massif central : Temps lumineux mais piquant ce mercredi. Brumes matinales dans les creux, journée fraîche et dégagée sur les crêtes.
 
-    Vosges : Atmosphère vivifiante et ensoleillée ce mardi. Gelées blanches au lever du jour, après-midi sèche et calme.
+    Vosges : Atmosphère vivifiante et ensoleillée ce mercredi. Gelées blanches au lever du jour, après-midi sèche et calme.
 
-    Jura : Temps sec et froid ce mardi. Beau soleil sur les plateaux après dissipation des grisailles locales.
+    Jura : Temps sec et froid ce mercredi. Beau soleil sur les plateaux après dissipation des grisailles locales.
 
-    Corse : Beau temps dominant sur le relief corse ce mardi, vent d'altitude modéré sur les cols.
+    Corse : Beau temps dominant sur le relief corse ce mercredi, vent d'altitude modéré sur les cols.
 
 📣 ACCROCHE TENDANCE (forecastLancement) :
-UN PASSAGE À LA NOUVELLE ANNÉE AGITÉ
+DU VENT AU RETOUR DU FROID
 
-Averses et vent accompagneraient les derniers jours de décembre et le début de janvier, avec quelques éclaircies et une baisse des températures.
+Le début d’année s’annonce très venteux et pluvieux vendredi. Après une journée encore humide samedi, le froid gagnera du terrain dimanche, avec le retour de la neige dans certaines villes.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
-📉 Tendance – 3 jours suivants (jeudi 31 décembre au samedi 2 janvier)
+📉 Tendance – 3 jours suivants (vendredi 1 janvier au dimanche 3 janvier)
 
-▶ jeudi 31 décembre : Pour le dernier jour de l’année, les averses concerneraient une grande partie du pays, même si le soleil reviendrait l’après-midi à Lille, Lyon ou Dijon. Le pourtour méditerranéen profiterait d’un temps plus lumineux, tandis que des averses toucheraient la Corse. Le vent soufflerait de secteur ouest à sud-ouest, avec des rafales jusqu’à 85 km/h à Biarritz. Comptez 5 degrés le matin puis 8 l’après-midi à Lille, 8 puis 11 à Bordeaux et 10 puis 16 à Nice.
+▶ vendredi 1 janvier : L’année débutera sous la pluie et dans le vent sur une grande partie du pays. Les rafales d’ouest pourront atteindre 110 km/h à Brest et à La Rochelle, et 100 km/h à Nantes. Le soleil résistera davantage près de Nice et en Corse, tandis que des averses arriveront vers Marseille l’après-midi. À Paris, les températures iront de 6 à 11 degrés ; à Nantes, de 8 à 14 degrés.
 
-▶ vendredi 1 janvier : L’année débuterait sous un ciel souvent pluvieux, des côtes atlantiques aux frontières de l’Est et jusqu’à une partie de la Méditerranée. Perpignan et Bastia conserveraient toutefois un ciel plus dégagé. Le vent resterait sensible, de sud à sud-ouest dans les terres et d’ouest sur la façade atlantique, avec des rafales de 85 km/h à Brest et La Rochelle. Les températures iraient de 4 à 9 degrés à Paris, de 6 à 11 à Bordeaux et de 11 à 15 à Bastia.
+▶ samedi 2 janvier : Le vent faiblira sur l’Ouest, mais les pluies resteront présentes sur une grande partie du territoire, jusque sur les régions méditerranéennes et en Corse. Paris et Laon profiteront toutefois du soleil. Les rafales d’ouest resteront sensibles par endroits, jusqu’à 70 km/h à Bordeaux. Après 5 degrés le matin à Paris, il fera 8 degrés au meilleur de la journée ; à Marseille, le thermomètre passera de 10 à 14 degrés.
 
-▶ samedi 2 janvier : Le temps resterait humide sur de nombreuses régions, avec de la neige prévue à Aurillac. Des éclaircies s’imposeraient néanmoins de Nantes à Poitiers et gagneraient Paris dans l’après-midi. Le vent, de secteur ouest à sud-ouest sur une grande partie du pays, soufflerait encore en rafales jusqu’à 75 km/h vers Besançon et Clermont-Ferrand. Il ferait 5 degrés le matin et 8 l’après-midi à Paris, 2 puis 6 à Besançon et 9 puis 14 à Nice.
+▶ dimanche 3 janvier : Le temps deviendra plus froid, avec un retour du soleil sur plusieurs régions de l’Ouest, du Centre et autour de Paris. Des averses persisteront notamment près de la Manche, vers les Pyrénées et en Corse. La neige est prévue à Besançon, Aurillac et Clermont-Ferrand. Le vent de nord-ouest soufflera jusqu’à 75 km/h en rafales à Marseille. Comptez de 3 à 6 degrés à Paris et de 0 à 3 degrés à Besançon.
 
 
 --------------------------------------------------------------------------------
@@ -94,59 +84,57 @@ Averses et vent accompagneraient les derniers jours de décembre et le début de
 --------------------------------------------------------------------------------
 
 📣 ACCROCHE JOUR 1 (summaryLancement) :
-DOUCEUR ET ÉCLAIRCIES
+UN MERCREDI GRIS ET VENTEUX
 
-Un mardi changeant nous attend, avec davantage de soleil près de la mer et un vent de sud-ouest bien présent.
+La douceur accompagne une journée très humide, avec un vent de sud-ouest particulièrement sensible sur la Côte d’Opale.
 
 ☀️ [1/6] RÉSUMÉ SYNOPTIQUE DU JOUR (todaySummary) :
-DOUCEUR VENTÉE ET ÉCLAIRCIES
+GRISAILLE, DOUCEUR ET VENT SUR LA CÔTE
 
-Cette journée de mardi s’annonce douce et bien changeante, avec un soleil plus généreux sur le littoral dès la matinée, tandis que des averses touchent l’Artois et le Hainaut. L’après-midi, les éclaircies gagnent du terrain, même si les nuages restent tenaces vers l’Avesnois et que quelques averses persistent dans le Ternois. Les températures atteignent 9 à 13 degrés, tandis que le vent de sud-ouest souffle en rafales jusqu’à 70 km/h vers Berck.
+Ce mercredi se déroule dans une ambiance très humide, sous un ciel bas accompagné de pluies faibles ou de bruines. Quelques éclaircies apparaissent le matin vers le Valenciennois et l’Avesnois, puis l’après-midi surtout vers Calais, entre deux averses. Le vent de sud-ouest souffle fort, avec des rafales de 50 à 60 km/h dans les terres et jusqu’à 85 km/h sur la Côte d’Opale. Malgré cette grisaille, la douceur domine : les maximales vont de 10°C à Maubeuge à 12°C à Lille et à Berck.
 
 🌅 [2/6] COMMENTAIRE CARTE MATIN (summaryMorning) -> Carte J1 Matin :
-Le ciel se montre bien changeant sur notre région, avec une nette division entre la côte et l'intérieur des terres. Sur l'ensemble du littoral, de Dunkerque jusqu'à Boulogne-sur-Mer en passant par Calais, le soleil domine largement avec seulement quelques rares nuages inoffensifs. Cette belle luminosité s'étend également vers la Flandre intérieure du côté d'Hazebrouck. 
+L'humidité dicte très nettement les conditions météorologiques sur l'ensemble de la région pour débuter cette journée de mercredi. Un ciel bas et gris enveloppe la grande majorité de nos départements, s'accompagnant de pluies faibles ou de bruines continues, de la Flandre maritime jusqu'au bassin minier et aux collines de l'Artois. Seule une petite nuance se dessine vers l'Avesnois et le Valenciennois, où des averses alternent plus volontiers avec de timides percées lumineuses.
 
-En revanche, dès que l'on s'enfonce vers le bassin minier, l'Artois et le Hainaut, l'atmosphère devient nettement plus instable. Des averses entrecoupées d'éclaircies ponctuent la matinée entre Arras, Béthune, Douai et Valenciennes, tandis que la métropole lilloise conserve un ciel simplement partagé.
+Le vent de secteur sud-ouest souffle déjà de manière sensible dans l'intérieur des terres, mais c'est principalement le long du littoral qu'il se montre turbulent, avec des rafales atteignant 70 km/h vers Calais et jusqu'à 85 km/h sur la Côte d'Opale, de Boulogne-sur-Mer à Berck.
 
-Au lever du jour, les thermomètres affichent des valeurs douces pour la saison, avec 5 degrés à Hazebrouck, 6 degrés à Lille, Arras ou Valenciennes, et jusqu'à 8 à 9 degrés sur la Côte d'Opale. Les maximales atteindront quant à elles 11 à 12 degrés plus tard dans la journée. 
-
-Le vent de sud-ouest souffle sensiblement, atteignant 45 à 50 km/h dans les terres et des rafales jusqu'à 65 km/h le long des plages.
+Sous cette couverture nuageuse compacte, la douceur nocturne s'est maintenue. Au lever du jour, les thermomètres affichent déjà 7°C à Saint-Pol-sur-Ternoise et Hazebrouck, 8°C à Lille ainsi qu'à Dunkerque, et jusqu'à 9°C à Arras ou Douai, avant des maximales qui atteindront 11 à 12°C au meilleur de l'après-midi.
 
 🌞 [3/6] COMMENTAIRE CARTE APRÈS-MIDI (summaryAfternoon) -> Carte J1 Après-midi :
-Les éclaircies parviennent à s'imposer sur une large partie de nos territoires, offrant une luminosité très agréable de la plaine flamande jusqu'au bassin minier et au Cambrésis, sous un ciel partagé entre nuages et belles trouées ensoleillées. C'est d'ailleurs le long des rivages du détroit, entre Dunkerque et Calais, que le soleil se montre le plus généreux avec de larges plages de ciel bleu. 
+L'ambiance reste particulièrement maussade et humide sur l'ensemble de notre région. Un ciel gris et uniformément bouché domine les plaines intérieures, laissant échapper des pluies faibles continues ou de la bruine, d'Arras à Valenciennes en passant par le bassin minier, Lille et l'Avesnois. Seul le littoral du Calaisis parvient à tirer son épingle du jeu avec un régime d'averses entrecoupé de quelques timides éclaircies.
 
-En revanche, la grisaille se révèle plus tenace vers l'Avesnois ainsi que du côté d'Hazebrouck et de Béthune, tandis que quelques ondées résiduelles concernent encore les hauteurs du Ternois sous forme d'averses. 
+Sur la côte, les éléments se déchaînent davantage avec un vent de sud-ouest très turbulent : le vent moyen approche les 35 à 50 kilomètres par heure, projetant de violentes rafales qui atteignent 70 kilomètres par heure à Calais et Montreuil-sur-Mer, et jusqu'à 85 kilomètres par heure du côté de Boulogne-sur-Mer, du Touquet et de Berck. Dans les terres, les bourrasques soufflent également fort, flirtant avec les 50 à 60 kilomètres par heure. 
 
-La douceur reste remarquable pour cette toute fin décembre : comptez 9 à 10 degrés au sud-est vers Avesnes-sur-Helpe et Maubeuge, 11 degrés à Lille, Valenciennes ou Arras, et jusqu'à 12 à 13 degrés sur la côte d'Opale. Ce redoux s'accompagne d'un vent de sud-ouest vigoureux, soufflant en rafales jusqu'à 65 km/h sur le littoral calaisien et atteignant 70 km/h aux abords de Berck.
+Malgré cette grisaille venteuse, une grande douceur hivernale persiste, avec des températures maximales homogènes affichant 10 degrés à Maubeuge, 11 degrés à Cambrai et jusqu'à 12 degrés à Douai, Dunkerque et Berck.
 
 📣 ACCROCHE JOUR 2 (summaryLancement2) :
-UN MERCREDI TRÈS HUMIDE
+DES ÉCLAIRCIES POUR FINIR L’ANNÉE
 
-La grisaille et les pluies faibles dominent demain, dans une ambiance douce mais toujours bien ventée.
+Après une matinée souvent ponctuée d’averses, le soleil gagnera une bonne partie du nord de la région jeudi après-midi. Le vent restera soutenu, surtout près de la mer.
 
 🌅 COMMENTAIRE CARTE MATIN J2 (summaryMorning2) -> Carte J2 Matin :
-Ce mercredi matin s’annonce maussade et très humide sur l’ensemble de la région. Un ciel uniformément gris délivre des pluies faibles continues ou de la bruine sur la quasi-totalité du territoire, de l’Avesnois aux Flandres en passant par le bassin minier et la métropole lilloise. Seul le secteur de Boulogne-sur-Mer connaît un ciel un peu plus variable, partagé entre averses et brèves éclaircies. 
+Ce jeudi 31 décembre débute sous un ciel très instable sur l'ensemble de la région. Une météo de traîne domine largement, apportant une succession d'averses entrecoupées de timides éclaircies depuis la côte d'Opale jusqu'au bassin minier, ainsi que sur le Cambrésis et la métropole lilloise. Le littoral calaisien fait exception avec un franc soleil particulièrement lumineux, tandis qu'une grisaille plus humide et faiblement pluvieuse persiste vers le Montreuillois. 
 
-Le vent de secteur sud-ouest souffle de manière soutenue dans les terres avec des rafales atteignant 50 à 60 kilomètres par heure, et se montre particulièrement vigoureux sur le littoral où les pointes approchent les 75 kilomètres par heure vers le détroit. 
+Le vent de secteur ouest à sud-ouest souffle de manière soutenue, atteignant fréquemment 50 à 60 km/h en rafales dans les terres, et dépassant les 75 à 85 km/h le long des caps exposés. 
 
-Sous cette couverture nuageuse compacte et ce flux océanique, les températures minimales affichent une grande douceur pour la saison. Le thermomètre indique 7 degrés à Avesnes-sur-Helpe, 8 degrés à Lille, Douai et Arras, et culmine à 9 degrés sur la façade maritime.
+Les températures au lever du jour affichent une belle douceur pour une fin d'année. Le thermomètre indique généralement 4 à 5 degrés dans l'intérieur, comme à Arras, Douai ou Valenciennes, et grimpe jusqu'à 6 degrés en bord de mer.
 
 🌞 COMMENTAIRE CARTE APRÈS-MIDI J2 (summaryAfternoon2) -> Carte J2 Après-midi :
-L'après-midi de ce mercredi 30 décembre reste dominé par un temps maussade et très humide sur l'ensemble de la région. Un ciel bas et gris distille de fréquentes pluies faibles ou bruines continues de la Flandre au Hainaut, en passant par la métropole lilloise, le bassin minier et l'Artois. Seule une frange littorale, de la Côte d'Opale au Boulonnais, connaît un régime d'averses alternant avec quelques trouées lumineuses éphémères. Le vent de secteur sud-ouest souffle de manière soutenue, atteignant 50 à 60 km/h dans les terres et jusqu'à 75 km/h en rafales le long des côtes de la Manche. Les températures maximales, particulièrement douces pour cette période de fin d'année, oscillent généralement entre 9 et 11 degrés de l'Avesnois à la plaine flamande, avec une pointe à 12 degrés enregistrée vers le Calaisis.
+Ce jeudi après-midi voit une nette amélioration s'imposer sur la moitié nord de la région. De la Flandre maritime au littoral du Pas-de-Calais, en passant par le bassin lillois et l'Audomarois, un franc et généreux soleil domine largement. Plus au sud, le ciel se teinte d'un voile laiteux lumineux entre le Douaisis, le Cambrésis et le Valenciennois, laissant percer de belles apparitions solaires. En revanche, le temps demeure plus agité et instable du côté de l'Avesnois, du Ternois et sur le sud de la Côte d'Opale, où des averses restent fréquentes. Le vent de secteur sud-ouest à ouest souffle de manière soutenue, atteignant 60 à 75 km/h en rafales, et jusqu'à 85 km/h sur la façade littorale. Les températures maximales, de saison, oscillent entre 6°C à Avesnes-sur-Helpe et 9°C à Dunkerque, Boulogne-sur-Mer et Douai.
 
 🏖️ [4/6] MÉTÉO DES PLAGES (beach) -> Littoral J1 :
-🏖️ MÉTÉO DES PLAGES – CÔTE D’OPALE & CÔTE PICARDE (mardi 29 décembre 2026)
+🏖️ MÉTÉO DES PLAGES – CÔTE D’OPALE & CÔTE PICARDE (mercredi 30 décembre 2026)
 
 🌴 Dunkerque / Malo-les-Bains / Bray-Dunes
-🌧️ Circulation d'un flux océanique perturbé et humide sur la côte. Températures de 4°C le matin à 13°C l'après-midi.
+🌧️ Circulation d'un flux océanique perturbé et humide sur la côte. Températures de 7°C le matin à 12°C l'après-midi.
 🌊 Température de l’eau : 8°C à 9°C
 
 🌴 Le Touquet / Berck / Baie de Somme
-🌧️ Un ciel dominé par des passages nuageux denses accompagnés d'averses éparses ce mardi. Maximales autour de 13°C.
+🌧️ Un ciel dominé par des passages nuageux denses accompagnés d'averses éparses ce mercredi. Maximales autour de 12°C.
 🌊 Température de l’eau : 9°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (mercredi 30 décembre 2026)
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
 ⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
@@ -176,18 +164,18 @@ En conséquence, flux de Ouest-Nord-Ouest se renforçant progressivement jusqu'�
 🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mercredi, rares grisailles matinales très vite dissipées.
 
 📣 ACCROCHE TENDANCE (forecastLancement) :
-VERS UN TEMPS PLUS FRAIS
+UNE ANNÉE QUI DÉBUTE DANS LE VENT
 
-Après les éclaircies de jeudi, le temps restera humide pour le début de l’année, avec des températures en baisse.
+Vendredi s’annonce très venteux et humide, avant un week-end plus frais et contrasté. Dimanche matin, la neige pourrait faire son apparition vers Avesnes-sur-Helpe.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
-📉 Tendance – 3 jours suivants (jeudi 31 décembre au samedi 2 janvier)
+📉 Tendance – 3 jours suivants (vendredi 1 janvier au dimanche 3 janvier)
 
-▶ jeudi 31 décembre : La dernière journée de l’année débute sous les averses sur une grande partie de la région. L’après-midi, le soleil revient franchement de Lille à Dunkerque et Calais, mais les averses persistent notamment vers Arras, Valenciennes et le Boulonnais. Les températures reculent : 5 degrés le matin à Lille et 6 à Calais, puis 8 et 9 degrés au meilleur de la journée. Le vent de sud-ouest reste soutenu, avec des rafales jusqu’à 80 km/h à Berck.
+▶ vendredi 1 janvier : L’année débutera sous la pluie et dans un vent très soutenu. Les pluies faibles domineront notamment de Lille à Cambrai, tandis que les averses seront fréquentes vers Douai et sur une partie du littoral. Les rafales atteindront souvent 75 à 85 km/h dans les terres, jusqu’à 95 km/h à Calais et 100 km/h à Boulogne-sur-Mer. Le vent soufflera de sud dans une grande partie de l’intérieur, mais de nord-ouest vers Boulogne et Dunkerque. Le matin, il fera 2°C à Bailleul et 4°C à Lille ; l’après-midi, 6°C à Avesnes-sur-Helpe et 11°C à Calais.
 
-▶ vendredi 1 janvier : Le Nouvel An s’annonce humide, entre pluies faibles et averses sur l’ensemble de la région. La fraîcheur sera sensible dès le réveil, avec 2 degrés à Maubeuge et 4 à Calais ; l’après-midi, comptez respectivement 7 et 9 degrés. Le vent de sud à sud-ouest accompagnera cette journée, avec des rafales de 50 à 60 km/h dans les terres et jusqu’à 75 km/h vers Boulogne-sur-Mer.
+▶ samedi 2 janvier : Le temps sera plus contrasté et les températures baisseront. Le soleil s’imposera vers Arras, Lens et Douai, alors que la pluie ou les averses persisteront sur le littoral et vers Lille. Dans l’Avesnois, le ciel sera peu nuageux à Avesnes-sur-Helpe, mais plus chargé à Maubeuge. Au réveil, comptez 1°C à Arras et 4°C à Dunkerque ; les maximales iront de 4°C à Maubeuge à 7°C à Calais. Le vent d’ouest à nord-ouest restera soutenu, avec des rafales jusqu’à 85 km/h à Dunkerque.
 
-▶ samedi 2 janvier : Le temps reste perturbé et les températures baissent encore en journée. Les averses dominent dans le Nord, tandis que des pluies faibles concernent notamment l’Arrageois et le Ternois. Une éclaircie plus franche est attendue l’après-midi à Boulogne-sur-Mer. Le matin, il fera 2 degrés à Avesnes-sur-Helpe et 4 à Dunkerque ; les maximales atteindront 5 et 8 degrés. Le vent d’ouest à nord-ouest sera particulièrement sensible sur la côte, jusqu’à 75 km/h en rafales à Dunkerque.
+▶ dimanche 3 janvier : Le froid se maintiendra pour terminer le week-end. Après un réveil à -1°C à Avesnes-sur-Helpe et 0°C à Valenciennes, les maximales atteindront 5°C à Douai et 7°C à Dunkerque. De la neige est prévue le matin vers Avesnes-sur-Helpe, avant un passage à la pluie faible l’après-midi. Ailleurs, le soleil brillera notamment d’Arras à Douai, tandis que des pluies ou des averses toucheront encore Lille et une partie du littoral. Le vent de nord-ouest faiblira, avec des rafales atteignant 50 km/h à Calais et Dunkerque.
 
 
 --------------------------------------------------------------------------------
@@ -196,56 +184,50 @@ Après les éclaircies de jeudi, le temps restera humide pour le début de l’a
 --------------------------------------------------------------------------------
 
 📣 ACCROCHE JOUR 1 (summaryLancement) :
-UN MARDI DOUX ET CONTRASTÉ
+GRISAILLE, AVERSES ET DOUCEUR
 
-Quelques averses ouvrent la journée avant le retour d’éclaircies sur une bonne partie des Charentes. La grisaille résistera toutefois près de La Rochelle et vers Confolens.
+Un mercredi bien nuageux sur les Charentes, avec des averses surtout près de l’océan et un vent sensible sur les côtes.
 
 ☀️ [1/6] RÉSUMÉ SYNOPTIQUE DU JOUR (todaySummary) :
-DOUCEUR ET CIEL PARTAGÉ
+DOUCEUR GRISE ET VENTEUSE
 
-Ce mardi débute dans une ambiance souvent humide, avec des averses du littoral jusqu’à Jonzac et Confolens. Ailleurs, nuages et éclaircies se partagent le ciel, avec davantage de lumière vers Angoulême. Cet après-midi, les éclaircies gagnent du terrain, mais la grisaille résiste autour de La Rochelle, de l’île de Ré et de Confolens. Les températures atteignent 11 à 13 degrés, sous un vent très faible.
+La grisaille domine ce mercredi sur les deux Charentes, avec quelques averses et éclaircies dès le matin autour de La Rochelle. L’après-midi, les pluies et averses concernent surtout la Charente-Maritime, tandis que le ciel reste bien bouché vers l’Angoumois. Le vent de sud-ouest à ouest souffle sensiblement, avec des rafales proches de 70 km/h sur les îles et vers Royan. Les températures restent douces pour la saison, jusqu’à 12 à 13 degrés dans de nombreuses villes.
 
 🌅 [2/6] COMMENTAIRE CARTE MATIN (summaryMorning) -> Carte J1 Matin :
-L'ambiance s'annonce mitigée et souvent humide pour débuter ce mardi sur nos deux départements. 
+Le réveil s'effectue sous une chape de grisaille particulièrement tenace sur l'ensemble de nos deux départements. Les nuages bas dominent sans partage depuis les îles charentaises jusqu'aux terres du Cognaçais et de l'Angoumois, ne laissant pour l'instant filtrer aucun rayon de soleil. Une exception notable se dessine toutefois autour du pertuis d'Antioche et de La Rochelle, où de premières averses alternent déjà avec de courtes éclaircies. 
 
-Des averses entrecoupées d'éclaircies concernent d'abord le littoral, depuis l'île de Ré et La Rochelle jusqu'à Royan et l'île d'Oléron, avant de glisser vers la Haute-Saintonge autour de Jonzac et le nord-est de la Charente du côté de Confolens. En progressant vers l'intérieur, le temps reste sec mais contrasté : de belles périodes nuageuses alternent avec des éclaircies sur Rochefort, Saintes, Cognac et Saint-Jean-d'Angély, tandis que les nuages bas forment une couverture compacte de Ruffec à Jarnac et Barbezieux. Plus à l'est, Angoulême profite d'un soleil voilé plus lumineux.
+Dans cette ambiance très nébuleuse, le mercure reste particulièrement doux pour une fin décembre. Les minimales s'affichent déjà entre 6 et 7 degrés à Cognac, Angoulême ou Saintes, grimpant même jusqu'à 8 à 9 degrés sur le littoral aunisien et 10 degrés du côté des îles de Ré et d'Oléron. Ces valeurs progresseront d'ailleurs plus tard vers des maximales de 12 à 13 degrés.
 
-Les températures matinales affichent une certaine douceur pour la saison, avec 7 degrés à Surgères et Confolens, 8 degrés à La Rochelle, Saintes et Jonzac, et jusqu'à 9 degrés sur les îles. Elles grimperont plus tard jusqu'à 12 ou 13 degrés l'après-midi.
-
-Le vent reste très discret, soufflant entre 5 et 15 km/h de secteur ouest à nord-ouest.
+Le vent de secteur sud à sud-ouest souffle déjà de façon sensible, atteignant 30 à 35 km/h sur la façade atlantique, avec de puissantes rafales qui avoisinent les 70 km/h sur les côtes exposées et le littoral de Royan.
 
 🌞 [3/6] COMMENTAIRE CARTE APRÈS-MIDI (summaryAfternoon) -> Carte J1 Après-midi :
-Le ciel hésite encore pour cette deuxième partie de journée entre passages nuageux et belles apparitions du soleil. Sur la quasi-totalité des Charentes, les éclaircies parviennent à s’imposer au milieu des bancs de nuages, offrant une atmosphère lumineuse de la presqu'île d'Arvert jusqu'aux terres de Haute-Saintonge et d'Angoumois. Seules deux zones restent sous une chape de grisaille tenace : le secteur de La Rochelle, débordant vers l'île de Ré, ainsi que les hauteurs du Confolentais, où le plafond demeure totalement bouché. 
-
-Dans cette ambiance partagée, les températures maximales conservent une douceur très appréciable pour une fin décembre. Le thermomètre affiche 11 degrés du côté de Confolens, 12 degrés sous le ciel gris rochelais comme à Royan ou Saint-Jean-d'Angély, et grimpe jusqu'à 13 degrés à Saintes, Cognac, Jonzac ainsi que sur l'île d'Oléron. Le vent reste quant à lui très discret, soufflant à peine entre 5 et 15 km/h selon les secteurs, garantissant une fin de journée particulièrement calme.
+Une météo particulièrement agitée et humide s’impose sur notre région, avec un net contraste entre le littoral et l'intérieur des terres. En Charente-Maritime, les précipitations sont au rendez-vous : de la bruine ou de faibles pluies arrosent les environs de La Rochelle, tandis que des averses soutenues traversent le pays rochefortais. Plus au sud, entre les îles d'Oléron et de Ré, Marennes et la côte royannaise, des ondées alternent avec quelques timides éclaircies. Dans les terres, de la Saintonge à l'Angoumois, le ciel demeure uniformément gris et bouché sous une épaisse chape nuageuse. Le vent de sud-ouest à ouest souffle de manière sensible, atteignant 20 à 35 kilomètres par heure en moyenne, mais ce sont surtout les rafales qui retiennent l'attention : elles culminent à 65 kilomètres par heure sur le bassin rochelais et atteignent jusqu'à 70 kilomètres par heure sur les îles et le littoral de Royan. Côté thermomètre, une grande douceur hivernale prévaut, affichant 10 degrés à Ruffec et Barbezieux, 12 degrés à Angoulême, Cognac et Saintes, et jusqu'à 13 degrés sur la côte.
 
 📣 ACCROCHE JOUR 2 (summaryLancement2) :
-RETOUR DES AVERSES MERCREDI
+UN RÉVEILLON SOUS LES AVERSES
 
-Après une matinée contrastée, les averses gagneront une bonne partie des Charentes. Le vent se fera aussi plus sensible sur le littoral.
+Jeudi, les averses alterneront avec quelques éclaircies, dans un vent d’ouest particulièrement vigoureux sur le littoral et les îles.
 
 🌅 COMMENTAIRE CARTE MATIN J2 (summaryMorning2) -> Carte J2 Matin :
-En ce mercredi matin, les conditions météorologiques se révèlent contrastées à travers la région. Sur la façade littorale de Charente-Maritime, entre le pertuis d'Antioche, l'île de Ré et La Rochelle, le ciel se réveille sous une grisaille dense et totalement couverte. Plus au sud et dans l'intérieur des terres, vers la Saintonge, le Cognaçais et l'Angoumois, les nuages partagent l'espace avec de belles trouées ensoleillées. Sur les plaines du sud-ouest, des brumes et bancs de brouillard réduisent localement les visibilités à l'aube. 
-
-Côté mercure, la douceur océanique domine près des côtes avec huit degrés relevés à La Rochelle et six degrés du côté de Saintes et de Royan. Dans l'est des Charentes, l'ambiance est plus fraîche avec quatre à six degrés. Le vent de secteur sud à sud-ouest souffle modérément, atteignant déjà en rafales quarante-cinq à cinquante-cinq kilomètres par heure vers les caps exposés.
+Ce jeudi 31 décembre débute sous un ciel particulièrement changeant et agité sur l’ensemble de nos deux départements. Une succession d’averses parfois soutenues rythme la matinée, entrecoupée de brèves apparitions du soleil. Ce régime de giboulées s’accompagne d’un vent d'ouest vigoureux, soufflant nettement en rafales pour atteindre 80 à 85 km/h sur le littoral et les îles, et autour de 50 à 60 km/h dans les terres. Côté mercure, la fraîcheur domine sans excès avec des valeurs matinales positives. Le thermomètre affiche 5°C vers Confolens, 6°C à Angoulême, Cognac et Saintes, et 7°C à La Rochelle comme à Rochefort. La douceur océanique se fait légèrement plus sentir sur les côtes et les îles avec 8°C relevés à Royan, Marennes ou encore Saint-Pierre-d’Oléron.
 
 🌞 COMMENTAIRE CARTE APRÈS-MIDI J2 (summaryAfternoon2) -> Carte J2 Après-midi :
-Ce mercredi après-midi, les conditions météorologiques demeurent instables et humides sur l'ensemble des Charentes. Une perturbation océanique traverse le territoire, apportant des averses fréquentes entrecoupées de timides éclaircies, notamment entre le pertuis d'Antioche, l'estuaire de la Gironde et la Saintonge. Vers le sud du bassin de Jonzac ainsi que vers le Confolentais, les nuages restent prédominants mais les précipitations se montrent plus éparses. Plus à l'est, du côté d'Angoulême, la couverture nuageuse est particulièrement compacte et tenace. Le vent d'ouest à sud-ouest souffle de façon sensible, avec des rafales atteignant 45 à 55 km/h sur les rivages insulaires et le littoral. Les températures maximales, très douces pour la saison, oscillent entre 9 et 11 degrés dans les terres de Charente, et montent jusqu'à 12 ou 13 degrés de La Rochelle aux îles de Ré et d'Oléron.
+Pour ce jeudi 31 décembre après-midi, un régime d'averses instable concerne l'ensemble des Charentes. Des giboulées intermittentes alternent avec de brèves apparitions du soleil, depuis le littoral jusqu'aux terres charentaises. Ce ciel de traîne très actif s'accompagne d'un vent d'ouest particulièrement turbulent. Les rafales atteignent fréquemment 50 à 60 km/h dans l'intérieur, tandis qu'elles soufflent vigoureusement sur le domaine côtier avec des pointes approchant les 80 à 85 km/h entre le bassin d'Arcachon, la côte de Beauté et les îles charentaises. Côté thermomètre, les températures maximales demeurent de saison sans excès. Les valeurs oscillent généralement entre 9 et 10°C dans l'est du territoire, notamment vers Saint-Jean-d'Angély, Angoulême ou Cognac, pour culminer autour de 11°C à La Rochelle et jusqu'à 12°C sur les îles de Ré et d'Oléron.
 
 🏖️ [4/6] MÉTÉO DES PLAGES (beach) -> Littoral J1 :
-🏖️ MÉTÉO DES PLAGES – LITTORAL CHARENTAIS (mardi 29 décembre 2026)
+🏖️ MÉTÉO DES PLAGES – LITTORAL CHARENTAIS (mercredi 30 décembre 2026)
 
 🌴 La Rochelle / Île de Ré / Île d’Oléron
-🌧️ Circulation d'un flux océanique perturbé et humide sur le littoral charentais ce mardi.
-🌡️ Températures sur la côte : 7°C à 13°C
+🌧️ Circulation d'un flux océanique perturbé et humide sur le littoral charentais ce mercredi.
+🌡️ Températures sur la côte : 5°C à 13°C
 🌊 Température de l’eau : 11°C à 12°C
 
 🌴 Royan / Côte de Beauté / Rochefort
-🌧️ Un ciel dominé par des passages nuageux denses accompagnés d'averses éparses ce mardi, maximales autour de 13°C.
+🌧️ Un ciel dominé par des passages nuageux denses accompagnés d'averses éparses ce mercredi, maximales autour de 13°C.
 🌊 Température de l’eau : 12°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "AIGUILLON - FRONTIÈRE ESPAGNOLE" MIDI
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "AIGUILLON - FRONTIÈRE ESPAGNOLE" MIDI (mercredi 30 décembre 2026)
 📍 Origine Météo-France. 
 Bulletin côtier pour la bande des 20 milles, de l'anse de l'Aiguillon à la frontière espagnole, du mardi 29 décembre 2026 à 12H30 légales.
 
@@ -274,18 +256,18 @@ En conséquence, flux de Ouest-Nord-Ouest se renforçant progressivement jusqu'�
 🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mercredi, rares grisailles matinales très vite dissipées.
 
 📣 ACCROCHE TENDANCE (forecastLancement) :
-UN PASSAGE AGITÉ POUR LE NOUVEL AN
+DU VENT FORT AU RETOUR DU SOLEIL
 
-Averses et vent marqué accompagneront la fin de l’année et le premier janvier. Samedi, le soleil reviendra sur plusieurs secteurs, même si des pluies persisteront localement.
+Après un début d’année très venteux et humide, le temps restera perturbé samedi avant une amélioration dimanche, accompagnée de fraîcheur.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
-📉 Tendance – 3 jours suivants (jeudi 31 décembre au samedi 2 janvier)
+📉 Tendance – 3 jours suivants (vendredi 1 janvier au dimanche 3 janvier)
 
-▶ jeudi 31 décembre : La dernière journée de l’année s’annonce agitée, avec des averses sur l’ensemble des Charentes. Le vent d’ouest sera soutenu, avec des rafales de 50 à 60 km/h dans les terres, jusqu’à 70 à 80 km/h sur le littoral et les îles. Le matin, comptez 6 degrés à Angoulême et 8 à La Rochelle ; l’après-midi, les maximales atteindront respectivement 10 et 11 degrés, et 12 sur les îles.
+▶ vendredi 1 janvier : L’année débutera sous la pluie et dans un vent d’ouest à sud-ouest très soutenu. Des pluies faibles ou des averses concerneront les deux départements, avec encore des averses l’après-midi sur une grande partie de la Charente-Maritime. Les rafales pourront atteindre 85 à 95 km/h dans les terres et 100 à 110 km/h sur le littoral. Il fera 4 degrés le matin à Confolens et 9 à La Rochelle, puis 13 à 14 degrés dans de nombreuses villes.
 
-▶ vendredi 1 janvier : Pour commencer l’année, le temps restera humide et le vent se renforcera près des côtes. Les averses domineront, tandis que des pluies faibles concerneront notamment Angoulême et le Confolentais. Le vent d’ouest à sud-ouest pourra souffler en rafales jusqu’à 85 km/h à La Rochelle et 90 sur l’île de Ré. Les températures iront de 3 à 9 degrés à Confolens, de 8 à 12 à La Rochelle et de 7 à 13 à Royan.
+▶ samedi 2 janvier : Le vent faiblira, mais le temps restera humide. Les averses domineront notamment de Rochefort à Saintes, tandis que de faibles pluies persisteront à La Rochelle et vers Cognac. Le vent d’ouest à sud-ouest restera sensible, avec des rafales de 50 à 70 km/h, jusqu’à 80 sur Oléron. Après 5 degrés à Confolens et 8 à Rochefort le matin, les maximales atteindront 10 à 12 degrés.
 
-▶ samedi 2 janvier : Le soleil reviendra sur plusieurs secteurs, notamment de Rochefort à Saintes, mais aussi sur les îles et vers Cognac. Des pluies faibles persisteront toutefois à Royan, Jonzac et Barbezieux ; à Angoulême, le soleil prendra le relais l’après-midi. Le vent d’ouest à nord-ouest restera sensible, avec des rafales jusqu’à 70 à 75 km/h sur les îles. Comptez 3 à 9 degrés à Confolens, 6 à 10 à La Rochelle et 4 à 11 à Saintes.
+▶ dimanche 3 janvier : Retour du soleil sur l’essentiel des deux Charentes, mais dans une ambiance plus fraîche. Les nuages resteront toutefois présents sur l’île de Ré. Au réveil, les températures descendront à 1 degré vers Confolens, 2 à Saintes et 4 à La Rochelle. L’après-midi, il fera 8 degrés à Angoulême et 10 à Royan. Le vent de nord à nord-ouest sera moins fort, avec encore quelques rafales sur les îles.
 
 
 --------------------------------------------------------------------------------
@@ -294,53 +276,53 @@ Averses et vent marqué accompagneront la fin de l’année et le premier janvie
 --------------------------------------------------------------------------------
 
 📣 ACCROCHE JOUR 1 (summaryLancement) :
-UNE ACCALMIE DANS LA DOUCEUR
+UN MERCREDI GRIS ET VENTEUX
 
-Les averses matinales laissent place à un après-midi plus lumineux, mais le vent de sud-ouest reste bien présent.
+La douceur est au rendez-vous, mais les pluies faibles et le vent de sud-ouest donnent un tout autre visage à cette journée, avec de fortes rafales sur la côte.
 
 ☀️ [1/6] RÉSUMÉ SYNOPTIQUE DU JOUR (todaySummary) :
-DOUCEUR ET ACCALMIE VENTEUSE
+GRISAILLE, DOUCEUR ET VENT FORT
 
-Après une matinée changeante, marquée par des averses vers le sud du Pas-de-Calais et le Ponthieu, une accalmie se dessine pour l’après-midi. Les éclaircies alternent alors avec les nuages sur toute la région. La douceur s’impose, avec 11 à 13 degrés au meilleur de la journée, mais le vent de sud-ouest reste sensible, avec des rafales atteignant 65 km/h sur le littoral.
+Ce mercredi sera dominé par un ciel gris et humide, avec de faibles pluies ou de la bruine sur une grande partie de la région. Quelques éclaircies sont possibles vers Abbeville le matin, puis près de Marck dans l’après-midi. Le vent de sud-ouest sera bien présent, avec des rafales atteignant 80 à 85 km/h entre Boulogne-sur-Mer, Le Touquet et Groffliers. Malgré cette ambiance maussade, la douceur s’impose, avec 11 à 12 degrés au meilleur de la journée.
 
 🌅 [2/6] COMMENTAIRE CARTE MATIN (summaryMorning) -> Carte J1 Matin :
-Le ciel se montre bien changeant sur notre région en ce début de journée. Sur la façade maritime, du littoral de la Côte d'Opale jusqu'aux Flandres, les nuages alternent avec de belles apparitions du soleil, offrant une atmosphère lumineuse entre Leffrinckoucke, Gravelines et Boulogne-sur-Mer. En revanche, dès que l'on s'aventure vers le sud du Pas-de-Calais et l'intérieur des terres, le temps devient plus instable : des averses parfois soutenues mais entrecoupées d'éclaircies ponctuent la matinée, notamment autour de Lefaux, Groffliers, Cauchy-à-la-Tour ou encore Abbeville.
+L'ambiance s'annonce particulièrement maussade et humide pour débuter ce mercredi sur l'ensemble de la région. Un ciel bas et gris domine largement, distillant des pluies faibles continues ou de la bruine depuis le littoral dunkerquois jusqu'au Boulonnais, en passant par l'Audomarois et le bassin minier. Seul le secteur d'Abbeville, plus au sud, bénéficie d'un ciel un peu plus changeant où quelques éclaircies parviennent à s'intercaler entre deux averses.
 
-Côté thermomètre, le réveil s'effectue dans une relative douceur pour une fin décembre. On relève généralement 5 degrés dans l'Artois et l'Audomarois, de Remilly-Wirquin à Robecq, tandis que le mercure affiche 7 à 9 degrés en bord de mer, comme à Marck et au Touquet. Cet après-midi, les maximales grimperont jusqu'à 11 ou 12 degrés.
+Le vent de secteur sud-ouest souffle de manière soutenue, atteignant trente à quarante-cinq kilomètres par heure en moyenne. Les rafales sont particulièrement virulentes sur la côte, avec des pointes à soixante-dix kilomètres par heure vers Marck et Offekerque, et jusqu'à quatre-vingts à quatre-vingt-cinq kilomètres par heure sur les rivages de Boulogne-sur-Mer, du Touquet et de Groffliers.
 
-Le vent de secteur sud-ouest souffle de façon modérée à assez forte, avec des rafales régulières atteignant 55 à 65 km/h, renforçant l'impression d'agitation.
+Les températures au lever du jour affichent une grande douceur pour la saison, avec sept degrés à Remilly-Wirquin ou Cauchy-à-la-Tour, huit degrés à Gravelines et neuf degrés sur la Côte d'Opale. Les maximales atteindront quant à elles onze à douze degrés plus tard dans la journée.
 
 🌞 [3/6] COMMENTAIRE CARTE APRÈS-MIDI (summaryAfternoon) -> Carte J1 Après-midi :
-Une belle accalmie s’installe sur l’ensemble de nos régions après les ondées matinales. Le ciel se partage équitablement entre éclaircies lumineuses et passages nuageux inoffensifs, aussi bien sur le littoral que dans l'intérieur des terres. De la Côte d'Opale aux Flandres en passant par le Boulonnais et le Ponthieu, le temps reste sec et lumineux. 
+Le temps reste particulièrement maussade et agité sur l'ensemble de la région pour cette deuxième partie de journée. La grisaille domine sans partage, s'accompagnant d'un régime régulier de pluies faibles ou de bruines sur la quasi-totalité de nos secteurs. Seul le littoral calaisien, du côté de Marck, parvient à entrevoir de timides éclaircies entre deux ondées. 
 
-Le thermomètre affiche des valeurs particulièrement douces pour cette fin décembre. Nous atteignons 11 degrés au cœur de l'Artois, à Racquinghem, Remilly-Wirquin ou Robecq. Le long des plages, la douceur est encore plus marquée avec 12 degrés prévus de Dunkerque jusqu’à Boulogne-sur-Mer, et même une maximale de 13 degrés relevée du côté de Groffliers.
+Le vent de sud-ouest constitue le véritable fait marquant de la journée. Il souffle vigoureusement, en particulier le long des côtes où de fortes bourrasques atteignent 70 km/h vers Offekerque, et grimpent jusqu'à 85 km/h entre Boulogne-sur-Mer, Le Touquet et Groffliers, ainsi que 80 km/h dans le secteur de Lefaux. Dans les terres, le vent moyen reste soutenu avec des rafales voisines de 60 km/h.
 
-Le vent de secteur sud-ouest demeure toutefois bien sensible et brasse l'atmosphère. Il souffle en moyenne entre 30 et 40 kilomètres par heure, avec des pointes régulières atteignant 55 à 60 kilomètres par heure dans les terres, et jusqu'à 65 kilomètres par heure sur les zones côtières les plus exposées.
+Sous cette humidité permanente, la douceur demeure toutefois remarquable pour une fin décembre. Les températures maximales affichent généralement 11°C, que ce soit à Dunkerque, Saint-Omer, Béthune ou Montreuil, et culminent même jusqu'à 12°C à Marck, Groffliers et Abbeville.
 
 📣 ACCROCHE JOUR 2 (summaryLancement2) :
-UN MERCREDI HUMIDE ET VENTEUX
+DES ÉCLAIRCIES POUR FINIR L’ANNÉE
 
-Pluies faibles, bruines et averses rythment la journée, dans une ambiance toujours douce et agitée.
+Jeudi, le soleil fera de belles apparitions sur une partie de la région, tandis que les averses résisteront davantage vers la baie de Somme. Le vent restera soutenu.
 
 🌅 COMMENTAIRE CARTE MATIN J2 (summaryMorning2) -> Carte J2 Matin :
-Ce mercredi matin, les conditions météorologiques sont dominées par une perturbation active sur l’ensemble de la région. Un ciel uniformément couvert et bas s’accompagne de pluies faibles continues ou de bruines persistantes, de la plaine maritime jusqu’aux frontières picardes, en passant par le bassin minier et l'Audomarois. Seul le secteur du Boulonnais parvient à tirer son épingle du jeu avec un régime d'averses entrecoupé de brèves éclaircies. En parallèle, le vent de secteur sud-ouest souffle de façon sensible, avec des pointes atteignant 55 à 60 km/h dans les terres et jusqu'à 70 à 75 km/h le long du littoral de la Côte d'Opale. Dans ce flux maritime perturbé, les températures au lever du jour s'avèrent particulièrement douces pour la saison, oscillant entre 7°C du côté de Remilly-Wirquin et 9°C à Boulogne-sur-Mer ou au Touquet.
+Ce jeudi matin, les conditions météorologiques se révèlent particulièrement agitées et contrastées sur l'ensemble de la région. Si le littoral du Calaisis bénéficie de belles apparitions d'un soleil franc dès le lever du jour, l'instabilité domine nettement partout ailleurs. De fréquentes averses entrecoupées de courtes éclaircies balaient le Boulonnais, le Montreuillois ainsi que l'Artois, tandis que vers le sud de la Somme, un ciel plus sombre distille des pluies faibles et continues. Le vent de secteur ouest à sud-ouest souffle fort, avec des rafales atteignant 60 à 75 kilomètres par heure dans les terres et jusqu'à 85 kilomètres par heure sur la côte d'Opale. Au thermomètre, l'atmosphère reste homogène et fraîche, avec des températures minimales comprises entre 4 et 6 degrés, affichant 4 degrés vers Racquinghem ou Cauchy-à-la-Tour, et 6 degrés le long des plages à Boulogne-sur-Mer.
 
 🌞 COMMENTAIRE CARTE APRÈS-MIDI J2 (summaryAfternoon2) -> Carte J2 Après-midi :
-Ce mercredi après-midi reste dominé par un temps très humide et agité sur l'ensemble de la région. Une couverture nuageuse compacte et grise apporte des pluies faibles continues ou de la bruine sur une très large majorité des terres, de la Flandre maritime jusqu'à la Picardie en passant par l'Audomarois et le bassin minier. Seule la frange côtière, entre le Boulonnais et la baie de Canche, bénéficie de quelques brèves éclaircies entrecoupées d'averses passagères. Le vent de secteur sud-ouest souffle de manière soutenue, atteignant fréquemment 60 à 70 km/h en rafales, voire 75 km/h sur les caps exposés de la Côte d'Opale. Malgré ces précipitations récurrentes, la douceur océanique persiste avec des températures maximales très homogènes, oscillant généralement entre 10 et 11 degrés, avec une pointe à 12 degrés enregistrée vers Abbeville.
+Pour ce jeudi après-midi, un franc contraste s'installe sur la région. Le littoral de la Côte d'Opale, depuis le Boulonnais jusqu'au Dunkerquois, ainsi que l'Audomarois et le bassin minier profitent de très belles éclaircies sous un ciel largement ensoleillé. Plus au sud, entre le littoral picard, la baie de Somme et le Montreuillois, l'atmosphère reste plus agitée avec un régime d'averses intermittentes entrecoupées de courtes trouées lumineuses. Le vent de secteur sud-ouest à ouest souffle de manière soutenue, atteignant fréquemment 60 kilomètres par heure dans l'intérieur des terres et jusqu'à 85 kilomètres par heure en rafales le long de la côte. Côté températures, les maximales affichent une relative douceur pour une fin décembre, oscillant entre 6 et 8 degrés au cœur des terres, et grimpant jusqu'à 9 degrés sur le bord de mer.
 
 🏖️ [4/6] MÉTÉO DES PLAGES (beach) -> Littoral J1 :
-🏖️ MÉTÉO DES PLAGES – CÔTE D’OPALE & CÔTE PICARDE (mardi 29 décembre 2026)
+🏖️ MÉTÉO DES PLAGES – CÔTE D’OPALE & CÔTE PICARDE (mercredi 30 décembre 2026)
 
 🌴 Dunkerque / Malo-les-Bains / Bray-Dunes
-🌧️ Circulation d'un flux océanique perturbé et humide sur la côte. Températures de 5°C le matin à 13°C l'après-midi.
+🌧️ Circulation d'un flux océanique perturbé et humide sur la côte. Températures de 7°C le matin à 12°C l'après-midi.
 🌊 Température de l’eau : 8°C à 9°C
 
 🌴 Le Touquet / Berck / Baie de Somme
-🌧️ Un ciel dominé par des passages nuageux denses accompagnés d'averses éparses ce mardi. Maximales autour de 13°C.
+🌧️ Un ciel dominé par des passages nuageux denses accompagnés d'averses éparses ce mercredi. Maximales autour de 12°C.
 🌊 Température de l’eau : 9°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (mercredi 30 décembre 2026)
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
 ⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
@@ -370,18 +352,18 @@ En conséquence, flux de Ouest-Nord-Ouest se renforçant progressivement jusqu'�
 🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mercredi, rares grisailles matinales très vite dissipées.
 
 📣 ACCROCHE TENDANCE (forecastLancement) :
-UN DÉBUT D’ANNÉE PLUS FRAIS
+UN DÉBUT D’ANNÉE AGITÉ, PUIS PLUS FRAIS
 
-Après les éclaircies de jeudi sur une partie de la région, le temps reste humide pour les premiers jours de janvier, avec des températures en baisse.
+Après un vendredi marqué par les averses et de fortes rafales, le week-end restera souvent humide. Les températures baisseront et le vent faiblira dimanche.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
-📉 Tendance – 3 jours suivants (jeudi 31 décembre au samedi 2 janvier)
+📉 Tendance – 3 jours suivants (vendredi 1 janvier au dimanche 3 janvier)
 
-▶ jeudi 31 décembre : Pour le dernier jour de l’année, les averses dominent d’abord une bonne partie de la région, tandis que le soleil brille de Leffrinckoucke à Gravelines. L’après-midi, il revient également vers Calais et l’Artois, mais les averses persistent du Boulonnais au Ponthieu. Il fera 4 degrés au réveil à Robecq, 6 à Boulogne, puis 7 à Abbeville et 9 à Groffliers. Le vent d’ouest à sud-ouest reste soutenu, avec des rafales jusqu’à 75 km/h vers Groffliers.
+▶ vendredi 1 janvier : L’année débutera sous les averses et dans le vent. Les bourrasques pourront atteindre 100 km/h à Boulogne-sur-Mer et 95 km/h à Groffliers, tandis que les rafales resteront fortes dans les terres. Le vent soufflera de nord-ouest sur le nord du littoral, mais de secteurs sud à ouest ailleurs. Le matin, comptez 2 degrés à Leffrinckoucke et 4 à Boulogne ; l’après-midi, les maximales iront de 7 à 9 degrés.
 
-▶ vendredi 1 janvier : La nouvelle année débute sous un ciel humide. Des pluies faibles concernent notamment les Flandres et l’intérieur des terres, tandis que des averses circulent de Boulogne à Abbeville. Au réveil, comptez 2 degrés à Remilly-Wirquin et 4 à Boulogne ; l’après-midi, les maximales atteignent respectivement 7 et 8 degrés. Le vent, de secteur sud à ouest selon les secteurs, reste bien présent, avec des rafales jusqu’à 75 km/h à Boulogne.
+▶ samedi 2 janvier : Le temps restera souvent humide, avec des averses sur plusieurs secteurs côtiers et des pluies faibles notamment vers Saint-Omer et Boulogne-sur-Mer. Le soleil sera toutefois présent à Lefaux, Robecq et Cauchy-à-la-Tour. Le vent d’ouest à nord-ouest restera soutenu, avec des rafales jusqu’à 85 km/h vers Gravelines. Les températures baisseront : 1 degré le matin à Cauchy-à-la-Tour, 3 à Boulogne, puis 5 à 7 degrés l’après-midi.
 
-▶ samedi 2 janvier : Le temps reste humide et les températures baissent encore en journée. Des pluies faibles sont prévues sur une grande partie de la région, tandis que des averses touchent les Flandres maritimes. À Boulogne, le soleil revient l’après-midi après les averses matinales. Les températures vont de 2 à 6 degrés à Cauchy-à-la-Tour, de 4 à 8 à Gravelines. Le vent de nord-ouest souffle en rafales jusqu’à 70 km/h sur le littoral.
+▶ dimanche 3 janvier : Le vent de nord-ouest faiblira, même si quelques rafales proches de 50 km/h persisteront vers Gravelines et Marck. Les averses resteront présentes sur le nord du littoral, tandis que les pluies faibles concerneront notamment l’Audomarois et Le Touquet. Le soleil brillera à Lefaux et dans le bassin minier, et reviendra l’après-midi à Boulogne-sur-Mer. Au réveil, il fera 0 degré à Cauchy-à-la-Tour et 4 à Gravelines ; les maximales atteindront 5 à 7 degrés.
 
 
 --------------------------------------------------------------------------------
@@ -390,57 +372,57 @@ Après les éclaircies de jeudi sur une partie de la région, le temps reste hum
 --------------------------------------------------------------------------------
 
 📣 ACCROCHE JOUR 1 (summaryLancement) :
-DOUCEUR SOUS UN CIEL VARIABLE
+UNE JOURNÉE GRISE ET VENTEUSE
 
-Des averses aux éclaircies, le temps change de visage selon les secteurs ce mardi. Le littoral profite des plus belles périodes ensoleillées, dans une ambiance douce mais ventée.
+La pluie accompagne ce mercredi, dans une douceur marquée pour la saison. Le vent de sud-ouest souffle fort, particulièrement sur la Côte d’Opale.
 
 ☀️ [1/6] RÉSUMÉ SYNOPTIQUE DU JOUR (todaySummary) :
-DOUCEUR ET CIEL CHANGEANT
+DOUCEUR, PLUIE ET VENT
 
-Ce mardi, les averses concernent surtout l’Artois, le bassin minier et l’Avesnois en matinée, tandis que le littoral bénéficie des plus belles éclaircies. L’après-midi, le soleil reste bien présent vers Calais et Dunkerque, mais les nuages dominent davantage du Cambrésis à l’Avesnois, avec encore quelques ondées. La douceur s’impose, avec généralement 10 à 12 degrés au meilleur de la journée, localement 13 près de la mer. Le vent de sud-ouest reste sensible, avec des rafales jusqu’à 65 km/h près des caps.
+Ce mercredi, le temps reste bien humide sur toute la région, sous un ciel souvent gris. Quelques éclaircies accompagnent les averses le matin vers le Cambrésis et le Valenciennois, puis l’après-midi près du Calaisis. La douceur domine, avec 10 à 12 degrés au meilleur de la journée. Le vent de sud-ouest souffle fortement, jusqu’à 50 à 60 km/h en rafales dans les terres et 85 km/h sur la Côte d’Opale.
 
 🌅 [2/6] COMMENTAIRE CARTE MATIN (summaryMorning) -> Carte J1 Matin :
-Un ciel partagé et souvent instable domine notre région pour débuter ce mardi. De larges ondées entrecoupées de timides percées de soleil arrosent une grande partie de l'Artois, le bassin minier jusqu'au Hainaut et à l'Avesnois, avec même de petites pluies plus continues vers le Cambrésis. Plus au nord, entre la métropole lilloise, la Flandre et le Douaisis, le temps reste sec sous de beaux passages nuageux. Les conditions les plus lumineuses se cantonnent à la Côte d'Opale et au littoral dunkerquois, où le soleil s'impose largement. 
+L'ambiance s'annonce particulièrement maussade et humide sur l'ensemble de nos départements. Un ciel bas et gris délivre des pluies faibles continues, du littoral de la Côte d'Opale jusque dans les Flandres, le bassin minier et la métropole lilloise. En descendant vers le Cambrésis, le Valenciennois et le sud de l'Artois, l'atmosphère prend une tournure plus instable : les nuages alternent avec de brèves apparitions du soleil, entrecoupées de fréquentes averses. 
 
-Le vent de secteur sud-ouest souffle de manière modérée dans l'intérieur, mais se montre plus vigoureux près des rivages et sur les collines avec des rafales approchant 60 à 65 km/h vers le Boulonnais et le détroit. 
+Dans cette grisaille, la douceur domine nettement pour une fin décembre. Au lever du jour, le thermomètre affiche déjà 7 degrés à Saint-Omer comme à Hesdin, 8 degrés à Dunkerque et Lille, et jusqu'à 9 degrés enregistrés à Boulogne-sur-Mer ainsi qu'à Arras, avant des maximales qui atteindront 11 à 12 degrés au fil de la journée. 
 
-Du côté du thermomètre, l'ambiance demeure relativement douce pour la saison dès les premières heures du jour : comptez 5 degrés à Steenvoorde, 6 degrés à Arras ou Lille, et jusqu'à 8 à 9 degrés sur la façade maritime, avant des maximales qui atteindront 11 à 12 degrés l'après-midi.
+Le vent de secteur sud-ouest souffle vigoureusement sur toute la région. Il se montre particulièrement turbulent en bord de mer, où les rafales avoisinent les 70 km/h vers Calais et atteignent 85 km/h au Cap Gris-Nez comme au Touquet.
 
 🌞 [3/6] COMMENTAIRE CARTE APRÈS-MIDI (summaryAfternoon) -> Carte J1 Après-midi :
-Les conditions restent très changeantes sur notre région, avec une belle luminosité réservée au littoral de la Flandre et du Calaisis où le soleil domine largement. En descendant vers le Boulonnais, la métropole lilloise, le bassin minier et l'Arrageois, le ciel hésite constamment entre belles éclaircies et passages nuageux. Les nuages se font plus épais et compacts sur l'Avesnois, le Cambrésis et l'Audomarois, où la grisaille l'emporte. Quelques averses résiduelles se déclenchent encore par endroits, notamment du Ternois au sud de l'Avesnois, mais sous forme d'ondées brèves entrecoupées de trouées de ciel bleu. Le vent de secteur sud-ouest demeure sensible, soufflant en moyenne entre 20 et 35 km/h, avec des pointes de 45 à 55 km/h dans les terres et jusqu'à 65 km/h près des caps. Côté mercure, la douceur reste remarquable pour une fin décembre : comptez 9 à 10 degrés vers Maubeuge ou Troisvilles, 11 degrés à Lille, Valenciennes et Arras, et jusqu'à 12 à 13 degrés de la côte d'Opale aux rives de la mer du Nord.
+L'atmosphère reste particulièrement maussade et humide sur l'ensemble de la région pour ce mercredi après-midi. Une grisaille compacte domine sans partage, délivrant de fréquentes pluies faibles et de la bruine sur la quasi-totalité de nos départements. Seul le littoral du Calaisis parvient à tirer son épingle du jeu avec quelques timides éclaircies se faufilant entre les averses. 
+
+Le vent de secteur sud-ouest souffle de façon sensible dans les terres, avec des pointes atteignant 50 à 60 km/h de la métropole lilloise jusqu'à l'Avesnois. En bord de mer, la masse d'air se montre nettement plus turbulente : les rafales culminent à 70 km/h vers Attin et approchent les 85 km/h le long de la Côte d'Opale, notamment sur les caps exposés et vers Le Touquet.
+
+Malgré cette humidité omniprésente, les températures conservent une remarquable douceur pour une fin décembre. On relève généralement 10 degrés du côté de Saint-Hilaire-sur-Helpe ou de Fiefs, 11 degrés à Arras comme à Valenciennes, et jusqu'à 12 degrés à Lille, Douai et Dunkerque.
 
 📣 ACCROCHE JOUR 2 (summaryLancement2) :
-UN MERCREDI GRIS ET VENTEUX
+DES ÉCLAIRCIES POUR LE RÉVEILLON
 
-La pluie et la grisaille s’installent largement demain, accompagnées d’un vent soutenu. La douceur reste toutefois bien présente.
+Jeudi, les averses laisseront place à de belles éclaircies sur plusieurs secteurs, mais le vent restera soutenu et les températures baisseront.
 
 🌅 COMMENTAIRE CARTE MATIN J2 (summaryMorning2) -> Carte J2 Matin :
-Ce mercredi matin s'ouvre sous un ciel très maussade et largement perturbé sur l'ensemble de la région. Une couverture nuageuse compacte et grise s'est installée, distillant des pluies faibles continues et des bruines régulières du littoral dunkerquois jusqu'au bassin minier, ainsi que sur la métropole lilloise, l'Artois et l'Avesnois. Seule la côte du Boulonnais connaît une alternance d'averses et d'éclaircies fugaces. 
-
-Ce temps humide s'accompagne d'un vent de secteur sud à sud-ouest déjà bien turbulent, soufflant en rafales jusqu'à 55 à 60 km/h dans les terres et atteignant 70 à 80 km/h sur les caps exposés de la Côte d'Opale. 
-
-L'atmosphère demeure remarquablement douce pour une fin décembre. Les températures minimales au lever du jour affichent généralement 7 à 8°C dans l'intérieur des terres, et grimpent jusqu'à 9°C le long de la bande côtière.
+Ce jeudi matin, la région se réveille sous un temps instable et très agité. Les averses entrecoupées de timides éclaircies dominent sur la grande majorité des départements, du littoral boulonnais jusqu'au bassin minier et à l'Avesnois. Seul le secteur du Calaisis tire son épingle du jeu avec de belles apparitions du soleil dès les premières heures, tandis que vers l'Artois, quelques passages plus sombres et des bruines éparses sont observés. Le vent de secteur sud-ouest à ouest souffle de manière soutenue, atteignant 50 à 60 km/h dans les terres et jusqu'à 75 voire 85 km/h en rafales sur la façade maritime, renforçant la sensation de fraîcheur. Côté mercure, les températures minimales affichent une certaine douceur pour la saison, avec 3 degrés du côté de Saulty, 4 degrés à Arras ou Cambrai, 5 degrés à Lille et jusqu'à 6 ou 7 degrés en bord de mer.
 
 🌞 COMMENTAIRE CARTE APRÈS-MIDI J2 (summaryAfternoon2) -> Carte J2 Après-midi :
-Ce mercredi après-midi, les conditions météorologiques restent maussades et très humides sur l'ensemble des Hauts-de-France. Un ciel bas et uniformément gris recouvre l'intérieur des terres, distillant des pluies faibles continues ou de fréquentes bruines, de la métropole lilloise jusqu'au bassin minier et à l'Avesnois. Seul le littoral de la Côte d'Opale, entre le Boulonnais et Le Touquet, connaît un ciel plus variable où des averses alternent avec quelques timides trouées lumineuses.
+Pour cet après-midi du jeudi 31 décembre, le temps s'annonce contrasté à travers la région. 
 
-Le vent de secteur sud-ouest souffle de manière soutenue, atteignant 50 à 60 km/h en rafales dans les plaines et jusqu'à 75 voire 80 km/h sur les caps exposés.
+Sur la bordure maritime septentrionale, la Flandre et la métropole lilloise, les conditions restent très lumineuses avec un franc soleil bien établi. Vers le Douaisis, le Cambrésis et le Valenciennois, le ciel prend un aspect laiteux, laissant filtrer une belle clarté à travers un voile d'altitude. En revanche, de la côte d'Opale vers l'Artois, le Ternois et l'Avesnois, l'atmosphère est plus instable avec des averses ponctuelles alternant avec quelques éclaircies. 
 
-Malgré cette grisaille persistante, la douceur océanique s'impose largement pour la saison. Les températures maximales affichent 9°C à Saint-Hilaire-sur-Helpe, 10°C à Arras et Troisvilles, 11°C à Douai, Valenciennes et Dunkerque, culminant à 12°C sur le Calaisis.
+Le vent de secteur ouest à sud-ouest souffle vigoureusement, atteignant 50 à 60 km/h dans les terres et jusqu'à 75 voire 85 km/h en rafales sur le littoral exposé. Les températures maximales, bien fraîches, s'échelonnent de 6°C du côté de Maubeuge ou du Touquet à 9°C à Dunkerque.
 
 🏖️ [4/6] MÉTÉO DES PLAGES (beach) -> Littoral J1 :
-🏖️ MÉTÉO DES PLAGES – CÔTE D’OPALE & CÔTE PICARDE (mardi 29 décembre 2026)
+🏖️ MÉTÉO DES PLAGES – CÔTE D’OPALE & CÔTE PICARDE (mercredi 30 décembre 2026)
 
 🌴 Dunkerque / Malo-les-Bains / Bray-Dunes
-🌧️ Circulation d'un flux océanique perturbé et humide sur la côte. Températures de 4°C le matin à 12°C l'après-midi.
+🌧️ Circulation d'un flux océanique perturbé et humide sur la côte. Températures de 7°C le matin à 12°C l'après-midi.
 🌊 Température de l’eau : 11°C à 12°C
 
 🌴 Le Touquet / Berck / Baie de Somme
-🌧️ Un ciel dominé par des passages nuageux denses accompagnés d'averses éparses ce mardi. Maximales autour de 12°C.
+🌧️ Un ciel dominé par des passages nuageux denses accompagnés d'averses éparses ce mercredi. Maximales autour de 12°C.
 🌊 Température de l’eau : 12°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (mercredi 30 décembre 2026)
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
 ⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
@@ -470,18 +452,18 @@ En conséquence, flux de Ouest-Nord-Ouest se renforçant progressivement jusqu'�
 🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mercredi, rares grisailles matinales très vite dissipées.
 
 📣 ACCROCHE TENDANCE (forecastLancement) :
-VERS UN TEMPS PLUS FRAIS
+UNE NOUVELLE ANNÉE PLUS FRAÎCHE
 
-Après les éclaircies de jeudi, la nouvelle année débute dans une ambiance souvent humide. Les températures poursuivent leur baisse jusqu’à samedi.
+Après un vendredi pluvieux et très venteux, le week-end apportera davantage de contrastes dans le ciel et une baisse des températures.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
-📉 Tendance – 3 jours suivants (jeudi 31 décembre au samedi 2 janvier)
+📉 Tendance – 3 jours suivants (vendredi 1 janvier au dimanche 3 janvier)
 
-▶ jeudi 31 décembre : Pour le dernier jour de l’année, les averses sont fréquentes le matin, puis le soleil revient plus franchement l’après-midi de Lille aux Flandres et au Calaisis. Les ondées persistent notamment vers Valenciennes, Maubeuge et le Boulonnais. Les températures reculent : 3 degrés au réveil à Saulty, 5 à Lille, puis 8 à Lille et 9 à Boulogne. Le vent de sud-ouest souffle en rafales de 50 à 70 km/h.
+▶ vendredi 1 janvier : L’année débutera sous la pluie et dans le vent. Des averses concerneront une grande partie de la région, tandis que les pluies seront plutôt faibles à Lille, Arras et Valenciennes. Le vent soufflera souvent de sud dans les terres, avec des rafales de 75 à 85 km/h, et jusqu’à 105 km/h au Cap Gris-Nez. Les températures iront de 4 à 8 degrés à Lille et de 5 à 11 degrés à Calais.
 
-▶ vendredi 1 janvier : L’année débute sous un ciel bien humide. Pluies faibles et averses concernent la région tout au long de la journée, sans véritable amélioration annoncée. Le réveil est frais, avec 1 degré à Fiefs, 2 à Arras et 4 à Boulogne ; l’après-midi, le mercure atteint respectivement 6, 7 et 8 degrés. Le vent de sud à sud-ouest reste soutenu, avec des rafales jusqu’à 75 km/h sur la côte.
+▶ samedi 2 janvier : Le ciel sera plus contrasté, avec le retour du soleil vers Arras, Douai et Cambrai. Les pluies ou averses persisteront en revanche des Flandres à la métropole lilloise et sur une partie du littoral, tandis que l’Avesnois restera nuageux. Il fera plus froid : de 1 à 6 degrés à Arras et de 4 à 7 à Dunkerque. Le vent d’ouest à nord-ouest restera soutenu, surtout près de la mer.
 
-▶ samedi 2 janvier : Le temps reste souvent humide et devient plus frais encore l’après-midi. Des averses concernent notamment Lille, Valenciennes et Dunkerque, tandis que des pluies faibles persistent vers Arras. Quelques secteurs profitent toutefois du soleil, comme Saulty et le cap Gris-Nez ; à Boulogne, il revient l’après-midi. Comptez 2 degrés le matin à Maubeuge et 4 à Lille, puis 6 et 7 degrés. Le vent souffle d’ouest à nord-ouest, de sud-ouest vers l’Avesnois, avec des rafales jusqu’à 75 km/h à Dunkerque.
+▶ dimanche 3 janvier : La fraîcheur s’accentuera au réveil, avec quelques gelées locales : moins 1 degré à Saulty, zéro à Cambrai et 1 à Lille. L’après-midi, les maximales atteindront 4 degrés à Cambrai, 6 à Lille et 7 à Dunkerque. Le soleil dominera notamment de l’Artois au Cambrésis, mais les pluies ou averses resteront présentes sur plusieurs secteurs, notamment vers Lille et l’Avesnois. Le vent de nord-ouest sera moins fort.
 
 
 --------------------------------------------------------------------------------
@@ -490,49 +472,57 @@ Après les éclaircies de jeudi, la nouvelle année débute dans une ambiance so
 --------------------------------------------------------------------------------
 
 📣 ACCROCHE JOUR 1 (summaryLancement) :
-LA GRISAILLE GAGNE DU TERRAIN
+UNE JOURNÉE HUMIDE ET VENTEUSE
 
-Après quelques éclaircies matinales, les nuages et les petites pluies s’imposent sur une bonne partie de la Normandie, dans une atmosphère très douce.
+La pluie et les averses dominent en Normandie, accompagnées d’un vent soutenu. La douceur reste néanmoins au rendez-vous.
 
 ☀️ [1/6] RÉSUMÉ SYNOPTIQUE DU JOUR (todaySummary) :
-DOUCEUR SOUS UN CIEL DE PLUS EN PLUS GRIS
+PLUIE, VENT ET DOUCEUR
 
-Les éclaircies de la matinée laisseront progressivement place à un ciel bien chargé sur la Normandie, tandis que quelques bruines concernent déjà le secteur du Havre. Cet après-midi, les petites pluies gagneront notamment le Cotentin, le bassin caennais et le littoral cauchois, alors que la grisaille dominera de Rouen à Alençon. La douceur reste remarquable, avec 11 à 13 degrés au meilleur de la journée. Le vent de sud-ouest à ouest sera sensible sur les côtes, avec des rafales jusqu’à 60 km/h sur la pointe nord du Cotentin.
+La Normandie traverse une journée bien humide, sous un ciel souvent chargé. Aux pluies faibles et aux bruines qui dominent succèdent par endroits des averses et quelques éclaircies, notamment vers Caen et Cherbourg l’après-midi. Le vent de sud-ouest est soutenu, avec des rafales jusqu’à 70 km/h au Havre et 75 km/h vers Cherbourg. Malgré la grisaille, les températures atteignent 11 à 12 degrés ; la Manche est par ailleurs placée en vigilance jaune pour orages.
 
 🌅 [2/6] COMMENTAIRE CARTE MATIN (summaryMorning) -> Carte J1 Matin :
-Le ciel normand s'annonce globalement partagé en ce début de journée. Sur la grande majorité de nos départements, les bancs de nuages alternent avec de belles apparitions du soleil, offrant une ambiance lumineuse de la péninsule du Cotentin jusqu'aux confins de l'Eure. Seule exception notable : l'estuaire de la Seine, notamment autour du Havre, où une grisaille plus compacte s'accompagne de petites pluies faibles ou de bruines éparses.
+L'ambiance s'annonce particulièrement maussade et humide sur l'ensemble de la Normandie pour débuter cette journée. Les nuages bas dominent largement la région et s'accompagnent de précipitations généralisées. Sur une vaste bande littorale ainsi que vers l'est, de Cherbourg à Rouen en passant par Dieppe et Lisieux, le ciel reste bouché et distille des pluies faibles continues ou de la bruine. Plus au sud, entre le bassin caennais, le pays d'Évreux et l'Orne, les passages pluvieux prennent davantage la forme d'averses, entrecoupées de timides éclaircies.
 
-Côté thermomètre, le réveil s'effectue dans une atmosphère particulièrement douce pour une fin décembre. Les minimales affichent déjà six degrés à Évreux, Rouen ou Alençon, sept degrés du côté de Cherbourg et jusqu'à neuf degrés sur le littoral havrais, avant d'atteindre onze à treize degrés au meilleur de la journée.
+Les températures au lever du jour témoignent d'une grande douceur pour une fin décembre. On relève généralement 8 degrés à Rouen, Lisieux, Caen ou Cherbourg, et jusqu'à 9 degrés sur les rivages du Havre. Le thermomètre grimpera plus tard pour atteindre 11 à 12 degrés au meilleur de l'après-midi. 
 
-Le vent de secteur sud-ouest à ouest se fait toutefois bien remarquer, soufflant de manière modérée dans l'intérieur des terres, mais plus vigoureusement sur nos côtes. Prévoyez des rafales approchant cinquante kilomètres par heure vers Dieppe et Le Havre, et grimpant même jusqu'à soixante kilomètres par heure sur la pointe nord-cotentine.
+Le vent de secteur sud-ouest souffle de manière soutenue sur tout le territoire, avec des rafales notables qui atteignent 70 km/h au Havre et même 75 km/h du côté de la pointe du Cotentin.
 
 🌞 [3/6] COMMENTAIRE CARTE APRÈS-MIDI (summaryAfternoon) -> Carte J1 Après-midi :
-L'atmosphère reste bien humide et maussade sur une large partie de la Normandie. De fines pluies ou de la bruine concernent en effet la majeure partie du territoire, depuis les côtes de la Manche jusqu'au pays d'Auge. Du Cotentin au littoral du pays de Caux, en passant par le bassin caennais et le secteur de Lisieux, ces petites précipitations intermittentes dictent le tempo. Plus à l'est et vers le sud, entre l'agglomération rouennaise, l'Eure et l'Orne du côté d'Alençon, le ciel demeure totalement bouché, sous une épaisse couche de grisaille qui ne laisse filtrer aucune éclaircie. Dans cette ambiance automnale, la douceur persiste avec des températures maximales très homogènes, oscillant entre 11 degrés à Évreux et 13 degrés vers Cherbourg, avec 12 degrés attendus à Caen, Rouen et au Havre. Le vent de secteur sud-ouest à ouest souffle de manière modérée dans l'intérieur, mais se renforce sensiblement le long des côtes, avec des rafales pouvant atteindre 50 km/h sur les rivages de Seine-Maritime et jusqu'à 60 km/h sur la pointe nord-cotentine.
+L'atmosphère reste bien perturbée et humide sur l'ensemble de la Normandie pour cette deuxième partie de journée. 
+
+Du côté du Cotentin et du Calvados, le ciel alterne entre passages nuageux porteurs d'averses et timides éclaircies, notamment vers Cherbourg et Caen. En revanche, sur la Seine-Maritime, l'Eure ou encore l'Orne, la couverture nuageuse demeure compacte et s'accompagne de pluies faibles ou de bruines continues, comme à Rouen, Dieppe, Évreux et Alençon.
+
+Le vent de secteur sud-ouest souffle de manière soutenue sur toute la région. Il est particulièrement vigoureux le long du littoral, où les rafales atteignent 70 km/h au Havre et jusqu'à 75 km/h sur les côtes de la Manche à Cherbourg. Dans les terres, les bourrasques oscillent généralement entre 40 et 55 km/h.
+
+Malgré cette grisaille venteuse et pluvieuse, une grande douceur hivernale prédomine. Les températures maximales restent très homogènes sous abri, affichant 11 degrés à Dieppe, Évreux et Alençon, et grimpant jusqu'à 12 degrés à Rouen, Lisieux, Caen ainsi qu'au Havre.
 
 📣 ACCROCHE JOUR 2 (summaryLancement2) :
-UN MERCREDI HUMIDE ET VENTEUX
+AVEMSES ET ÉCLAIRCIES POUR LA SAINT-SYLVESTRE
 
-La pluie et la bruine accompagneront la journée, avec un vent soutenu, particulièrement sur les côtes. Quelques éclaircies reviendront entre les averses près du Cotentin et de l’estuaire de la Seine l’après-midi.
+Après une matinée contrastée, les averses gagneront une grande partie de la région. Le vent restera soutenu, surtout sur les côtes.
 
 🌅 COMMENTAIRE CARTE MATIN J2 (summaryMorning2) -> Carte J2 Matin :
-Ce mercredi matin s’ouvre sous un ciel uniformément gris et maussade sur l’ensemble de la Normandie. Une perturbation océanique traverse la région d’ouest en est, apportant de faibles pluies continues et de la bruine du Cotentin jusqu’au pays de Caux et à la vallée de la Seine. Aucune éclaircie n'est attendue pour le début de journée. Le vent de secteur sud-ouest souffle de manière sensible, avec des rafales atteignant 45 à 55 km/h dans les terres, et jusqu'à 65 voire 70 km/h sur les caps exposés du littoral de la Manche. Malgré cette humidité dominante, la masse d'air reste remarquablement douce pour une fin décembre. Les températures minimales au lever du jour affichent généralement 8 °C à Caen, Cherbourg, Lisieux et Alençon, et grimpent jusqu'à 9 °C à Rouen, Évreux ainsi qu'au Havre.
+Ce jeudi 31 décembre débute sous une atmosphère contrastée et nettement agitée en Normandie. Le littoral de la Manche et de la Seine-Maritime est exposé dès les premières heures à un régime d'averses alternant avec quelques trouées lumineuses, notamment vers Cherbourg, Le Havre et Dieppe. Dans l'intérieur des terres, les conditions demeurent plus clémentes avec un ciel partagé entre éclaircies et passages nuageux du pays d'Auge jusqu'au Rouennais et à l'Orne, tandis qu'un soleil voilé filtre la lumière sur les plaines de Caen et de l'Eure. Le vent de secteur sud-ouest souffle activement, générant de vigoureuses rafales atteignant 70 à 75 km/h sur les côtes exposées et jusqu'à 60 km/h dans les terres. Les températures minimales, douces pour une fin décembre, s'échelonnent entre 4°C à Alençon, 5°C à Rouen et Caen, et grimpent jusqu'à 7°C sur le littoral havrais et cherbourgeois.
 
 🌞 COMMENTAIRE CARTE APRÈS-MIDI J2 (summaryAfternoon2) -> Carte J2 Après-midi :
-Ce mercredi après-midi, les conditions restent particulièrement humides et agitées sur l'ensemble de la Normandie. À l'intérieur des terres, de la plaine de Caen jusqu'au pays de Caux en passant par l'Eure et l'Orne, un ciel très chargé continue de délivrer des pluies faibles ou des bruines intermittentes. Vers le littoral de la Manche, notamment sur le nord du Cotentin et autour de l'estuaire de la Seine, une amélioration timide se dessine avec un ciel de traîne alternant entre belles éclaircies et averses passagères. Le vent de secteur sud-ouest souffle de manière soutenue, atteignant 50 km/h dans les terres et jusqu'à 65 voire 70 km/h en rafales le long des côtes exposées. Malgré cette grisaille dominante, la douceur océanique persiste avec des températures maximales homogènes, affichant 11 degrés à Alençon et Dieppe, et jusqu'à 12 degrés à Rouen, Evreux, Caen et Cherbourg.
+Ce jeudi après-midi, un ciel de traîne dynamique s'installe sur l'ensemble de la Normandie. De fréquentes averses alternent avec de belles éclaircies, touchant le littoral comme l'intérieur des terres, de Cherbourg jusqu'à Évreux en passant par Caen, Lisieux et Rouen. Seul le sud de la région, du côté d'Alençon, conserve une grisaille compacte sous un ciel totalement couvert.
+
+Le vent de secteur sud-ouest souffle de manière soutenue, atteignant cinquante à soixante kilomètres par heure en rafales dans les terres, et jusqu'à soixante-quinze kilomètres par heure sur les côtes de la Manche. Les températures maximales restent très homogènes et douces pour la saison, oscillant généralement autour de neuf degrés au Havre, à Dieppe ainsi qu'à Rouen. Le thermomètre affiche sept degrés vers Alençon et culmine jusqu'à onze degrés à la pointe du Cotentin.
 
 🏖️ [4/6] MÉTÉO DES PLAGES (beach) -> Littoral J1 :
-🏖️ MÉTÉO DES PLAGES – CÔTE D’ALBÂTRE & MANCHE (mardi 29 décembre 2026)
+🏖️ MÉTÉO DES PLAGES – CÔTE D’ALBÂTRE & MANCHE (mercredi 30 décembre 2026)
 
 🌴 Le Havre / Deauville / Cabourg
-🌧️ Circulation d'un flux océanique perturbé et humide ce mardi. Températures sur les plages : 6°C à 13°C.
+🌧️ Circulation d'un flux océanique perturbé et humide ce mercredi. Températures sur les plages : 8°C à 12°C.
 🌊 Température de l’eau : 9°C à 10°C
 
 🌴 Dieppe / Fécamp / Cherbourg
-🌧️ Un ciel dominé par des passages nuageux denses accompagnés d'averses éparses ce mardi, avec des maximales de 13°C.
+🌧️ Un ciel dominé par des passages nuageux denses accompagnés d'averses éparses ce mercredi, avec des maximales de 12°C.
 🌊 Température de l’eau : 9°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "BAIE DE SOMME - LA HAGUE" MIDI
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "BAIE DE SOMME - LA HAGUE" MIDI (mercredi 30 décembre 2026)
 📍 Origine Météo-France. 
 Bulletin côtier pour la bande des 20 milles, de la baie de Somme au cap de la Hague, du mardi 29 décembre 2026 à 12H30 légales.
 
@@ -562,16 +552,16 @@ En conséquence, flux de Ouest-Nord-Ouest se renforçant progressivement jusqu'�
 🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mercredi, rares grisailles matinales très vite dissipées.
 
 📣 ACCROCHE TENDANCE (forecastLancement) :
-UN PASSAGE À LA NOUVELLE ANNÉE AGITÉ
+UN DÉBUT D’ANNÉE AGITÉ
 
-La douceur reculera jeudi et le vent se renforcera pour le début de l’année. Les averses resteront présentes sur une grande partie de la région jusqu’à samedi.
+Le vent sera particulièrement fort vendredi, avant de faiblir samedi. Dimanche, le soleil reviendra dans une partie de la région, mais les averses résisteront ailleurs.
 
 📉 TENDANCE PROCHAINS JOURS (forecastRaw) :
-📉 Tendance – 3 jours suivants (jeudi 31 décembre au samedi 2 janvier)
+📉 Tendance – 3 jours suivants (vendredi 1 janvier au dimanche 3 janvier)
 
-▶ jeudi 31 décembre : Pour la dernière journée de l’année, les averses seront fréquentes, notamment de Cherbourg au Havre et jusqu’à Rouen. Le ciel restera plus simplement nuageux à Caen l’après-midi, couvert vers Alençon. Les températures marqueront une baisse : 5 degrés au réveil à Caen, 7 au Havre, puis 8 et 9 degrés l’après-midi. Le vent de sud-ouest à ouest soufflera en rafales, jusqu’à 75 km/h au Havre.
+▶ vendredi 1 janvier : Le nouvel an débutera sous un temps très agité. Les rafales pourront atteindre 85 km/h à Rouen, 95 à Caen et jusqu’à 110 au Havre et à Cherbourg. Le vent soufflera souvent d’ouest à sud-ouest, mais de sud à Rouen et de nord-ouest à Dieppe. La pluie ou les averses du matin laisseront place aux averses l’après-midi. Comptez 4 degrés au réveil à Alençon, 7 à Cherbourg, puis 8 au mieux à Dieppe et 12 à Cherbourg.
 
-▶ vendredi 1 janvier : L’année commencera sous un temps agité, avec des averses sur une grande partie de la région. Des pluies faibles sont également attendues le matin vers Évreux et Alençon. Le vent se renforcera, avec des rafales jusqu’à 85 km/h au Havre et à Cherbourg : il soufflera d’ouest au Havre, de nord-ouest à Cherbourg, et plutôt de sud à sud-ouest dans les terres. Comptez 2 degrés le matin à Alençon, 3 à Rouen, puis 8 à 10 degrés l’après-midi.
+▶ samedi 2 janvier : Le vent faiblira, même si les rafales pourront encore atteindre 75 km/h au Havre et à Dieppe. Il soufflera d’ouest dans l’intérieur et de nord-ouest sur ces côtes. Le temps restera humide : les averses concerneront le littoral, tandis que les pluies faibles du matin évolueront en averses vers Rouen, Caen et Lisieux. Les températures baisseront, avec 3 degrés le matin à Rouen et 7 à Cherbourg, puis 7 à Évreux et 9 au Havre l’après-midi.
 
-▶ samedi 2 janvier : Le temps restera humide et venteux. Les averses concerneront notamment les côtes et le pays d’Auge, tandis que de faibles pluies persisteront vers Rouen et Évreux. À Alençon, le soleil pourrait revenir l’après-midi après une matinée pluvieuse. Les minimales iront de 3 degrés à Évreux à 7 au Havre ; les maximales atteindront 8 à 9 degrés. Le vent d’ouest à nord-ouest restera soutenu, avec des rafales jusqu’à 85 km/h au Havre.
+▶ dimanche 3 janvier : Une journée plus contrastée se dessine, avec le retour du soleil à Rouen, Évreux et Alençon. Les averses persisteront toutefois vers Caen, Cherbourg et Dieppe, tandis que Le Havre restera sous une pluie faible. Le matin sera plus frais : 0 degré à Alençon et 5 à Cherbourg. Au meilleur de la journée, comptez 7 degrés à Rouen et 9 à Cherbourg. Le vent soufflera de nord-ouest, et de nord à Cherbourg, où les rafales atteindront 55 km/h.
 
