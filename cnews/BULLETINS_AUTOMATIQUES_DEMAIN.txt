@@ -1,6 +1,6 @@
 ================================================================================
 📡 RAPPORT EXHAUSTIF DES PRÉVISIONS VISUELLES (MODE VISIO EN PLATEAU)
-DATE CIBLE : MERCREDI 30 DÉCEMBRE 2026
+DATE CIBLE : JEUDI 31 DÉCEMBRE 2026
 FICHIER SOURCE : /home/runner/work/meteo-kappa/meteo-kappa/cnews/BULLETINS_AUTOMATIQUES_DEMAIN.json
 ================================================================================
 
@@ -45,10 +45,11 @@ Ce jeudi matin, les conditions météo se révèlent très agitées sur une gran
 Pour cet après-midi du jeudi 31 décembre, un temps agité et instable domine sur une très large majorité du pays. De la Bretagne au Sud-Ouest en passant par le bassin parisien, le Centre et le Nord-Est, de fréquentes averses ponctuent la journée, entrecoupées de timides éclaircies. Le vent d'ouest souffle d'ailleurs avec vigueur, atteignant jusqu'à 90 km/h en rafales sur la côte basque et 80 km/h sur le littoral charentais. Vers les Alpes du Nord, les précipitations se transforment en chutes de neige dès moyenne altitude. À l'inverse, le pourtour méditerranéen ainsi que la vallée du Rhône et l'extrême Nord profitent d'un généreux soleil, malgré une tramontane sensible. Côté températures, la douceur océanique résiste avec 9 degrés à Paris, 12 à Bordeaux, 13 à Brest, tandis que le thermomètre grimpe jusqu'à 16 degrés à Nice et 17 degrés à Bastia.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Passages pluvieux ou averses intermittentes ce mercredi notamment vers Lille, Laon, Rouen (cumuls de 14.2 mm).
-🌬️ Vent & Rafales : Coup de vent marqué ce mercredi avec des rafales atteignant 80 km/h sur les zones exposées.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mercredi.
-🌫️ Brouillards & Visibilité : Bancs de brumes ou brouillards denses à l'aube ce mercredi, se dissipant en cours de matinée.
+⚠️ Coup de vent violent : Rafales tempétueuses pouvant atteindre 100 km/h ce jeudi.
+🌧️ Pluies & Humidité : Pluies soutenues et régulières ce jeudi avec des cumuls notables (jusqu'à 26.3 mm localement).
+🌬️ Vent & Rafales : Coup de vent marqué ce jeudi avec des rafales atteignant 100 km/h sur les zones exposées.
+⚡ Risque Orageux : Risque d'instabilité orageuse locale l'après-midi ou en soirée ce jeudi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
 🏔️ Météo montagne
 
     Alpes : Conditions froides et sèches ce mercredi. Gelées matinales généralisées en altitude, températures maximales fraîches en vallée. Isotherme 0°C oscillant vers 2200m.
@@ -134,34 +135,33 @@ Ce jeudi après-midi voit une nette amélioration s'imposer sur la moitié nord 
 🌊 Température de l’eau : 9°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (mercredi 30 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
 ⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
-• Avis de grand frais.
-• Valable du mardi 29 décembre à 19H00 UTC au mercredi 30 décembre à 09H00 UTC
-• VENT : Sud-Ouest 7. Rafales.
+• Avis de Grand Frais à Coup de Vent.
+• En cours et valable jusqu'au mercredi 30 décembre à 10H00 UTC
+• VENT : Sud-Ouest 7, parfois 8. Rafales.
+• Reprise du mercredi 30 décembre à 22H00 UTC au jeudi 31 décembre à 04H00 UTC
 
-🌐 Situation générale : Dépression 982 hPa mer de Norvège. Nouvelle dépression prévue 979 hPa sur Féroé mercredi, peu de changements. Anticyclone se renforçant 1038 hPa sur les Açores jeudi.
-En conséquence, flux de Ouest-Nord-Ouest se renforçant progressivement jusqu'à jeudi.
+🌐 Situation générale : Dépression 979 hPa au nord immédiat des Hébrides, se décalant vers le sud-est, prévue 981 hPa au nord de la Mer du Nord demain midi. Front froid sur la Manche ce matin, prévue traverser le Golfe de Gascogne cet après-midi. A l'arrière, régime de traîne de Nord-Ouest très active sur le Golfe de Gascogne. Dorsale des Açores se renforçant 1020 à 1025 hPa sur la péninsule ibérique en journée.
 
-📅 Prévisions pour la journée du mercredi 30 décembre :
-🌬️ VENT : Sud-Ouest mollissant 5 à 6, parfois 7 en Manche, le matin, et 4 à 5 à la mi-journée, puis fraîchissant 5 à 6 en soirée. Rafales.
-🌊 MER : agitée, parfois forte en Manche le matin.
-🌊 HOULE : Sud-Ouest 1.5 à 2 m en Manche.
-⛅ TEMPS : pluie le matin puis averses l'après-midi.
-👁️ VISIBILITE : mauvaise sous précipitations.
+📅 Prévisions pour la journée du jeudi 31 décembre :
+🌬️ VENT : Ouest 5 à 6, fraîchissant 6 à 7 en fin de matinée. Rafales.
+🌊 MER : agitée à forte en Manche, mais agitée en Mer du Nord.
+🌊 HOULE : Sud-Ouest 0.5 à 1 m, jusqu'à 1.5 m l'après-midi.
+⛅ TEMPS : averses, parfois orageuses.
+👁️ VISIBILITE : bonne, parfois mauvaise sous averses.
 
-📉 Tendance pour la nuit du 30 au 31, et la journée du jeudi 31 décembre :
-• VENT : Sud-Ouest 5 à 6, parfois 7 en Manche, virant Ouest le matin. Rafales.
-• MER : agitée à forte, localement agitée en mer du Nord.
+📉 Tendance pour la nuit du 31  au 1, et la journée du vendredi 1 janvier :
+• VENT : Ouest 5 à 6, fraîchissant sud 6 à 7 en matinée, puis s'orientant secteur Nord l'après-midi. Fortes rafales.
+• MER : agitée à forte en Manche, mais agitée en Mer du Nord.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-⚠️ Coup de vent violent : Rafales tempétueuses pouvant atteindre 85 km/h ce mercredi.
-🌧️ Pluies & Humidité : Pluies soutenues et régulières ce mercredi avec des cumuls notables (jusqu'à 52.0 mm localement).
-🌬️ Vent & Rafales : Coup de vent marqué ce mercredi avec des rafales atteignant 85 km/h sur les zones exposées.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mercredi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mercredi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Pluies soutenues et régulières ce jeudi avec des cumuls notables (jusqu'à 15.2 mm localement).
+🌬️ Vent & Rafales : Coup de vent marqué ce jeudi avec des rafales atteignant 80 km/h sur les zones exposées.
+⚡ Risque Orageux : Risque d'instabilité orageuse locale l'après-midi ou en soirée ce jeudi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
 
 📣 ACCROCHE TENDANCE (forecastLancement) :
 UNE ANNÉE QUI DÉBUTE DANS LE VENT
@@ -227,33 +227,34 @@ Pour ce jeudi 31 décembre après-midi, un régime d'averses instable concerne l
 🌊 Température de l’eau : 12°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "AIGUILLON - FRONTIÈRE ESPAGNOLE" MIDI (mercredi 30 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "AIGUILLON - FRONTIÈRE ESPAGNOLE" MIDI
 📍 Origine Météo-France. 
-Bulletin côtier pour la bande des 20 milles, de l'anse de l'Aiguillon à la frontière espagnole, du mardi 29 décembre 2026 à 12H30 légales.
+Bulletin côtier pour la bande des 20 milles, de l'anse de l'Aiguillon à la frontière espagnole, du mercredi 30 décembre 2026 à 12H30 légales.
 
-⚠️ AVIS DE SÉCURITÉ : Pas d'avis de vent fort en cours ni prévu.
+⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
+• Avis de Grand Frais à Coup de Vent.
+• Valable du mercredi 30 décembre à 20H00 UTC au jeudi 31 décembre à 06H00 UTC au moins
+• VENT : Ouest 7 à 8 par l'ouest. Fortes rafales.
 
-🌐 Situation générale : Dépression 982 hPa mer de Norvège. Nouvelle dépression prévue 979 hPa sur Féroé mercredi, peu de changements. Anticyclone se renforçant 1038 hPa sur les Açores jeudi.
-En conséquence, flux de Ouest-Nord-Ouest se renforçant progressivement jusqu'à jeudi.
+🌐 Situation générale : Dépression 979 hPa au nord immédiat des Hébrides, se décalant vers le sud-est, prévue 981 hPa au nord de la Mer du Nord demain midi. Front froid sur la Manche ce matin, prévue traverser le Golfe de Gascogne cet après-midi. A l'arrière, régime de traîne de Nord-Ouest très active sur le Golfe de Gascogne. Dorsale des Açores se renforçant 1020 à 1025 hPa sur la péninsule ibérique en journée.
 
-📅 Prévisions pour la journée du mercredi 30 décembre :
-🌬️ VENT : 
-- au nord d'Arcachon : Sud à Sud-Ouest 4 à 5, fraîchissant Sud-Ouest 5 à 6 à la mi-journée puis virant Ouest à Nord-Ouest en fin de journée. Rafales, localement fortes sous averses.
-- au sud d'Arcachon : Sud 2 à 3, virant Ouest à Sud-Ouest 4 à 5 à la mi-journée puis fraîchissant 5 à 6 par le nord l'après-midi. Rafales, localement fortes sous averses.
-🌊 MER : agitée, devenant forte l'après-midi.
-🌊 HOULE : longue de Nord-Ouest 1.5 à 2 m.
-⛅ TEMPS : ciel très nuageux à couvert, pluie par le nord l'après-midi.
-👁️ VISIBILITE : mauvaise sous pluie.
+📅 Prévisions pour la journée du jeudi 31 décembre :
+🌬️ VENT : Ouest à Nord-Ouest 6 à 7, parfois 8 sous grains. Fortes rafales.
+🌊 MER : devenant très forte à grosse.
+🌊 HOULE : longue d'Ouest à Nord-Ouest 2 à 4 m, s'amplifiant progressivement 4 à 6 m l'après-midi.
+⛅ TEMPS : averses ou grains, parfois orageux.
+👁️ VISIBILITE : bonne, parfois mauvaise sous précipitations.
 
-📉 Tendance pour la nuit du 30 au 31, et la journée du jeudi 31 décembre :
-• VENT : fraîchissant Ouest 6 à 7 en soirée, avec menace de 8 sur côte Basque en fin de nuit, virant Ouest à Nord-Ouest le matin. Rafales, localement fortes sous averses.
-• MER : devenant forte à très forte, et très forte à Grosse le matin.
+📉 Tendance pour la nuit du 31  au 1, et la journée du vendredi 1 janvier :
+• VENT : Ouest 6 à 7, fraîchissant 8 à 9 en matinée. Fortes rafales.
+• MER : très forte à grosse, s'amplifiant grosse l'après-midi, passagèrement très grosse vers le large.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Passages pluvieux ou averses intermittentes ce mercredi notamment vers La Rochelle, Rochefort, Saintes (cumuls de 10.8 mm).
-🌬️ Vent & Rafales : Vent modéré à assez fort ce mercredi, pointes de 70 km/h possibles sous les averses.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mercredi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mercredi, rares grisailles matinales très vite dissipées.
+⚠️ Coup de vent violent : Rafales tempétueuses pouvant atteindre 100 km/h ce jeudi.
+🌧️ Pluies & Humidité : Pluies soutenues et régulières ce jeudi avec des cumuls notables (jusqu'à 22.4 mm localement).
+🌬️ Vent & Rafales : Coup de vent marqué ce jeudi avec des rafales atteignant 100 km/h sur les zones exposées.
+⚡ Risque Orageux : Risque d'instabilité orageuse locale l'après-midi ou en soirée ce jeudi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
 
 📣 ACCROCHE TENDANCE (forecastLancement) :
 DU VENT FORT AU RETOUR DU SOLEIL
@@ -322,34 +323,33 @@ Pour ce jeudi après-midi, un franc contraste s'installe sur la région. Le litt
 🌊 Température de l’eau : 9°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (mercredi 30 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
 ⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
-• Avis de grand frais.
-• Valable du mardi 29 décembre à 19H00 UTC au mercredi 30 décembre à 09H00 UTC
-• VENT : Sud-Ouest 7. Rafales.
+• Avis de Grand Frais à Coup de Vent.
+• En cours et valable jusqu'au mercredi 30 décembre à 10H00 UTC
+• VENT : Sud-Ouest 7, parfois 8. Rafales.
+• Reprise du mercredi 30 décembre à 22H00 UTC au jeudi 31 décembre à 04H00 UTC
 
-🌐 Situation générale : Dépression 982 hPa mer de Norvège. Nouvelle dépression prévue 979 hPa sur Féroé mercredi, peu de changements. Anticyclone se renforçant 1038 hPa sur les Açores jeudi.
-En conséquence, flux de Ouest-Nord-Ouest se renforçant progressivement jusqu'à jeudi.
+🌐 Situation générale : Dépression 979 hPa au nord immédiat des Hébrides, se décalant vers le sud-est, prévue 981 hPa au nord de la Mer du Nord demain midi. Front froid sur la Manche ce matin, prévue traverser le Golfe de Gascogne cet après-midi. A l'arrière, régime de traîne de Nord-Ouest très active sur le Golfe de Gascogne. Dorsale des Açores se renforçant 1020 à 1025 hPa sur la péninsule ibérique en journée.
 
-📅 Prévisions pour la journée du mercredi 30 décembre :
-🌬️ VENT : Sud-Ouest mollissant 5 à 6, parfois 7 en Manche, le matin, et 4 à 5 à la mi-journée, puis fraîchissant 5 à 6 en soirée. Rafales.
-🌊 MER : agitée, parfois forte en Manche le matin.
-🌊 HOULE : Sud-Ouest 1.5 à 2 m en Manche.
-⛅ TEMPS : pluie le matin puis averses l'après-midi.
-👁️ VISIBILITE : mauvaise sous précipitations.
+📅 Prévisions pour la journée du jeudi 31 décembre :
+🌬️ VENT : Ouest 5 à 6, fraîchissant 6 à 7 en fin de matinée. Rafales.
+🌊 MER : agitée à forte en Manche, mais agitée en Mer du Nord.
+🌊 HOULE : Sud-Ouest 0.5 à 1 m, jusqu'à 1.5 m l'après-midi.
+⛅ TEMPS : averses, parfois orageuses.
+👁️ VISIBILITE : bonne, parfois mauvaise sous averses.
 
-📉 Tendance pour la nuit du 30 au 31, et la journée du jeudi 31 décembre :
-• VENT : Sud-Ouest 5 à 6, parfois 7 en Manche, virant Ouest le matin. Rafales.
-• MER : agitée à forte, localement agitée en mer du Nord.
+📉 Tendance pour la nuit du 31  au 1, et la journée du vendredi 1 janvier :
+• VENT : Ouest 5 à 6, fraîchissant sud 6 à 7 en matinée, puis s'orientant secteur Nord l'après-midi. Fortes rafales.
+• MER : agitée à forte en Manche, mais agitée en Mer du Nord.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-⚠️ Coup de vent violent : Rafales tempétueuses pouvant atteindre 85 km/h ce mercredi.
-🌧️ Pluies & Humidité : Pluies soutenues et régulières ce mercredi avec des cumuls notables (jusqu'à 52.0 mm localement).
-🌬️ Vent & Rafales : Coup de vent marqué ce mercredi avec des rafales atteignant 85 km/h sur les zones exposées.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mercredi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mercredi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Pluies soutenues et régulières ce jeudi avec des cumuls notables (jusqu'à 15.2 mm localement).
+🌬️ Vent & Rafales : Coup de vent marqué ce jeudi avec des rafales atteignant 80 km/h sur les zones exposées.
+⚡ Risque Orageux : Risque d'instabilité orageuse locale l'après-midi ou en soirée ce jeudi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
 
 📣 ACCROCHE TENDANCE (forecastLancement) :
 UN DÉBUT D’ANNÉE AGITÉ, PUIS PLUS FRAIS
@@ -422,34 +422,33 @@ Le vent de secteur ouest à sud-ouest souffle vigoureusement, atteignant 50 à 6
 🌊 Température de l’eau : 12°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (mercredi 30 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
 ⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
-• Avis de grand frais.
-• Valable du mardi 29 décembre à 19H00 UTC au mercredi 30 décembre à 09H00 UTC
-• VENT : Sud-Ouest 7. Rafales.
+• Avis de Grand Frais à Coup de Vent.
+• En cours et valable jusqu'au mercredi 30 décembre à 10H00 UTC
+• VENT : Sud-Ouest 7, parfois 8. Rafales.
+• Reprise du mercredi 30 décembre à 22H00 UTC au jeudi 31 décembre à 04H00 UTC
 
-🌐 Situation générale : Dépression 982 hPa mer de Norvège. Nouvelle dépression prévue 979 hPa sur Féroé mercredi, peu de changements. Anticyclone se renforçant 1038 hPa sur les Açores jeudi.
-En conséquence, flux de Ouest-Nord-Ouest se renforçant progressivement jusqu'à jeudi.
+🌐 Situation générale : Dépression 979 hPa au nord immédiat des Hébrides, se décalant vers le sud-est, prévue 981 hPa au nord de la Mer du Nord demain midi. Front froid sur la Manche ce matin, prévue traverser le Golfe de Gascogne cet après-midi. A l'arrière, régime de traîne de Nord-Ouest très active sur le Golfe de Gascogne. Dorsale des Açores se renforçant 1020 à 1025 hPa sur la péninsule ibérique en journée.
 
-📅 Prévisions pour la journée du mercredi 30 décembre :
-🌬️ VENT : Sud-Ouest mollissant 5 à 6, parfois 7 en Manche, le matin, et 4 à 5 à la mi-journée, puis fraîchissant 5 à 6 en soirée. Rafales.
-🌊 MER : agitée, parfois forte en Manche le matin.
-🌊 HOULE : Sud-Ouest 1.5 à 2 m en Manche.
-⛅ TEMPS : pluie le matin puis averses l'après-midi.
-👁️ VISIBILITE : mauvaise sous précipitations.
+📅 Prévisions pour la journée du jeudi 31 décembre :
+🌬️ VENT : Ouest 5 à 6, fraîchissant 6 à 7 en fin de matinée. Rafales.
+🌊 MER : agitée à forte en Manche, mais agitée en Mer du Nord.
+🌊 HOULE : Sud-Ouest 0.5 à 1 m, jusqu'à 1.5 m l'après-midi.
+⛅ TEMPS : averses, parfois orageuses.
+👁️ VISIBILITE : bonne, parfois mauvaise sous averses.
 
-📉 Tendance pour la nuit du 30 au 31, et la journée du jeudi 31 décembre :
-• VENT : Sud-Ouest 5 à 6, parfois 7 en Manche, virant Ouest le matin. Rafales.
-• MER : agitée à forte, localement agitée en mer du Nord.
+📉 Tendance pour la nuit du 31  au 1, et la journée du vendredi 1 janvier :
+• VENT : Ouest 5 à 6, fraîchissant sud 6 à 7 en matinée, puis s'orientant secteur Nord l'après-midi. Fortes rafales.
+• MER : agitée à forte en Manche, mais agitée en Mer du Nord.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-⚠️ Coup de vent violent : Rafales tempétueuses pouvant atteindre 85 km/h ce mercredi.
-🌧️ Pluies & Humidité : Pluies soutenues et régulières ce mercredi avec des cumuls notables (jusqu'à 52.0 mm localement).
-🌬️ Vent & Rafales : Coup de vent marqué ce mercredi avec des rafales atteignant 85 km/h sur les zones exposées.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mercredi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mercredi, rares grisailles matinales très vite dissipées.
+🌧️ Pluies & Humidité : Pluies soutenues et régulières ce jeudi avec des cumuls notables (jusqu'à 15.2 mm localement).
+🌬️ Vent & Rafales : Coup de vent marqué ce jeudi avec des rafales atteignant 80 km/h sur les zones exposées.
+⚡ Risque Orageux : Risque d'instabilité orageuse locale l'après-midi ou en soirée ce jeudi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
 
 📣 ACCROCHE TENDANCE (forecastLancement) :
 UNE NOUVELLE ANNÉE PLUS FRAÎCHE
@@ -522,34 +521,35 @@ Le vent de secteur sud-ouest souffle de manière soutenue, atteignant cinquante 
 🌊 Température de l’eau : 9°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "BAIE DE SOMME - LA HAGUE" MIDI (mercredi 30 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "BAIE DE SOMME - LA HAGUE" MIDI
 📍 Origine Météo-France. 
-Bulletin côtier pour la bande des 20 milles, de la baie de Somme au cap de la Hague, du mardi 29 décembre 2026 à 12H30 légales.
+Bulletin côtier pour la bande des 20 milles, de la baie de Somme au cap de la Hague, du mercredi 30 décembre 2026 à 12H30 légales.
 
 ⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
-• Avis de grand frais.
-• Valable du mardi 29 décembre à 17H00 UTC au mercredi 30 décembre à 09H00 UTC
-• VENT : Sud-Ouest 7. Rafales.
+• Avis de Grand Frais.
+• En cours et valable jusqu'au mercredi 30 décembre à 10H00 UTC
+• VENT : Sud-Ouest 7, mollissant par l'ouest. Rafales.
+• Reprise du mercredi 30 décembre à 15H00 UTC au jeudi 31 décembre à 06H00 UTC au moins
 
-🌐 Situation générale : Dépression 982 hPa mer de Norvège. Nouvelle dépression prévue 979 hPa sur Féroé mercredi, peu de changements. Anticyclone se renforçant 1038 hPa sur les Açores jeudi.
-En conséquence, flux de Ouest-Nord-Ouest se renforçant progressivement jusqu'à jeudi.
+🌐 Situation générale : Dépression 979 hPa au nord immédiat des Hébrides, se décalant vers le sud-est, prévue 981 hPa au nord de la Mer du Nord demain midi. Front froid sur la Manche ce matin, prévue traverser le Golfe de Gascogne cet après-midi. A l'arrière, régime de traîne de Nord-Ouest très active sur le Golfe de Gascogne. Dorsale des Açores se renforçant 1020 à 1025 hPa sur la péninsule ibérique en journée.
 
-📅 Prévisions pour la journée du mercredi 30 décembre :
-🌬️ VENT : Sud-Ouest 6 à 7, mollissant rapidement Ouest à Sud-Ouest 5 à 6 par l'ouest en matinée. Rafales, localement fortes sous averses.
-🌊 MER : agitée, localement forte à l'est d'Etretat le matin mais peu agitée en baie de Seine.
-🌊 HOULE : Ouest 1 à 1.5 m, s'amortissant.
-⛅ TEMPS : pluie puis averses.
-👁️ VISIBILITE : mauvaise sous précipitations.
+📅 Prévisions pour la journée du jeudi 31 décembre :
+🌬️ VENT : virant Ouest à Nord-Ouest 6 à 7. Fortes rafales.
+🌊 MER : forte, mais agitée à forte en baie de Seine.
+🌊 HOULE : Ouest à Nord-Ouest 0.5 à 1.5 m, mais longue d'Ouest 1.5 à 2.5 m au large du nord Cotentin.
+⛅ TEMPS : averses ou grains, parfois orageux.
+👁️ VISIBILITE : bonne, parfois mauvaise sous précipitations.
 
-📉 Tendance pour la nuit du 30 au 31, et la journée du jeudi 31 décembre :
-• VENT : Sud-Ouest 6 à 7, virant Ouest à Nord-Ouest 5 à 6 par l'ouest en seconde partie de nuit, avec menace de 7 sur nord Cotentin l'après-midi. Rafales.
-• MER : devenant agitée à forte en soirée.
+📉 Tendance pour la nuit du 31  au 1, et la journée du vendredi 1 janvier :
+• VENT : Ouest 6 à 7, revenant Ouest à Sud-Ouest en fin de nuit, puis fraîchissant Nord-ouest 7 à 8 l'après-midi. Fortes rafales.
+• MER : agitée à forte, devenant forte à très forte en fin de matinée.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Pluies soutenues et régulières ce mercredi avec des cumuls notables (jusqu'à 43.6 mm localement).
-🌬️ Vent & Rafales : Vent modéré à assez fort ce mercredi, pointes de 75 km/h possibles sous les averses.
-⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce mercredi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce mercredi, rares grisailles matinales très vite dissipées.
+⚠️ Coup de vent violent : Rafales tempétueuses pouvant atteindre 85 km/h ce jeudi.
+🌧️ Pluies & Humidité : Passages pluvieux ou averses intermittentes ce jeudi notamment vers Rouen, Caen, Le Havre (cumuls de 14.8 mm).
+🌬️ Vent & Rafales : Coup de vent marqué ce jeudi avec des rafales atteignant 85 km/h sur les zones exposées.
+⚡ Risque Orageux : Risque d'instabilité orageuse locale l'après-midi ou en soirée ce jeudi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
 
 📣 ACCROCHE TENDANCE (forecastLancement) :
 UN DÉBUT D’ANNÉE AGITÉ
