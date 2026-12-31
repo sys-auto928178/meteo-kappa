@@ -1,6 +1,6 @@
 ================================================================================
 📡 RAPPORT EXHAUSTIF DES PRÉVISIONS VISUELLES (MODE VISIO EN PLATEAU)
-DATE CIBLE : JEUDI 31 DÉCEMBRE 2026
+DATE CIBLE : VENDREDI 1 JANVIER 2027
 FICHIER SOURCE : /home/runner/work/meteo-kappa/meteo-kappa/cnews/BULLETINS_AUTOMATIQUES_DEMAIN.json
 ================================================================================
 
@@ -43,11 +43,11 @@ La matinée de ce premier janvier se déroule sous un ciel très maussade et agi
 Ce vendredi après-midi s’annonce agité et très perturbé sur l’ensemble du pays. Une vaste zone pluvieuse s'étire du Sud-Ouest jusqu'aux frontières du Nord-Est, maintenant un ciel gris accompagné de pluies continues ou de bruines, tandis que la neige tombe sur les reliefs alpins. À l'arrière, un ciel de traîne actif s'installe de la Bretagne aux côtes de la Manche et au bassin parisien, alternant de franches averses et de timides éclaircies. Le vent souffle violemment, avec de puissantes rafales dépassant souvent les 90 km/h dans les terres et atteignant 110 à 115 km/h sur le littoral atlantique et la pointe bretonne. Seules les régions méditerranéennes et la Corse profitent de belles trouées ensoleillées sous un ciel partagé. Côté thermomètre, la douceur domine avec 8°C à Lille, 10°C à Paris, 11°C à Lyon, 14°C à Marseille et jusqu'à 16°C à Perpignan.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-⚠️ Coup de vent violent : Rafales tempétueuses pouvant atteindre 100 km/h ce jeudi.
-🌧️ Pluies & Humidité : Pluies soutenues et régulières ce jeudi avec des cumuls notables (jusqu'à 26.3 mm localement).
-🌬️ Vent & Rafales : Coup de vent marqué ce jeudi avec des rafales atteignant 100 km/h sur les zones exposées.
-⚡ Risque Orageux : Risque d'instabilité orageuse locale l'après-midi ou en soirée ce jeudi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
+⚠️ Coup de vent violent : Rafales tempétueuses pouvant atteindre 120 km/h ce vendredi.
+🌧️ Pluies & Humidité : Pluies soutenues et régulières ce vendredi avec des cumuls notables (jusqu'à 68.0 mm localement).
+🌬️ Vent & Rafales : Coup de vent marqué ce vendredi avec des rafales atteignant 120 km/h sur les zones exposées.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce vendredi, rares grisailles matinales très vite dissipées.
 🏔️ Météo montagne
 
     Alpes : Conditions froides et sèches ce jeudi. Gelées matinales généralisées en altitude, températures maximales fraîches en vallée. Isotherme 0°C oscillant vers 2200m.
@@ -133,33 +133,34 @@ L'après-midi de ce vendredi premier janvier reste dominé par une météo mauss
 🌊 Température de l’eau : 9°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (jeudi 31 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
 ⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
-• Avis de Grand Frais à Coup de Vent.
-• En cours et valable jusqu'au mercredi 30 décembre à 10H00 UTC
-• VENT : Sud-Ouest 7, parfois 8. Rafales.
-• Reprise du mercredi 30 décembre à 22H00 UTC au jeudi 31 décembre à 04H00 UTC
+• Avis de grand frais à coup de vent.
+• En cours et valable jusqu'au jeudi 31 décembre à 22H00 UTC
+• VENT : Ouest 7. Rafales.
+• Reprise du vendredi 1 janvier à 05H00 UTC au vendredi 1 janvier à 12H00 UTC au moins
 
-🌐 Situation générale : Dépression 979 hPa au nord immédiat des Hébrides, se décalant vers le sud-est, prévue 981 hPa au nord de la Mer du Nord demain midi. Front froid sur la Manche ce matin, prévue traverser le Golfe de Gascogne cet après-midi. A l'arrière, régime de traîne de Nord-Ouest très active sur le Golfe de Gascogne. Dorsale des Açores se renforçant 1020 à 1025 hPa sur la péninsule ibérique en journée.
+🌐 Situation générale : Dépression 981 hPa sur la Mer du Nord, s'évacuant vers le Danemark ce soir. Régime de traîne. Nouvelle dépression "ERIC" 986 hPa à l'ouest de l'Irlande en milieu de nuit, se décalant vers le sud-est en se creusant, prévue 975 hPa sur l'extrême sud de l'Angleterre vendredi matin, puis s'évacuant vers la Belgique l'après-midi.
 
-📅 Prévisions pour la journée du jeudi 31 décembre :
-🌬️ VENT : Ouest 5 à 6, fraîchissant 6 à 7 en fin de matinée. Rafales.
-🌊 MER : agitée à forte en Manche, mais agitée en Mer du Nord.
-🌊 HOULE : Sud-Ouest 0.5 à 1 m, jusqu'à 1.5 m l'après-midi.
-⛅ TEMPS : averses, parfois orageuses.
-👁️ VISIBILITE : bonne, parfois mauvaise sous averses.
+📅 Prévisions pour la journée du vendredi 1 janvier :
+🌬️ VENT : Sud à Sud-Est 7 à 8, virant Ouest 6 à 7 en Manche en fin de matin, temporairement Variable dépressionnaire 4 à 6 en début d'après-midi, puis fraîchissant Nord à Nord-Ouest 7 à 8 l'après-midi, parfois 9 en Manche. Fortes rafales.
+🌊 MER : agitée, localement forte en Manche.
+🌊 HOULE : Ouest à Sud-Ouest s'amplifiant 1 à 2 m, temporairement jusqu'à 2.5 m en Manche l'après-midi.
+⛅ TEMPS : pluie.
+👁️ VISIBILITE : mauvaise sous pluie.
 
-📉 Tendance pour la nuit du 31  au 1, et la journée du vendredi 1 janvier :
-• VENT : Ouest 5 à 6, fraîchissant sud 6 à 7 en matinée, puis s'orientant secteur Nord l'après-midi. Fortes rafales.
-• MER : agitée à forte en Manche, mais agitée en Mer du Nord.
+📉 Tendance pour la nuit du 1  au 2, et la journée du samedi 2 janvier :
+• VENT : Nord-Ouest 5 à 6, mais 6 à 7 au début, mollissant Ouest à Nord-Ouest 4 à 5 en milieu de nuit. Rafales.
+• MER : agitée à forte, s'atténuant peu agitée à agitée en fin de soirée.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Pluies soutenues et régulières ce jeudi avec des cumuls notables (jusqu'à 15.2 mm localement).
-🌬️ Vent & Rafales : Coup de vent marqué ce jeudi avec des rafales atteignant 80 km/h sur les zones exposées.
-⚡ Risque Orageux : Risque d'instabilité orageuse locale l'après-midi ou en soirée ce jeudi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
+⚠️ Coup de vent violent : Rafales tempétueuses pouvant atteindre 115 km/h ce vendredi.
+🌧️ Pluies & Humidité : Pluies soutenues et régulières ce vendredi avec des cumuls notables (jusqu'à 46.0 mm localement).
+🌬️ Vent & Rafales : Coup de vent marqué ce vendredi avec des rafales atteignant 115 km/h sur les zones exposées.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce vendredi, rares grisailles matinales très vite dissipées.
 
 📣 ACCROCHE TENDANCE (forecastLancement) :
 SOLEIL, PUIS FROID MATINAL
@@ -239,34 +240,37 @@ Les températures maximales conservent une grande douceur océanique pour la sai
 🌊 Température de l’eau : 13°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "AIGUILLON - FRONTIÈRE ESPAGNOLE" MIDI (jeudi 31 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "AIGUILLON - FRONTIÈRE ESPAGNOLE" MIDI
 📍 Origine Météo-France. 
-Bulletin côtier pour la bande des 20 milles, de l'anse de l'Aiguillon à la frontière espagnole, du mercredi 30 décembre 2026 à 12H30 légales.
+Bulletin côtier pour la bande des 20 milles, de l'anse de l'Aiguillon à la frontière espagnole, du jeudi 31 décembre 2026 à 12H30 légales.
 
 ⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
-• Avis de Grand Frais à Coup de Vent.
-• Valable du mercredi 30 décembre à 20H00 UTC au jeudi 31 décembre à 06H00 UTC au moins
-• VENT : Ouest 7 à 8 par l'ouest. Fortes rafales.
+• Avis de grand frais à fort coup de vent.
+• En cours et valable jusqu'au jeudi 31 décembre à 19H00 UTC
+• VENT : Ouest à Nord-Ouest 7, parfois 8. Fortes rafales.
+• Reprise du vendredi 1 janvier à 00H00 UTC au vendredi 1 janvier à 12H00 UTC au moins
 
-🌐 Situation générale : Dépression 979 hPa au nord immédiat des Hébrides, se décalant vers le sud-est, prévue 981 hPa au nord de la Mer du Nord demain midi. Front froid sur la Manche ce matin, prévue traverser le Golfe de Gascogne cet après-midi. A l'arrière, régime de traîne de Nord-Ouest très active sur le Golfe de Gascogne. Dorsale des Açores se renforçant 1020 à 1025 hPa sur la péninsule ibérique en journée.
+🌐 Situation générale : Dépression 981 hPa sur la Mer du Nord, s'évacuant vers le Danemark ce soir. Régime de traîne. Nouvelle dépression "ERIC" 986 hPa à l'ouest de l'Irlande en milieu de nuit, se décalant vers le sud-est en se creusant, prévue 975 hPa sur l'extrême sud de l'Angleterre vendredi matin, puis s'évacuant vers la Belgique l'après-midi.
 
-📅 Prévisions pour la journée du jeudi 31 décembre :
-🌬️ VENT : Ouest à Nord-Ouest 6 à 7, parfois 8 sous grains. Fortes rafales.
-🌊 MER : devenant très forte à grosse.
-🌊 HOULE : longue d'Ouest à Nord-Ouest 2 à 4 m, s'amplifiant progressivement 4 à 6 m l'après-midi.
-⛅ TEMPS : averses ou grains, parfois orageux.
-👁️ VISIBILITE : bonne, parfois mauvaise sous précipitations.
+📅 Prévisions pour la journée du vendredi 1 janvier :
+🌬️ VENT : Ouest à Sud-Ouest 7 à 8, fraîchissant 8 à 9 au nord de Messanges le matin, puis virant progressivement Nord-Ouest 6 à 7 au nord de Lacanau l'après-midi. Fortes rafales.
+🌊 MER : très forte à grosse, devenant grosse l'après-midi, temporairement très grosse vers le large.
+🌊 HOULE : longue de Nord-Ouest 3 à 5 m du nord au sud, s'atténuant temporairement 1 à 2 m au nord d'Arcachon le matin, puis s'amplifiant partout longue d'Ouest à Nord-Ouest 5 à 7 m l'après-midi.
+⛅ TEMPS : pluie.
+👁️ VISIBILITE : mauvaise sous pluie.
 
-📉 Tendance pour la nuit du 31  au 1, et la journée du vendredi 1 janvier :
-• VENT : Ouest 6 à 7, fraîchissant 8 à 9 en matinée. Fortes rafales.
-• MER : très forte à grosse, s'amplifiant grosse l'après-midi, passagèrement très grosse vers le large.
+📉 Tendance pour la nuit du 1  au 2, et la journée du samedi 2 janvier :
+• VENT : 
+- au nord de Hourtin : Nord-Ouest 4 à 5, parfois 6 au début, mollissant Nord à Nord-Ouest 2 à 4 en milieu de nuit, puis fraîchissant Nord-Ouest 4 à 5 le matin.
+- au sud de Hourtin : Ouest à Sud-Ouest 7 à 8, parfois 9, mollissant Nord-Ouest 4 à 5 par le nord en fin de nuit, puis fraîchissant 5 à 6 en milieu de journée. Fortes rafales.
+• MER : très forte à grosse, s'atténuant forte à très forte l'après-midi.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-⚠️ Coup de vent violent : Rafales tempétueuses pouvant atteindre 100 km/h ce jeudi.
-🌧️ Pluies & Humidité : Pluies soutenues et régulières ce jeudi avec des cumuls notables (jusqu'à 22.4 mm localement).
-🌬️ Vent & Rafales : Coup de vent marqué ce jeudi avec des rafales atteignant 100 km/h sur les zones exposées.
-⚡ Risque Orageux : Risque d'instabilité orageuse locale l'après-midi ou en soirée ce jeudi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
+⚠️ Coup de vent violent : Rafales tempétueuses pouvant atteindre 115 km/h ce vendredi.
+🌧️ Pluies & Humidité : Pluies soutenues et régulières ce vendredi avec des cumuls notables (jusqu'à 69.6 mm localement).
+🌬️ Vent & Rafales : Coup de vent marqué ce vendredi avec des rafales atteignant 115 km/h sur les zones exposées.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce vendredi, rares grisailles matinales très vite dissipées.
 
 📣 ACCROCHE TENDANCE (forecastLancement) :
 DU SOLEIL APRÈS LES AVERSES
@@ -339,33 +343,34 @@ Les températures maximales plafonnent à des niveaux de saison, très homogène
 🌊 Température de l’eau : 9°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (jeudi 31 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
 ⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
-• Avis de Grand Frais à Coup de Vent.
-• En cours et valable jusqu'au mercredi 30 décembre à 10H00 UTC
-• VENT : Sud-Ouest 7, parfois 8. Rafales.
-• Reprise du mercredi 30 décembre à 22H00 UTC au jeudi 31 décembre à 04H00 UTC
+• Avis de grand frais à coup de vent.
+• En cours et valable jusqu'au jeudi 31 décembre à 22H00 UTC
+• VENT : Ouest 7. Rafales.
+• Reprise du vendredi 1 janvier à 05H00 UTC au vendredi 1 janvier à 12H00 UTC au moins
 
-🌐 Situation générale : Dépression 979 hPa au nord immédiat des Hébrides, se décalant vers le sud-est, prévue 981 hPa au nord de la Mer du Nord demain midi. Front froid sur la Manche ce matin, prévue traverser le Golfe de Gascogne cet après-midi. A l'arrière, régime de traîne de Nord-Ouest très active sur le Golfe de Gascogne. Dorsale des Açores se renforçant 1020 à 1025 hPa sur la péninsule ibérique en journée.
+🌐 Situation générale : Dépression 981 hPa sur la Mer du Nord, s'évacuant vers le Danemark ce soir. Régime de traîne. Nouvelle dépression "ERIC" 986 hPa à l'ouest de l'Irlande en milieu de nuit, se décalant vers le sud-est en se creusant, prévue 975 hPa sur l'extrême sud de l'Angleterre vendredi matin, puis s'évacuant vers la Belgique l'après-midi.
 
-📅 Prévisions pour la journée du jeudi 31 décembre :
-🌬️ VENT : Ouest 5 à 6, fraîchissant 6 à 7 en fin de matinée. Rafales.
-🌊 MER : agitée à forte en Manche, mais agitée en Mer du Nord.
-🌊 HOULE : Sud-Ouest 0.5 à 1 m, jusqu'à 1.5 m l'après-midi.
-⛅ TEMPS : averses, parfois orageuses.
-👁️ VISIBILITE : bonne, parfois mauvaise sous averses.
+📅 Prévisions pour la journée du vendredi 1 janvier :
+🌬️ VENT : Sud à Sud-Est 7 à 8, virant Ouest 6 à 7 en Manche en fin de matin, temporairement Variable dépressionnaire 4 à 6 en début d'après-midi, puis fraîchissant Nord à Nord-Ouest 7 à 8 l'après-midi, parfois 9 en Manche. Fortes rafales.
+🌊 MER : agitée, localement forte en Manche.
+🌊 HOULE : Ouest à Sud-Ouest s'amplifiant 1 à 2 m, temporairement jusqu'à 2.5 m en Manche l'après-midi.
+⛅ TEMPS : pluie.
+👁️ VISIBILITE : mauvaise sous pluie.
 
-📉 Tendance pour la nuit du 31  au 1, et la journée du vendredi 1 janvier :
-• VENT : Ouest 5 à 6, fraîchissant sud 6 à 7 en matinée, puis s'orientant secteur Nord l'après-midi. Fortes rafales.
-• MER : agitée à forte en Manche, mais agitée en Mer du Nord.
+📉 Tendance pour la nuit du 1  au 2, et la journée du samedi 2 janvier :
+• VENT : Nord-Ouest 5 à 6, mais 6 à 7 au début, mollissant Ouest à Nord-Ouest 4 à 5 en milieu de nuit. Rafales.
+• MER : agitée à forte, s'atténuant peu agitée à agitée en fin de soirée.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Pluies soutenues et régulières ce jeudi avec des cumuls notables (jusqu'à 15.2 mm localement).
-🌬️ Vent & Rafales : Coup de vent marqué ce jeudi avec des rafales atteignant 80 km/h sur les zones exposées.
-⚡ Risque Orageux : Risque d'instabilité orageuse locale l'après-midi ou en soirée ce jeudi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
+⚠️ Coup de vent violent : Rafales tempétueuses pouvant atteindre 110 km/h ce vendredi.
+❄️ Neige & Verglas : Risque de chutes de neige ou flocons ce vendredi, prudence sur les chaussées glissantes.
+🌬️ Vent & Rafales : Coup de vent marqué ce vendredi avec des rafales atteignant 110 km/h sur les zones exposées.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce vendredi, rares grisailles matinales très vite dissipées.
 
 📣 ACCROCHE TENDANCE (forecastLancement) :
 DU SOLEIL AUX NUAGES
@@ -434,33 +439,34 @@ Cet après-midi de vendredi conserve une atmosphère maussade et particulièreme
 🌊 Température de l’eau : 12°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME (jeudi 31 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – FRONTIÈRE BELGE / BAIE DE SOMME
 📍 Bande des 20 milles : Dunkerque • Calais • Boulogne • Le Touquet • Baie de Somme
 
 ⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
-• Avis de Grand Frais à Coup de Vent.
-• En cours et valable jusqu'au mercredi 30 décembre à 10H00 UTC
-• VENT : Sud-Ouest 7, parfois 8. Rafales.
-• Reprise du mercredi 30 décembre à 22H00 UTC au jeudi 31 décembre à 04H00 UTC
+• Avis de grand frais à coup de vent.
+• En cours et valable jusqu'au jeudi 31 décembre à 22H00 UTC
+• VENT : Ouest 7. Rafales.
+• Reprise du vendredi 1 janvier à 05H00 UTC au vendredi 1 janvier à 12H00 UTC au moins
 
-🌐 Situation générale : Dépression 979 hPa au nord immédiat des Hébrides, se décalant vers le sud-est, prévue 981 hPa au nord de la Mer du Nord demain midi. Front froid sur la Manche ce matin, prévue traverser le Golfe de Gascogne cet après-midi. A l'arrière, régime de traîne de Nord-Ouest très active sur le Golfe de Gascogne. Dorsale des Açores se renforçant 1020 à 1025 hPa sur la péninsule ibérique en journée.
+🌐 Situation générale : Dépression 981 hPa sur la Mer du Nord, s'évacuant vers le Danemark ce soir. Régime de traîne. Nouvelle dépression "ERIC" 986 hPa à l'ouest de l'Irlande en milieu de nuit, se décalant vers le sud-est en se creusant, prévue 975 hPa sur l'extrême sud de l'Angleterre vendredi matin, puis s'évacuant vers la Belgique l'après-midi.
 
-📅 Prévisions pour la journée du jeudi 31 décembre :
-🌬️ VENT : Ouest 5 à 6, fraîchissant 6 à 7 en fin de matinée. Rafales.
-🌊 MER : agitée à forte en Manche, mais agitée en Mer du Nord.
-🌊 HOULE : Sud-Ouest 0.5 à 1 m, jusqu'à 1.5 m l'après-midi.
-⛅ TEMPS : averses, parfois orageuses.
-👁️ VISIBILITE : bonne, parfois mauvaise sous averses.
+📅 Prévisions pour la journée du vendredi 1 janvier :
+🌬️ VENT : Sud à Sud-Est 7 à 8, virant Ouest 6 à 7 en Manche en fin de matin, temporairement Variable dépressionnaire 4 à 6 en début d'après-midi, puis fraîchissant Nord à Nord-Ouest 7 à 8 l'après-midi, parfois 9 en Manche. Fortes rafales.
+🌊 MER : agitée, localement forte en Manche.
+🌊 HOULE : Ouest à Sud-Ouest s'amplifiant 1 à 2 m, temporairement jusqu'à 2.5 m en Manche l'après-midi.
+⛅ TEMPS : pluie.
+👁️ VISIBILITE : mauvaise sous pluie.
 
-📉 Tendance pour la nuit du 31  au 1, et la journée du vendredi 1 janvier :
-• VENT : Ouest 5 à 6, fraîchissant sud 6 à 7 en matinée, puis s'orientant secteur Nord l'après-midi. Fortes rafales.
-• MER : agitée à forte en Manche, mais agitée en Mer du Nord.
+📉 Tendance pour la nuit du 1  au 2, et la journée du samedi 2 janvier :
+• VENT : Nord-Ouest 5 à 6, mais 6 à 7 au début, mollissant Ouest à Nord-Ouest 4 à 5 en milieu de nuit. Rafales.
+• MER : agitée à forte, s'atténuant peu agitée à agitée en fin de soirée.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-🌧️ Pluies & Humidité : Pluies soutenues et régulières ce jeudi avec des cumuls notables (jusqu'à 15.2 mm localement).
-🌬️ Vent & Rafales : Coup de vent marqué ce jeudi avec des rafales atteignant 80 km/h sur les zones exposées.
-⚡ Risque Orageux : Risque d'instabilité orageuse locale l'après-midi ou en soirée ce jeudi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
+⚠️ Coup de vent violent : Rafales tempétueuses pouvant atteindre 110 km/h ce vendredi.
+❄️ Neige & Verglas : Risque de chutes de neige ou flocons ce vendredi, prudence sur les chaussées glissantes.
+🌬️ Vent & Rafales : Coup de vent marqué ce vendredi avec des rafales atteignant 110 km/h sur les zones exposées.
+⚡ Risque Orageux : Ambiance calme et stable, aucun risque orageux à craindre ce vendredi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce vendredi, rares grisailles matinales très vite dissipées.
 
 📣 ACCROCHE TENDANCE (forecastLancement) :
 SOLEIL, FROID PUIS NUAGES
@@ -537,35 +543,35 @@ Ce vendredi après-midi, un ciel de traîne particulièrement agité s'installe 
 🌊 Température de l’eau : 9°C
 
 🌊 [5/6] MÉTÉO MARINE (marine) -> Bassin maritime :
-🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "BAIE DE SOMME - LA HAGUE" MIDI (jeudi 31 décembre 2026)
+🌊 MÉTÉO MARINE MÉTÉO-FRANCE – BULLETIN CÔTE "BAIE DE SOMME - LA HAGUE" MIDI
 📍 Origine Météo-France. 
-Bulletin côtier pour la bande des 20 milles, de la baie de Somme au cap de la Hague, du mercredi 30 décembre 2026 à 12H30 légales.
+Bulletin côtier pour la bande des 20 milles, de la baie de Somme au cap de la Hague, du jeudi 31 décembre 2026 à 12H30 légales.
 
 ⚠️ AVIS DE SÉCURITÉ EN MER (BMS OFFICIEL) :
-• Avis de Grand Frais.
-• En cours et valable jusqu'au mercredi 30 décembre à 10H00 UTC
-• VENT : Sud-Ouest 7, mollissant par l'ouest. Rafales.
-• Reprise du mercredi 30 décembre à 15H00 UTC au jeudi 31 décembre à 06H00 UTC au moins
+• Avis de grand frais à fort coup de vent.
+• En cours et valable jusqu'au jeudi 31 décembre à 22H00 UTC
+• VENT : Ouest à Nord-Ouest 7. Fortes rafales.
+• Reprise du vendredi 1 janvier à 03H00 UTC au vendredi 1 janvier à 12H00 UTC au moins
 
-🌐 Situation générale : Dépression 979 hPa au nord immédiat des Hébrides, se décalant vers le sud-est, prévue 981 hPa au nord de la Mer du Nord demain midi. Front froid sur la Manche ce matin, prévue traverser le Golfe de Gascogne cet après-midi. A l'arrière, régime de traîne de Nord-Ouest très active sur le Golfe de Gascogne. Dorsale des Açores se renforçant 1020 à 1025 hPa sur la péninsule ibérique en journée.
+🌐 Situation générale : Dépression 981 hPa sur la Mer du Nord, s'évacuant vers le Danemark ce soir. Régime de traîne. Nouvelle dépression "ERIC" 986 hPa à l'ouest de l'Irlande en milieu de nuit, se décalant vers le sud-est en se creusant, prévue 975 hPa sur l'extrême sud de l'Angleterre vendredi matin, puis s'évacuant vers la Belgique l'après-midi.
 
-📅 Prévisions pour la journée du jeudi 31 décembre :
-🌬️ VENT : virant Ouest à Nord-Ouest 6 à 7. Fortes rafales.
-🌊 MER : forte, mais agitée à forte en baie de Seine.
-🌊 HOULE : Ouest à Nord-Ouest 0.5 à 1.5 m, mais longue d'Ouest 1.5 à 2.5 m au large du nord Cotentin.
-⛅ TEMPS : averses ou grains, parfois orageux.
-👁️ VISIBILITE : bonne, parfois mauvaise sous précipitations.
+📅 Prévisions pour la journée du vendredi 1 janvier :
+🌬️ VENT : Sud à Sud-Ouest 7 à 8, virant Ouest en matinée, puis virant Nord-Ouest en milieu de journée et fraîchissant passagèrement 9. Fortes rafales.
+🌊 MER : devenant forte à très forte.
+🌊 HOULE : longue d'Ouest 1 à 1.5 m, s'amortissant le matin, puis s'établissant longue d'Ouest à Sud-Ouest 1.5 à 2.5 m l'après-midi, localement 3 à 4 m sur nord Cotentin.
+⛅ TEMPS : pluie, puis averses parfois orageuses l'après-midi.
+👁️ VISIBILITE : mauvaise sous pluie ou averses.
 
-📉 Tendance pour la nuit du 31  au 1, et la journée du vendredi 1 janvier :
-• VENT : Ouest 6 à 7, revenant Ouest à Sud-Ouest en fin de nuit, puis fraîchissant Nord-ouest 7 à 8 l'après-midi. Fortes rafales.
-• MER : agitée à forte, devenant forte à très forte en fin de matinée.
+📉 Tendance pour la nuit du 1  au 2, et la journée du samedi 2 janvier :
+• VENT : Nord-Ouest 5 à 6, localement 7 à l'est de Fécamp au début, mollissant Ouest à Nord-Ouest 4 à 5 en fin de soirée, puis Nord-Ouest 3 à 4 en journée. Rafales.
+• MER : agitée à forte, s'atténuant peu agitée à agitée en fin de soirée.
 
 🏔️ [6/6] PHÉNOMÈNES MARQUANTS & MONTAGNE (recordsRaw / mountain) :
-⚠️ Coup de vent violent : Rafales tempétueuses pouvant atteindre 85 km/h ce jeudi.
-🌧️ Pluies & Humidité : Passages pluvieux ou averses intermittentes ce jeudi notamment vers Rouen, Caen, Le Havre (cumuls de 14.8 mm).
-🌬️ Vent & Rafales : Coup de vent marqué ce jeudi avec des rafales atteignant 85 km/h sur les zones exposées.
-⚡ Risque Orageux : Risque d'instabilité orageuse locale l'après-midi ou en soirée ce jeudi.
-🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce jeudi, rares grisailles matinales très vite dissipées.
+⚠️ Coup de vent violent : Rafales tempétueuses pouvant atteindre 115 km/h ce vendredi.
+🌧️ Pluies & Humidité : Pluies soutenues et régulières ce vendredi avec des cumuls notables (jusqu'à 45.0 mm localement).
+🌬️ Vent & Rafales : Coup de vent marqué ce vendredi avec des rafales atteignant 115 km/h sur les zones exposées.
+⚡ Risque Orageux : Risque d'instabilité orageuse locale l'après-midi ou en soirée ce vendredi.
+🌫️ Brouillards & Visibilité : Visibilité globalement bonne ce vendredi, rares grisailles matinales très vite dissipées.
 
 📣 ACCROCHE TENDANCE (forecastLancement) :
 UN WEEK-END PLUS CALME, MAIS VARIABLE
